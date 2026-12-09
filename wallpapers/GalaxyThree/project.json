@@ -1,0 +1,3218 @@
+{
+  "description": "Live Desktop Model Viewer: Three.js galaxy + 3D model flight paths (100 paths, GLB/GLTF/OBJ/FBX/DAE/STL/PLY/3DS, folders with textures).",
+  "file": "index.html",
+  "general": {
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0 0.12941176470588237 0.9568627450980393"
+      },
+      "palette": {
+        "order": 1,
+        "text": "COLOR: Palette Preset",
+        "type": "combo",
+        "value": "andromeda",
+        "options": [
+          {
+            "label": "Andromeda (default)",
+            "value": "andromeda"
+          },
+          {
+            "label": "Deep Space Blue",
+            "value": "deepblue"
+          },
+          {
+            "label": "Violet Nebula",
+            "value": "violet"
+          },
+          {
+            "label": "Crimson Fire",
+            "value": "crimson"
+          },
+          {
+            "label": "Emerald Aurora",
+            "value": "emerald"
+          },
+          {
+            "label": "Golden Dawn",
+            "value": "golden"
+          },
+          {
+            "label": "Ice Blue",
+            "value": "ice"
+          }
+        ]
+      },
+      "usecustom": {
+        "order": 2,
+        "text": "COLOR: Use My Custom Colors Below (instead of preset)",
+        "type": "bool",
+        "value": false
+      },
+      "c_core": {
+        "order": 3,
+        "text": "COLOR: Galactic Core",
+        "type": "color",
+        "value": "1 0.925 0.784"
+      },
+      "c_bulge": {
+        "order": 4,
+        "text": "COLOR: Old Warm Stars (bulge)",
+        "type": "color",
+        "value": "1 0.769 0.471"
+      },
+      "c_armin": {
+        "order": 5,
+        "text": "COLOR: Inner Arms",
+        "type": "color",
+        "value": "0.667 0.745 1"
+      },
+      "c_armout": {
+        "order": 6,
+        "text": "COLOR: Outer Arms",
+        "type": "color",
+        "value": "0.314 0.412 0.843"
+      },
+      "c_hii": {
+        "order": 7,
+        "text": "COLOR: Pink Star-Forming Regions",
+        "type": "color",
+        "value": "1 0.51 0.667"
+      },
+      "c_lane": {
+        "order": 8,
+        "text": "COLOR: Dust Lanes",
+        "type": "color",
+        "value": "0.275 0.141 0.11"
+      },
+      "c_haze": {
+        "order": 9,
+        "text": "COLOR: Galaxy Haze",
+        "type": "color",
+        "value": "0.471 0.549 0.902"
+      },
+      "c_streak": {
+        "order": 10,
+        "text": "COLOR: Core Light Streak",
+        "type": "color",
+        "value": "1 0.925 0.784"
+      },
+      "c_lens": {
+        "order": 11,
+        "text": "COLOR: Gravity Lens Ring",
+        "type": "color",
+        "value": "1 0.925 0.784"
+      },
+      "c_comp": {
+        "order": 12,
+        "text": "COLOR: Companion Galaxies",
+        "type": "color",
+        "value": "1 0.88 0.65"
+      },
+      "c_bg": {
+        "order": 13,
+        "text": "COLOR: Space Background",
+        "type": "color",
+        "value": "0.008 0.012 0.031"
+      },
+      "c_neb1": {
+        "order": 14,
+        "text": "COLOR: Background Nebula 1",
+        "type": "color",
+        "value": "1 0.51 0.667"
+      },
+      "c_neb2": {
+        "order": 15,
+        "text": "COLOR: Background Nebula 2",
+        "type": "color",
+        "value": "0.471 0.549 0.902"
+      },
+      "c_bgstar": {
+        "order": 16,
+        "text": "COLOR: Background Star Base",
+        "type": "color",
+        "value": "0.941 0.949 1"
+      },
+      "c_starwarm": {
+        "order": 17,
+        "text": "COLOR: Warm Star Tint",
+        "type": "color",
+        "value": "1 0.82 0.6"
+      },
+      "c_starcool": {
+        "order": 18,
+        "text": "COLOR: Cool Star Tint",
+        "type": "color",
+        "value": "0.7 0.8 1"
+      },
+      "c_meteor": {
+        "order": 19,
+        "text": "COLOR: Shooting Stars",
+        "type": "color",
+        "value": "0.941 0.949 1"
+      },
+      "tintamount": {
+        "order": 20,
+        "text": "COLOR: Primary Tint Strength (%)",
+        "type": "slider",
+        "value": 8,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "hueshift": {
+        "order": 21,
+        "text": "COLOR: Hue Shift (degrees)",
+        "type": "slider",
+        "value": 0,
+        "min": -180,
+        "max": 180,
+        "fraction": false,
+        "editable": true
+      },
+      "huecycle": {
+        "order": 22,
+        "text": "COLOR: Hue Cycle Speed (0 = off)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "showgalaxy": {
+        "order": 23,
+        "text": "VIEW: Show Galaxy (turn off for models only)",
+        "type": "bool",
+        "value": true
+      },
+      "showsky": {
+        "order": 24,
+        "text": "VIEW: Show Background Sky (stars + nebula)",
+        "type": "bool",
+        "value": true
+      },
+      "roll": {
+        "order": 25,
+        "text": "VIEW: Rotate Galaxy 0-360 degrees",
+        "type": "slider",
+        "value": 325,
+        "min": 0,
+        "max": 360,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "tilt": {
+        "order": 26,
+        "text": "VIEW: Tilt 0-180 (77 = Andromeda, 0 = face-on)",
+        "type": "slider",
+        "value": 77,
+        "min": 0,
+        "max": 180,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "rolldrift": {
+        "order": 27,
+        "text": "VIEW: Auto-Rotate View (degrees per minute)",
+        "type": "slider",
+        "value": 0,
+        "min": -60,
+        "max": 60,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "tiltwobble": {
+        "order": 28,
+        "text": "VIEW: Tilt Wobble (degrees)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 30,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "tiltwobblespeed": {
+        "order": 29,
+        "text": "VIEW: Tilt Wobble Speed",
+        "type": "slider",
+        "value": 0.2,
+        "min": 0.02,
+        "max": 1,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "zoom": {
+        "order": 30,
+        "text": "VIEW: Zoom (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "fov": {
+        "order": 31,
+        "text": "VIEW: Camera Field Of View",
+        "type": "slider",
+        "value": 45,
+        "min": 20,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "offsetx": {
+        "order": 32,
+        "text": "VIEW: Horizontal Position (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "offsety": {
+        "order": 33,
+        "text": "VIEW: Vertical Position (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "parallax": {
+        "order": 34,
+        "text": "VIEW: Mouse Parallax (0 = off)",
+        "type": "slider",
+        "value": 25,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "galaxyopacity": {
+        "order": 35,
+        "text": "VIEW: Galaxy Opacity (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "speed": {
+        "order": 36,
+        "text": "SPEED: Rotation Speed (negative = reverse)",
+        "type": "slider",
+        "value": 0.12,
+        "min": -5,
+        "max": 5,
+        "fraction": true,
+        "editable": true,
+        "precision": 3
+      },
+      "slowmo": {
+        "order": 37,
+        "text": "SPEED: Slow-Motion Divider (1 = normal, 1000 = crawl)",
+        "type": "slider",
+        "value": 5,
+        "min": 1,
+        "max": 1000,
+        "fraction": false,
+        "editable": true
+      },
+      "diffrot": {
+        "order": 38,
+        "text": "SPEED: Differential Rotation (core faster)",
+        "type": "slider",
+        "value": 0.35,
+        "min": 0,
+        "max": 1.5,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "framedrag": {
+        "order": 39,
+        "text": "SPEED: Black Hole Frame Dragging",
+        "type": "slider",
+        "value": 30,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "morphamount": {
+        "order": 40,
+        "text": "WARP: Twist Morph Amount (%)",
+        "type": "slider",
+        "value": 25,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "morphspeed": {
+        "order": 41,
+        "text": "WARP: Twist Morph Speed",
+        "type": "slider",
+        "value": 0.3,
+        "min": 0,
+        "max": 3,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "diskwarp": {
+        "order": 42,
+        "text": "WARP: Disk Bend / Warp (%)",
+        "type": "slider",
+        "value": 20,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "starcount": {
+        "order": 43,
+        "text": "SHAPE: Galaxy Particle Count",
+        "type": "slider",
+        "value": 70000,
+        "min": 5000,
+        "max": 250000,
+        "fraction": false,
+        "editable": true
+      },
+      "armcount": {
+        "order": 44,
+        "text": "SHAPE: Spiral Arms",
+        "type": "slider",
+        "value": 2,
+        "min": 2,
+        "max": 8,
+        "fraction": false,
+        "editable": true
+      },
+      "armtwist": {
+        "order": 45,
+        "text": "SHAPE: Spiral Twist",
+        "type": "slider",
+        "value": 4.2,
+        "min": 0.5,
+        "max": 12,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "armspread": {
+        "order": 46,
+        "text": "SHAPE: Arm Width (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 5,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "thickness": {
+        "order": 47,
+        "text": "SHAPE: Disk Thickness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 500,
+        "fraction": false,
+        "editable": true
+      },
+      "bulgeamount": {
+        "order": 48,
+        "text": "SHAPE: Bulge Star Amount (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "bulgesize": {
+        "order": 49,
+        "text": "SHAPE: Bulge Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "ringamount": {
+        "order": 50,
+        "text": "SHAPE: Star-Forming Ring (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "ringradius": {
+        "order": 51,
+        "text": "SHAPE: Ring Radius (%)",
+        "type": "slider",
+        "value": 52,
+        "min": 20,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "cloudamount": {
+        "order": 52,
+        "text": "SHAPE: Glowing Dust Clouds (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "laneamount": {
+        "order": 53,
+        "text": "SHAPE: Dark Dust Lanes (%)",
+        "type": "slider",
+        "value": 55,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "diskbright": {
+        "order": 54,
+        "text": "LOOK: Disk Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "bulgebright": {
+        "order": 55,
+        "text": "LOOK: Bulge Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "ringbright": {
+        "order": 56,
+        "text": "LOOK: Ring Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "cloudbright": {
+        "order": 57,
+        "text": "LOOK: Dust Cloud Glow (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "lanedark": {
+        "order": 58,
+        "text": "LOOK: Dust Lane Darkness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "starsize": {
+        "order": 59,
+        "text": "LOOK: Star Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "starsoft": {
+        "order": 60,
+        "text": "LOOK: Star Softness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "colorvar": {
+        "order": 61,
+        "text": "LOOK: Star Color Variation (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "twinkle": {
+        "order": 62,
+        "text": "LOOK: Star Twinkle (%)",
+        "type": "slider",
+        "value": 35,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "twinklespeed": {
+        "order": 63,
+        "text": "LOOK: Twinkle Speed",
+        "type": "slider",
+        "value": 1,
+        "min": 0.1,
+        "max": 4,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "hazeamount": {
+        "order": 64,
+        "text": "GLOW: Galaxy Haze (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "hazeradius": {
+        "order": 65,
+        "text": "GLOW: Haze Radius (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "coreglow": {
+        "order": 66,
+        "text": "GLOW: Core Glow (%)",
+        "type": "slider",
+        "value": 120,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "coresize": {
+        "order": 67,
+        "text": "GLOW: Core Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "corepulse": {
+        "order": 68,
+        "text": "GLOW: Core Breathing Pulse (%)",
+        "type": "slider",
+        "value": 10,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "streak": {
+        "order": 69,
+        "text": "GLOW: Anamorphic Streak (%)",
+        "type": "slider",
+        "value": 25,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "streaklen": {
+        "order": 70,
+        "text": "GLOW: Streak Length (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "streakangle": {
+        "order": 71,
+        "text": "GLOW: Streak Angle",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "lensring": {
+        "order": 72,
+        "text": "GLOW: Gravity Lens Ring (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "lensradius": {
+        "order": 73,
+        "text": "GLOW: Lens Ring Radius (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "lensshadow": {
+        "order": 74,
+        "text": "GLOW: Black Hole Shadow (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "companions": {
+        "order": 75,
+        "text": "COMPANIONS: Show M32 and M110",
+        "type": "bool",
+        "value": true
+      },
+      "compbright": {
+        "order": 76,
+        "text": "COMPANIONS: Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "compsize": {
+        "order": 77,
+        "text": "COMPANIONS: Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "bgstars": {
+        "order": 78,
+        "text": "BG STARS: Count (0 = none)",
+        "type": "slider",
+        "value": 3000,
+        "min": 0,
+        "max": 12000,
+        "fraction": false,
+        "editable": true
+      },
+      "bgsize": {
+        "order": 79,
+        "text": "BG STARS: Size (%) - low = tiny dots",
+        "type": "slider",
+        "value": 50,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "bgbright": {
+        "order": 80,
+        "text": "BG STARS: Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "bgtwinkle": {
+        "order": 81,
+        "text": "BG STARS: Twinkle Depth (%)",
+        "type": "slider",
+        "value": 80,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "bgtwinklespeed": {
+        "order": 82,
+        "text": "BG STARS: Twinkle Speed",
+        "type": "slider",
+        "value": 1,
+        "min": 0.1,
+        "max": 4,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "bgstatic": {
+        "order": 83,
+        "text": "BG STARS: Allow Static (non-twinkling) Stars",
+        "type": "bool",
+        "value": false
+      },
+      "bgcolorvar": {
+        "order": 84,
+        "text": "BG STARS: Color Variety (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "bgrotate": {
+        "order": 85,
+        "text": "BG STARS: Slow Sky Rotation",
+        "type": "slider",
+        "value": 0,
+        "min": -20,
+        "max": 20,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "bgnebula": {
+        "order": 86,
+        "text": "SPACE: Background Nebula (%)",
+        "type": "slider",
+        "value": 35,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "nebscale": {
+        "order": 87,
+        "text": "SPACE: Nebula Scale (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "nebcontrast": {
+        "order": 88,
+        "text": "SPACE: Nebula Contrast",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "nebdrift": {
+        "order": 89,
+        "text": "SPACE: Nebula Drift Speed",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "distantgal": {
+        "order": 90,
+        "text": "SPACE: Distant Galaxies",
+        "type": "slider",
+        "value": 8,
+        "min": 0,
+        "max": 60,
+        "fraction": false,
+        "editable": true
+      },
+      "distantsize": {
+        "order": 91,
+        "text": "SPACE: Distant Galaxy Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "shooting": {
+        "order": 92,
+        "text": "SHOOTING STARS: On / Off",
+        "type": "bool",
+        "value": true
+      },
+      "shootrate": {
+        "order": 93,
+        "text": "SHOOTING STARS: Per 16 Seconds (average)",
+        "type": "slider",
+        "value": 1,
+        "min": 0.1,
+        "max": 12,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "shootmax": {
+        "order": 94,
+        "text": "SHOOTING STARS: Max On Screen",
+        "type": "slider",
+        "value": 3,
+        "min": 1,
+        "max": 10,
+        "fraction": false,
+        "editable": true
+      },
+      "shootspeed": {
+        "order": 95,
+        "text": "SHOOTING STARS: Speed (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "shootlen": {
+        "order": 96,
+        "text": "SHOOTING STARS: Tail Length (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "shootthick": {
+        "order": 97,
+        "text": "SHOOTING STARS: Thickness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 30,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "shootbright": {
+        "order": 98,
+        "text": "SHOOTING STARS: Brightness (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "shootangle": {
+        "order": 99,
+        "text": "SHOOTING STARS: Direction (0 = right, 90 = down)",
+        "type": "slider",
+        "value": 30,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "shootspread": {
+        "order": 100,
+        "text": "SHOOTING STARS: Direction Randomness",
+        "type": "slider",
+        "value": 25,
+        "min": 0,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "ambient": {
+        "order": 101,
+        "text": "MODEL LIGHTING: Ambient Light (%)",
+        "type": "slider",
+        "value": 35,
+        "min": 0,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "sunint": {
+        "order": 102,
+        "text": "MODEL LIGHTING: Sun Light (%)",
+        "type": "slider",
+        "value": 150,
+        "min": 0,
+        "max": 600,
+        "fraction": false,
+        "editable": true
+      },
+      "c_sun": {
+        "order": 103,
+        "text": "MODEL LIGHTING: Sun Color",
+        "type": "color",
+        "value": "1 0.95 0.85"
+      },
+      "sunaz": {
+        "order": 104,
+        "text": "MODEL LIGHTING: Sun Direction (0-360)",
+        "type": "slider",
+        "value": 40,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "sunel": {
+        "order": 105,
+        "text": "MODEL LIGHTING: Sun Height (-90 to 90)",
+        "type": "slider",
+        "value": 30,
+        "min": -90,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "corelight": {
+        "order": 106,
+        "text": "MODEL LIGHTING: Galaxy Core Light (%)",
+        "type": "slider",
+        "value": 150,
+        "min": 0,
+        "max": 600,
+        "fraction": false,
+        "editable": true
+      },
+      "envint": {
+        "order": 107,
+        "text": "MODEL LIGHTING: Reflections (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_model": {
+        "order": 108,
+        "text": "MODEL 1: Model or Folder (from the models folder)",
+        "type": "combo",
+        "value": "builtin",
+        "options": [
+          {
+            "label": "None",
+            "value": "none"
+          },
+          {
+            "label": "Built-in demo starship",
+            "value": "builtin"
+          }
+        ],
+        "dynamicOptions": "models"
+      },
+      "model1_scale": {
+        "order": 109,
+        "text": "MODEL 1: Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 5,
+        "max": 2000,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_path": {
+        "order": 110,
+        "text": "MODEL 1: Flight Path (100 choices)",
+        "type": "combo",
+        "value": "p001",
+        "options": [
+          {
+            "label": "Circular orbit, 0\u00b0 inclination",
+            "value": "p001"
+          },
+          {
+            "label": "Circular orbit, 15\u00b0 inclination",
+            "value": "p002"
+          },
+          {
+            "label": "Circular orbit, 30\u00b0 inclination",
+            "value": "p003"
+          },
+          {
+            "label": "Circular orbit, 45\u00b0 inclination",
+            "value": "p004"
+          },
+          {
+            "label": "Circular orbit, 60\u00b0 inclination",
+            "value": "p005"
+          },
+          {
+            "label": "Circular orbit, 75\u00b0 inclination",
+            "value": "p006"
+          },
+          {
+            "label": "Circular orbit, 90\u00b0 inclination",
+            "value": "p007"
+          },
+          {
+            "label": "Circular orbit, 105\u00b0 inclination",
+            "value": "p008"
+          },
+          {
+            "label": "Circular orbit, 120\u00b0 inclination",
+            "value": "p009"
+          },
+          {
+            "label": "Circular orbit, 135\u00b0 inclination",
+            "value": "p010"
+          },
+          {
+            "label": "Circular orbit, 150\u00b0 inclination",
+            "value": "p011"
+          },
+          {
+            "label": "Circular orbit, 165\u00b0 inclination",
+            "value": "p012"
+          },
+          {
+            "label": "Comet orbit e=0.3, 20\u00b0 tilt",
+            "value": "p013"
+          },
+          {
+            "label": "Comet orbit e=0.3, 55\u00b0 tilt",
+            "value": "p014"
+          },
+          {
+            "label": "Comet orbit e=0.3, 100\u00b0 tilt",
+            "value": "p015"
+          },
+          {
+            "label": "Comet orbit e=0.3, 150\u00b0 tilt",
+            "value": "p016"
+          },
+          {
+            "label": "Comet orbit e=0.5, 20\u00b0 tilt",
+            "value": "p017"
+          },
+          {
+            "label": "Comet orbit e=0.5, 55\u00b0 tilt",
+            "value": "p018"
+          },
+          {
+            "label": "Comet orbit e=0.5, 100\u00b0 tilt",
+            "value": "p019"
+          },
+          {
+            "label": "Comet orbit e=0.5, 150\u00b0 tilt",
+            "value": "p020"
+          },
+          {
+            "label": "Comet orbit e=0.7, 20\u00b0 tilt",
+            "value": "p021"
+          },
+          {
+            "label": "Comet orbit e=0.7, 55\u00b0 tilt",
+            "value": "p022"
+          },
+          {
+            "label": "Comet orbit e=0.7, 100\u00b0 tilt",
+            "value": "p023"
+          },
+          {
+            "label": "Comet orbit e=0.7, 150\u00b0 tilt",
+            "value": "p024"
+          },
+          {
+            "label": "Comet orbit e=0.85, 20\u00b0 tilt",
+            "value": "p025"
+          },
+          {
+            "label": "Comet orbit e=0.85, 55\u00b0 tilt",
+            "value": "p026"
+          },
+          {
+            "label": "Comet orbit e=0.85, 100\u00b0 tilt",
+            "value": "p027"
+          },
+          {
+            "label": "Comet orbit e=0.85, 150\u00b0 tilt",
+            "value": "p028"
+          },
+          {
+            "label": "Lissajous 1:2:3",
+            "value": "p029"
+          },
+          {
+            "label": "Lissajous 2:3:4",
+            "value": "p030"
+          },
+          {
+            "label": "Lissajous 3:2:1",
+            "value": "p031"
+          },
+          {
+            "label": "Lissajous 1:3:2",
+            "value": "p032"
+          },
+          {
+            "label": "Lissajous 2:1:3",
+            "value": "p033"
+          },
+          {
+            "label": "Lissajous 3:4:5",
+            "value": "p034"
+          },
+          {
+            "label": "Lissajous 1:1:2",
+            "value": "p035"
+          },
+          {
+            "label": "Lissajous 2:2:3",
+            "value": "p036"
+          },
+          {
+            "label": "Lissajous 3:3:2",
+            "value": "p037"
+          },
+          {
+            "label": "Lissajous 1:2:2",
+            "value": "p038"
+          },
+          {
+            "label": "Lissajous 4:3:2",
+            "value": "p039"
+          },
+          {
+            "label": "Lissajous 2:5:3",
+            "value": "p040"
+          },
+          {
+            "label": "Lissajous 3:1:4",
+            "value": "p041"
+          },
+          {
+            "label": "Lissajous 5:4:3",
+            "value": "p042"
+          },
+          {
+            "label": "Lissajous 1:4:3",
+            "value": "p043"
+          },
+          {
+            "label": "Lissajous 2:3:1",
+            "value": "p044"
+          },
+          {
+            "label": "Lissajous 4:1:3",
+            "value": "p045"
+          },
+          {
+            "label": "Lissajous 3:5:2",
+            "value": "p046"
+          },
+          {
+            "label": "Lissajous 5:2:4",
+            "value": "p047"
+          },
+          {
+            "label": "Lissajous 1:3:5",
+            "value": "p048"
+          },
+          {
+            "label": "Torus knot 2:3",
+            "value": "p049"
+          },
+          {
+            "label": "Torus knot 3:2",
+            "value": "p050"
+          },
+          {
+            "label": "Torus knot 2:5",
+            "value": "p051"
+          },
+          {
+            "label": "Torus knot 3:4",
+            "value": "p052"
+          },
+          {
+            "label": "Torus knot 4:3",
+            "value": "p053"
+          },
+          {
+            "label": "Torus knot 3:5",
+            "value": "p054"
+          },
+          {
+            "label": "Torus knot 5:2",
+            "value": "p055"
+          },
+          {
+            "label": "Torus knot 5:3",
+            "value": "p056"
+          },
+          {
+            "label": "Torus knot 2:7",
+            "value": "p057"
+          },
+          {
+            "label": "Torus knot 4:5",
+            "value": "p058"
+          },
+          {
+            "label": "Torus knot 3:7",
+            "value": "p059"
+          },
+          {
+            "label": "Torus knot 5:4",
+            "value": "p060"
+          },
+          {
+            "label": "Rose curve, 2 petal pattern",
+            "value": "p061"
+          },
+          {
+            "label": "Rose curve, 3 petal pattern",
+            "value": "p062"
+          },
+          {
+            "label": "Rose curve, 4 petal pattern",
+            "value": "p063"
+          },
+          {
+            "label": "Rose curve, 5 petal pattern",
+            "value": "p064"
+          },
+          {
+            "label": "Rose curve, 6 petal pattern",
+            "value": "p065"
+          },
+          {
+            "label": "Rose curve, 7 petal pattern",
+            "value": "p066"
+          },
+          {
+            "label": "Rose curve, 2.5 petal pattern",
+            "value": "p067"
+          },
+          {
+            "label": "Rose curve, 3.5 petal pattern",
+            "value": "p068"
+          },
+          {
+            "label": "Roller coaster corkscrew x3 (horizontal)",
+            "value": "p069"
+          },
+          {
+            "label": "Roller coaster corkscrew x4 (vertical)",
+            "value": "p070"
+          },
+          {
+            "label": "Roller coaster corkscrew x5 (horizontal)",
+            "value": "p071"
+          },
+          {
+            "label": "Roller coaster corkscrew x6 (vertical)",
+            "value": "p072"
+          },
+          {
+            "label": "Roller coaster corkscrew x8 (vertical)",
+            "value": "p073"
+          },
+          {
+            "label": "Roller coaster corkscrew x10 (vertical)",
+            "value": "p074"
+          },
+          {
+            "label": "Roller coaster corkscrew x12 (vertical)",
+            "value": "p075"
+          },
+          {
+            "label": "Roller coaster corkscrew x16 (vertical)",
+            "value": "p076"
+          },
+          {
+            "label": "Roller coaster hills x2",
+            "value": "p077"
+          },
+          {
+            "label": "Roller coaster hills x3",
+            "value": "p078"
+          },
+          {
+            "label": "Roller coaster hills x4",
+            "value": "p079"
+          },
+          {
+            "label": "Roller coaster hills x5",
+            "value": "p080"
+          },
+          {
+            "label": "Roller coaster hills x6",
+            "value": "p081"
+          },
+          {
+            "label": "Roller coaster hills x7",
+            "value": "p082"
+          },
+          {
+            "label": "Fly-by left to right",
+            "value": "p083"
+          },
+          {
+            "label": "Fly-by right to left",
+            "value": "p084"
+          },
+          {
+            "label": "Diagonal dive fly-by",
+            "value": "p085"
+          },
+          {
+            "label": "Deep sweeping fly-by",
+            "value": "p086"
+          },
+          {
+            "label": "Arching fly-by",
+            "value": "p087"
+          },
+          {
+            "label": "Approach from the distance",
+            "value": "p088"
+          },
+          {
+            "label": "Departure into the distance",
+            "value": "p089"
+          },
+          {
+            "label": "Big banking fly-by",
+            "value": "p090"
+          },
+          {
+            "label": "Curving return fly-by",
+            "value": "p091"
+          },
+          {
+            "label": "Sinking diagonal fly-by",
+            "value": "p092"
+          },
+          {
+            "label": "Figure eight, flat",
+            "value": "p093"
+          },
+          {
+            "label": "Figure eight, tilted",
+            "value": "p094"
+          },
+          {
+            "label": "Lemniscate loop, flat",
+            "value": "p095"
+          },
+          {
+            "label": "Lemniscate loop, banked",
+            "value": "p096"
+          },
+          {
+            "label": "Gentle hover drift",
+            "value": "p097"
+          },
+          {
+            "label": "Patrol box (wide hover)",
+            "value": "p098"
+          },
+          {
+            "label": "Slow figure hover",
+            "value": "p099"
+          },
+          {
+            "label": "Lazy circle hover",
+            "value": "p100"
+          }
+        ]
+      },
+      "model1_speed": {
+        "order": 111,
+        "text": "MODEL 1: Flight Speed",
+        "type": "slider",
+        "value": 1.0,
+        "min": 0,
+        "max": 10,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "model1_reverse": {
+        "order": 112,
+        "text": "MODEL 1: Reverse Direction",
+        "type": "bool",
+        "value": false
+      },
+      "model1_phase": {
+        "order": 113,
+        "text": "MODEL 1: Start Position On Path (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_radius": {
+        "order": 114,
+        "text": "MODEL 1: Path Size",
+        "type": "slider",
+        "value": 55,
+        "min": 5,
+        "max": 250,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_stretchx": {
+        "order": 115,
+        "text": "MODEL 1: Path Stretch X (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_stretchy": {
+        "order": 116,
+        "text": "MODEL 1: Path Stretch Y (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_stretchz": {
+        "order": 117,
+        "text": "MODEL 1: Path Stretch Z (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_pathyaw": {
+        "order": 118,
+        "text": "MODEL 1: Rotate Whole Path: Yaw",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_pathpitch": {
+        "order": 119,
+        "text": "MODEL 1: Rotate Whole Path: Pitch",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_pathroll": {
+        "order": 120,
+        "text": "MODEL 1: Rotate Whole Path: Roll",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_height": {
+        "order": 121,
+        "text": "MODEL 1: Height Offset",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_x": {
+        "order": 122,
+        "text": "MODEL 1: Position X",
+        "type": "slider",
+        "value": 0,
+        "min": -150,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_y": {
+        "order": 123,
+        "text": "MODEL 1: Position Y",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_z": {
+        "order": 124,
+        "text": "MODEL 1: Position Z (depth)",
+        "type": "slider",
+        "value": 0,
+        "min": -150,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_yaw": {
+        "order": 125,
+        "text": "MODEL 1: Fix Model Facing: Yaw",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_pitch": {
+        "order": 126,
+        "text": "MODEL 1: Fix Model Facing: Pitch",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_roll": {
+        "order": 127,
+        "text": "MODEL 1: Fix Model Facing: Roll",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_bank": {
+        "order": 128,
+        "text": "MODEL 1: Banking Into Turns (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_autolevel": {
+        "order": 129,
+        "text": "MODEL 1: Auto-Level Horizon (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_smooth": {
+        "order": 130,
+        "text": "MODEL 1: Motion Smoothing (low = silkier)",
+        "type": "slider",
+        "value": 6,
+        "min": 1,
+        "max": 30,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_spin": {
+        "order": 131,
+        "text": "MODEL 1: Barrel-Roll Spin (degrees per second)",
+        "type": "slider",
+        "value": 0,
+        "min": -180,
+        "max": 180,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_bob": {
+        "order": 132,
+        "text": "MODEL 1: Gentle Bobbing",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 10,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "model2_model": {
+        "order": 133,
+        "text": "MODEL 2: Model or Folder (from the models folder)",
+        "type": "combo",
+        "value": "none",
+        "options": [
+          {
+            "label": "None",
+            "value": "none"
+          },
+          {
+            "label": "Built-in demo starship",
+            "value": "builtin"
+          }
+        ],
+        "dynamicOptions": "models"
+      },
+      "model2_scale": {
+        "order": 134,
+        "text": "MODEL 2: Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 5,
+        "max": 2000,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_path": {
+        "order": 135,
+        "text": "MODEL 2: Flight Path (100 choices)",
+        "type": "combo",
+        "value": "p050",
+        "options": [
+          {
+            "label": "Circular orbit, 0\u00b0 inclination",
+            "value": "p001"
+          },
+          {
+            "label": "Circular orbit, 15\u00b0 inclination",
+            "value": "p002"
+          },
+          {
+            "label": "Circular orbit, 30\u00b0 inclination",
+            "value": "p003"
+          },
+          {
+            "label": "Circular orbit, 45\u00b0 inclination",
+            "value": "p004"
+          },
+          {
+            "label": "Circular orbit, 60\u00b0 inclination",
+            "value": "p005"
+          },
+          {
+            "label": "Circular orbit, 75\u00b0 inclination",
+            "value": "p006"
+          },
+          {
+            "label": "Circular orbit, 90\u00b0 inclination",
+            "value": "p007"
+          },
+          {
+            "label": "Circular orbit, 105\u00b0 inclination",
+            "value": "p008"
+          },
+          {
+            "label": "Circular orbit, 120\u00b0 inclination",
+            "value": "p009"
+          },
+          {
+            "label": "Circular orbit, 135\u00b0 inclination",
+            "value": "p010"
+          },
+          {
+            "label": "Circular orbit, 150\u00b0 inclination",
+            "value": "p011"
+          },
+          {
+            "label": "Circular orbit, 165\u00b0 inclination",
+            "value": "p012"
+          },
+          {
+            "label": "Comet orbit e=0.3, 20\u00b0 tilt",
+            "value": "p013"
+          },
+          {
+            "label": "Comet orbit e=0.3, 55\u00b0 tilt",
+            "value": "p014"
+          },
+          {
+            "label": "Comet orbit e=0.3, 100\u00b0 tilt",
+            "value": "p015"
+          },
+          {
+            "label": "Comet orbit e=0.3, 150\u00b0 tilt",
+            "value": "p016"
+          },
+          {
+            "label": "Comet orbit e=0.5, 20\u00b0 tilt",
+            "value": "p017"
+          },
+          {
+            "label": "Comet orbit e=0.5, 55\u00b0 tilt",
+            "value": "p018"
+          },
+          {
+            "label": "Comet orbit e=0.5, 100\u00b0 tilt",
+            "value": "p019"
+          },
+          {
+            "label": "Comet orbit e=0.5, 150\u00b0 tilt",
+            "value": "p020"
+          },
+          {
+            "label": "Comet orbit e=0.7, 20\u00b0 tilt",
+            "value": "p021"
+          },
+          {
+            "label": "Comet orbit e=0.7, 55\u00b0 tilt",
+            "value": "p022"
+          },
+          {
+            "label": "Comet orbit e=0.7, 100\u00b0 tilt",
+            "value": "p023"
+          },
+          {
+            "label": "Comet orbit e=0.7, 150\u00b0 tilt",
+            "value": "p024"
+          },
+          {
+            "label": "Comet orbit e=0.85, 20\u00b0 tilt",
+            "value": "p025"
+          },
+          {
+            "label": "Comet orbit e=0.85, 55\u00b0 tilt",
+            "value": "p026"
+          },
+          {
+            "label": "Comet orbit e=0.85, 100\u00b0 tilt",
+            "value": "p027"
+          },
+          {
+            "label": "Comet orbit e=0.85, 150\u00b0 tilt",
+            "value": "p028"
+          },
+          {
+            "label": "Lissajous 1:2:3",
+            "value": "p029"
+          },
+          {
+            "label": "Lissajous 2:3:4",
+            "value": "p030"
+          },
+          {
+            "label": "Lissajous 3:2:1",
+            "value": "p031"
+          },
+          {
+            "label": "Lissajous 1:3:2",
+            "value": "p032"
+          },
+          {
+            "label": "Lissajous 2:1:3",
+            "value": "p033"
+          },
+          {
+            "label": "Lissajous 3:4:5",
+            "value": "p034"
+          },
+          {
+            "label": "Lissajous 1:1:2",
+            "value": "p035"
+          },
+          {
+            "label": "Lissajous 2:2:3",
+            "value": "p036"
+          },
+          {
+            "label": "Lissajous 3:3:2",
+            "value": "p037"
+          },
+          {
+            "label": "Lissajous 1:2:2",
+            "value": "p038"
+          },
+          {
+            "label": "Lissajous 4:3:2",
+            "value": "p039"
+          },
+          {
+            "label": "Lissajous 2:5:3",
+            "value": "p040"
+          },
+          {
+            "label": "Lissajous 3:1:4",
+            "value": "p041"
+          },
+          {
+            "label": "Lissajous 5:4:3",
+            "value": "p042"
+          },
+          {
+            "label": "Lissajous 1:4:3",
+            "value": "p043"
+          },
+          {
+            "label": "Lissajous 2:3:1",
+            "value": "p044"
+          },
+          {
+            "label": "Lissajous 4:1:3",
+            "value": "p045"
+          },
+          {
+            "label": "Lissajous 3:5:2",
+            "value": "p046"
+          },
+          {
+            "label": "Lissajous 5:2:4",
+            "value": "p047"
+          },
+          {
+            "label": "Lissajous 1:3:5",
+            "value": "p048"
+          },
+          {
+            "label": "Torus knot 2:3",
+            "value": "p049"
+          },
+          {
+            "label": "Torus knot 3:2",
+            "value": "p050"
+          },
+          {
+            "label": "Torus knot 2:5",
+            "value": "p051"
+          },
+          {
+            "label": "Torus knot 3:4",
+            "value": "p052"
+          },
+          {
+            "label": "Torus knot 4:3",
+            "value": "p053"
+          },
+          {
+            "label": "Torus knot 3:5",
+            "value": "p054"
+          },
+          {
+            "label": "Torus knot 5:2",
+            "value": "p055"
+          },
+          {
+            "label": "Torus knot 5:3",
+            "value": "p056"
+          },
+          {
+            "label": "Torus knot 2:7",
+            "value": "p057"
+          },
+          {
+            "label": "Torus knot 4:5",
+            "value": "p058"
+          },
+          {
+            "label": "Torus knot 3:7",
+            "value": "p059"
+          },
+          {
+            "label": "Torus knot 5:4",
+            "value": "p060"
+          },
+          {
+            "label": "Rose curve, 2 petal pattern",
+            "value": "p061"
+          },
+          {
+            "label": "Rose curve, 3 petal pattern",
+            "value": "p062"
+          },
+          {
+            "label": "Rose curve, 4 petal pattern",
+            "value": "p063"
+          },
+          {
+            "label": "Rose curve, 5 petal pattern",
+            "value": "p064"
+          },
+          {
+            "label": "Rose curve, 6 petal pattern",
+            "value": "p065"
+          },
+          {
+            "label": "Rose curve, 7 petal pattern",
+            "value": "p066"
+          },
+          {
+            "label": "Rose curve, 2.5 petal pattern",
+            "value": "p067"
+          },
+          {
+            "label": "Rose curve, 3.5 petal pattern",
+            "value": "p068"
+          },
+          {
+            "label": "Roller coaster corkscrew x3 (horizontal)",
+            "value": "p069"
+          },
+          {
+            "label": "Roller coaster corkscrew x4 (vertical)",
+            "value": "p070"
+          },
+          {
+            "label": "Roller coaster corkscrew x5 (horizontal)",
+            "value": "p071"
+          },
+          {
+            "label": "Roller coaster corkscrew x6 (vertical)",
+            "value": "p072"
+          },
+          {
+            "label": "Roller coaster corkscrew x8 (vertical)",
+            "value": "p073"
+          },
+          {
+            "label": "Roller coaster corkscrew x10 (vertical)",
+            "value": "p074"
+          },
+          {
+            "label": "Roller coaster corkscrew x12 (vertical)",
+            "value": "p075"
+          },
+          {
+            "label": "Roller coaster corkscrew x16 (vertical)",
+            "value": "p076"
+          },
+          {
+            "label": "Roller coaster hills x2",
+            "value": "p077"
+          },
+          {
+            "label": "Roller coaster hills x3",
+            "value": "p078"
+          },
+          {
+            "label": "Roller coaster hills x4",
+            "value": "p079"
+          },
+          {
+            "label": "Roller coaster hills x5",
+            "value": "p080"
+          },
+          {
+            "label": "Roller coaster hills x6",
+            "value": "p081"
+          },
+          {
+            "label": "Roller coaster hills x7",
+            "value": "p082"
+          },
+          {
+            "label": "Fly-by left to right",
+            "value": "p083"
+          },
+          {
+            "label": "Fly-by right to left",
+            "value": "p084"
+          },
+          {
+            "label": "Diagonal dive fly-by",
+            "value": "p085"
+          },
+          {
+            "label": "Deep sweeping fly-by",
+            "value": "p086"
+          },
+          {
+            "label": "Arching fly-by",
+            "value": "p087"
+          },
+          {
+            "label": "Approach from the distance",
+            "value": "p088"
+          },
+          {
+            "label": "Departure into the distance",
+            "value": "p089"
+          },
+          {
+            "label": "Big banking fly-by",
+            "value": "p090"
+          },
+          {
+            "label": "Curving return fly-by",
+            "value": "p091"
+          },
+          {
+            "label": "Sinking diagonal fly-by",
+            "value": "p092"
+          },
+          {
+            "label": "Figure eight, flat",
+            "value": "p093"
+          },
+          {
+            "label": "Figure eight, tilted",
+            "value": "p094"
+          },
+          {
+            "label": "Lemniscate loop, flat",
+            "value": "p095"
+          },
+          {
+            "label": "Lemniscate loop, banked",
+            "value": "p096"
+          },
+          {
+            "label": "Gentle hover drift",
+            "value": "p097"
+          },
+          {
+            "label": "Patrol box (wide hover)",
+            "value": "p098"
+          },
+          {
+            "label": "Slow figure hover",
+            "value": "p099"
+          },
+          {
+            "label": "Lazy circle hover",
+            "value": "p100"
+          }
+        ]
+      },
+      "model2_speed": {
+        "order": 136,
+        "text": "MODEL 2: Flight Speed",
+        "type": "slider",
+        "value": 1.0,
+        "min": 0,
+        "max": 10,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "model2_reverse": {
+        "order": 137,
+        "text": "MODEL 2: Reverse Direction",
+        "type": "bool",
+        "value": false
+      },
+      "model2_phase": {
+        "order": 138,
+        "text": "MODEL 2: Start Position On Path (%)",
+        "type": "slider",
+        "value": 33,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_radius": {
+        "order": 139,
+        "text": "MODEL 2: Path Size",
+        "type": "slider",
+        "value": 55,
+        "min": 5,
+        "max": 250,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_stretchx": {
+        "order": 140,
+        "text": "MODEL 2: Path Stretch X (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_stretchy": {
+        "order": 141,
+        "text": "MODEL 2: Path Stretch Y (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_stretchz": {
+        "order": 142,
+        "text": "MODEL 2: Path Stretch Z (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_pathyaw": {
+        "order": 143,
+        "text": "MODEL 2: Rotate Whole Path: Yaw",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_pathpitch": {
+        "order": 144,
+        "text": "MODEL 2: Rotate Whole Path: Pitch",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_pathroll": {
+        "order": 145,
+        "text": "MODEL 2: Rotate Whole Path: Roll",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_height": {
+        "order": 146,
+        "text": "MODEL 2: Height Offset",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_x": {
+        "order": 147,
+        "text": "MODEL 2: Position X",
+        "type": "slider",
+        "value": 0,
+        "min": -150,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_y": {
+        "order": 148,
+        "text": "MODEL 2: Position Y",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_z": {
+        "order": 149,
+        "text": "MODEL 2: Position Z (depth)",
+        "type": "slider",
+        "value": 0,
+        "min": -150,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_yaw": {
+        "order": 150,
+        "text": "MODEL 2: Fix Model Facing: Yaw",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_pitch": {
+        "order": 151,
+        "text": "MODEL 2: Fix Model Facing: Pitch",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_roll": {
+        "order": 152,
+        "text": "MODEL 2: Fix Model Facing: Roll",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_bank": {
+        "order": 153,
+        "text": "MODEL 2: Banking Into Turns (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_autolevel": {
+        "order": 154,
+        "text": "MODEL 2: Auto-Level Horizon (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_smooth": {
+        "order": 155,
+        "text": "MODEL 2: Motion Smoothing (low = silkier)",
+        "type": "slider",
+        "value": 6,
+        "min": 1,
+        "max": 30,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_spin": {
+        "order": 156,
+        "text": "MODEL 2: Barrel-Roll Spin (degrees per second)",
+        "type": "slider",
+        "value": 0,
+        "min": -180,
+        "max": 180,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_bob": {
+        "order": 157,
+        "text": "MODEL 2: Gentle Bobbing",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 10,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "model3_model": {
+        "order": 158,
+        "text": "MODEL 3: Model or Folder (from the models folder)",
+        "type": "combo",
+        "value": "none",
+        "options": [
+          {
+            "label": "None",
+            "value": "none"
+          },
+          {
+            "label": "Built-in demo starship",
+            "value": "builtin"
+          }
+        ],
+        "dynamicOptions": "models"
+      },
+      "model3_scale": {
+        "order": 159,
+        "text": "MODEL 3: Size (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 5,
+        "max": 2000,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_path": {
+        "order": 160,
+        "text": "MODEL 3: Flight Path (100 choices)",
+        "type": "combo",
+        "value": "p080",
+        "options": [
+          {
+            "label": "Circular orbit, 0\u00b0 inclination",
+            "value": "p001"
+          },
+          {
+            "label": "Circular orbit, 15\u00b0 inclination",
+            "value": "p002"
+          },
+          {
+            "label": "Circular orbit, 30\u00b0 inclination",
+            "value": "p003"
+          },
+          {
+            "label": "Circular orbit, 45\u00b0 inclination",
+            "value": "p004"
+          },
+          {
+            "label": "Circular orbit, 60\u00b0 inclination",
+            "value": "p005"
+          },
+          {
+            "label": "Circular orbit, 75\u00b0 inclination",
+            "value": "p006"
+          },
+          {
+            "label": "Circular orbit, 90\u00b0 inclination",
+            "value": "p007"
+          },
+          {
+            "label": "Circular orbit, 105\u00b0 inclination",
+            "value": "p008"
+          },
+          {
+            "label": "Circular orbit, 120\u00b0 inclination",
+            "value": "p009"
+          },
+          {
+            "label": "Circular orbit, 135\u00b0 inclination",
+            "value": "p010"
+          },
+          {
+            "label": "Circular orbit, 150\u00b0 inclination",
+            "value": "p011"
+          },
+          {
+            "label": "Circular orbit, 165\u00b0 inclination",
+            "value": "p012"
+          },
+          {
+            "label": "Comet orbit e=0.3, 20\u00b0 tilt",
+            "value": "p013"
+          },
+          {
+            "label": "Comet orbit e=0.3, 55\u00b0 tilt",
+            "value": "p014"
+          },
+          {
+            "label": "Comet orbit e=0.3, 100\u00b0 tilt",
+            "value": "p015"
+          },
+          {
+            "label": "Comet orbit e=0.3, 150\u00b0 tilt",
+            "value": "p016"
+          },
+          {
+            "label": "Comet orbit e=0.5, 20\u00b0 tilt",
+            "value": "p017"
+          },
+          {
+            "label": "Comet orbit e=0.5, 55\u00b0 tilt",
+            "value": "p018"
+          },
+          {
+            "label": "Comet orbit e=0.5, 100\u00b0 tilt",
+            "value": "p019"
+          },
+          {
+            "label": "Comet orbit e=0.5, 150\u00b0 tilt",
+            "value": "p020"
+          },
+          {
+            "label": "Comet orbit e=0.7, 20\u00b0 tilt",
+            "value": "p021"
+          },
+          {
+            "label": "Comet orbit e=0.7, 55\u00b0 tilt",
+            "value": "p022"
+          },
+          {
+            "label": "Comet orbit e=0.7, 100\u00b0 tilt",
+            "value": "p023"
+          },
+          {
+            "label": "Comet orbit e=0.7, 150\u00b0 tilt",
+            "value": "p024"
+          },
+          {
+            "label": "Comet orbit e=0.85, 20\u00b0 tilt",
+            "value": "p025"
+          },
+          {
+            "label": "Comet orbit e=0.85, 55\u00b0 tilt",
+            "value": "p026"
+          },
+          {
+            "label": "Comet orbit e=0.85, 100\u00b0 tilt",
+            "value": "p027"
+          },
+          {
+            "label": "Comet orbit e=0.85, 150\u00b0 tilt",
+            "value": "p028"
+          },
+          {
+            "label": "Lissajous 1:2:3",
+            "value": "p029"
+          },
+          {
+            "label": "Lissajous 2:3:4",
+            "value": "p030"
+          },
+          {
+            "label": "Lissajous 3:2:1",
+            "value": "p031"
+          },
+          {
+            "label": "Lissajous 1:3:2",
+            "value": "p032"
+          },
+          {
+            "label": "Lissajous 2:1:3",
+            "value": "p033"
+          },
+          {
+            "label": "Lissajous 3:4:5",
+            "value": "p034"
+          },
+          {
+            "label": "Lissajous 1:1:2",
+            "value": "p035"
+          },
+          {
+            "label": "Lissajous 2:2:3",
+            "value": "p036"
+          },
+          {
+            "label": "Lissajous 3:3:2",
+            "value": "p037"
+          },
+          {
+            "label": "Lissajous 1:2:2",
+            "value": "p038"
+          },
+          {
+            "label": "Lissajous 4:3:2",
+            "value": "p039"
+          },
+          {
+            "label": "Lissajous 2:5:3",
+            "value": "p040"
+          },
+          {
+            "label": "Lissajous 3:1:4",
+            "value": "p041"
+          },
+          {
+            "label": "Lissajous 5:4:3",
+            "value": "p042"
+          },
+          {
+            "label": "Lissajous 1:4:3",
+            "value": "p043"
+          },
+          {
+            "label": "Lissajous 2:3:1",
+            "value": "p044"
+          },
+          {
+            "label": "Lissajous 4:1:3",
+            "value": "p045"
+          },
+          {
+            "label": "Lissajous 3:5:2",
+            "value": "p046"
+          },
+          {
+            "label": "Lissajous 5:2:4",
+            "value": "p047"
+          },
+          {
+            "label": "Lissajous 1:3:5",
+            "value": "p048"
+          },
+          {
+            "label": "Torus knot 2:3",
+            "value": "p049"
+          },
+          {
+            "label": "Torus knot 3:2",
+            "value": "p050"
+          },
+          {
+            "label": "Torus knot 2:5",
+            "value": "p051"
+          },
+          {
+            "label": "Torus knot 3:4",
+            "value": "p052"
+          },
+          {
+            "label": "Torus knot 4:3",
+            "value": "p053"
+          },
+          {
+            "label": "Torus knot 3:5",
+            "value": "p054"
+          },
+          {
+            "label": "Torus knot 5:2",
+            "value": "p055"
+          },
+          {
+            "label": "Torus knot 5:3",
+            "value": "p056"
+          },
+          {
+            "label": "Torus knot 2:7",
+            "value": "p057"
+          },
+          {
+            "label": "Torus knot 4:5",
+            "value": "p058"
+          },
+          {
+            "label": "Torus knot 3:7",
+            "value": "p059"
+          },
+          {
+            "label": "Torus knot 5:4",
+            "value": "p060"
+          },
+          {
+            "label": "Rose curve, 2 petal pattern",
+            "value": "p061"
+          },
+          {
+            "label": "Rose curve, 3 petal pattern",
+            "value": "p062"
+          },
+          {
+            "label": "Rose curve, 4 petal pattern",
+            "value": "p063"
+          },
+          {
+            "label": "Rose curve, 5 petal pattern",
+            "value": "p064"
+          },
+          {
+            "label": "Rose curve, 6 petal pattern",
+            "value": "p065"
+          },
+          {
+            "label": "Rose curve, 7 petal pattern",
+            "value": "p066"
+          },
+          {
+            "label": "Rose curve, 2.5 petal pattern",
+            "value": "p067"
+          },
+          {
+            "label": "Rose curve, 3.5 petal pattern",
+            "value": "p068"
+          },
+          {
+            "label": "Roller coaster corkscrew x3 (horizontal)",
+            "value": "p069"
+          },
+          {
+            "label": "Roller coaster corkscrew x4 (vertical)",
+            "value": "p070"
+          },
+          {
+            "label": "Roller coaster corkscrew x5 (horizontal)",
+            "value": "p071"
+          },
+          {
+            "label": "Roller coaster corkscrew x6 (vertical)",
+            "value": "p072"
+          },
+          {
+            "label": "Roller coaster corkscrew x8 (vertical)",
+            "value": "p073"
+          },
+          {
+            "label": "Roller coaster corkscrew x10 (vertical)",
+            "value": "p074"
+          },
+          {
+            "label": "Roller coaster corkscrew x12 (vertical)",
+            "value": "p075"
+          },
+          {
+            "label": "Roller coaster corkscrew x16 (vertical)",
+            "value": "p076"
+          },
+          {
+            "label": "Roller coaster hills x2",
+            "value": "p077"
+          },
+          {
+            "label": "Roller coaster hills x3",
+            "value": "p078"
+          },
+          {
+            "label": "Roller coaster hills x4",
+            "value": "p079"
+          },
+          {
+            "label": "Roller coaster hills x5",
+            "value": "p080"
+          },
+          {
+            "label": "Roller coaster hills x6",
+            "value": "p081"
+          },
+          {
+            "label": "Roller coaster hills x7",
+            "value": "p082"
+          },
+          {
+            "label": "Fly-by left to right",
+            "value": "p083"
+          },
+          {
+            "label": "Fly-by right to left",
+            "value": "p084"
+          },
+          {
+            "label": "Diagonal dive fly-by",
+            "value": "p085"
+          },
+          {
+            "label": "Deep sweeping fly-by",
+            "value": "p086"
+          },
+          {
+            "label": "Arching fly-by",
+            "value": "p087"
+          },
+          {
+            "label": "Approach from the distance",
+            "value": "p088"
+          },
+          {
+            "label": "Departure into the distance",
+            "value": "p089"
+          },
+          {
+            "label": "Big banking fly-by",
+            "value": "p090"
+          },
+          {
+            "label": "Curving return fly-by",
+            "value": "p091"
+          },
+          {
+            "label": "Sinking diagonal fly-by",
+            "value": "p092"
+          },
+          {
+            "label": "Figure eight, flat",
+            "value": "p093"
+          },
+          {
+            "label": "Figure eight, tilted",
+            "value": "p094"
+          },
+          {
+            "label": "Lemniscate loop, flat",
+            "value": "p095"
+          },
+          {
+            "label": "Lemniscate loop, banked",
+            "value": "p096"
+          },
+          {
+            "label": "Gentle hover drift",
+            "value": "p097"
+          },
+          {
+            "label": "Patrol box (wide hover)",
+            "value": "p098"
+          },
+          {
+            "label": "Slow figure hover",
+            "value": "p099"
+          },
+          {
+            "label": "Lazy circle hover",
+            "value": "p100"
+          }
+        ]
+      },
+      "model3_speed": {
+        "order": 161,
+        "text": "MODEL 3: Flight Speed",
+        "type": "slider",
+        "value": 1.0,
+        "min": 0,
+        "max": 10,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "model3_reverse": {
+        "order": 162,
+        "text": "MODEL 3: Reverse Direction",
+        "type": "bool",
+        "value": false
+      },
+      "model3_phase": {
+        "order": 163,
+        "text": "MODEL 3: Start Position On Path (%)",
+        "type": "slider",
+        "value": 66,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_radius": {
+        "order": 164,
+        "text": "MODEL 3: Path Size",
+        "type": "slider",
+        "value": 55,
+        "min": 5,
+        "max": 250,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_stretchx": {
+        "order": 165,
+        "text": "MODEL 3: Path Stretch X (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_stretchy": {
+        "order": 166,
+        "text": "MODEL 3: Path Stretch Y (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_stretchz": {
+        "order": 167,
+        "text": "MODEL 3: Path Stretch Z (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 10,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_pathyaw": {
+        "order": 168,
+        "text": "MODEL 3: Rotate Whole Path: Yaw",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_pathpitch": {
+        "order": 169,
+        "text": "MODEL 3: Rotate Whole Path: Pitch",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_pathroll": {
+        "order": 170,
+        "text": "MODEL 3: Rotate Whole Path: Roll",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_height": {
+        "order": 171,
+        "text": "MODEL 3: Height Offset",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_x": {
+        "order": 172,
+        "text": "MODEL 3: Position X",
+        "type": "slider",
+        "value": 0,
+        "min": -150,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_y": {
+        "order": 173,
+        "text": "MODEL 3: Position Y",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_z": {
+        "order": 174,
+        "text": "MODEL 3: Position Z (depth)",
+        "type": "slider",
+        "value": 0,
+        "min": -150,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_yaw": {
+        "order": 175,
+        "text": "MODEL 3: Fix Model Facing: Yaw",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_pitch": {
+        "order": 176,
+        "text": "MODEL 3: Fix Model Facing: Pitch",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_roll": {
+        "order": 177,
+        "text": "MODEL 3: Fix Model Facing: Roll",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_bank": {
+        "order": 178,
+        "text": "MODEL 3: Banking Into Turns (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_autolevel": {
+        "order": 179,
+        "text": "MODEL 3: Auto-Level Horizon (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_smooth": {
+        "order": 180,
+        "text": "MODEL 3: Motion Smoothing (low = silkier)",
+        "type": "slider",
+        "value": 6,
+        "min": 1,
+        "max": 30,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_spin": {
+        "order": 181,
+        "text": "MODEL 3: Barrel-Roll Spin (degrees per second)",
+        "type": "slider",
+        "value": 0,
+        "min": -180,
+        "max": 180,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_bob": {
+        "order": 182,
+        "text": "MODEL 3: Gentle Bobbing",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 10,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "bloom": {
+        "order": 183,
+        "text": "BLOOM: Strength (%)",
+        "type": "slider",
+        "value": 90,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "bloomradius": {
+        "order": 184,
+        "text": "BLOOM: Radius (%)",
+        "type": "slider",
+        "value": 60,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "bloomthreshold": {
+        "order": 185,
+        "text": "BLOOM: Threshold (%)",
+        "type": "slider",
+        "value": 70,
+        "min": 0,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "exposure": {
+        "order": 186,
+        "text": "POST: Exposure",
+        "type": "slider",
+        "value": 1.0,
+        "min": 0.2,
+        "max": 3,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "tonemap": {
+        "order": 187,
+        "text": "POST: Tone Mapping",
+        "type": "combo",
+        "value": "2",
+        "options": [
+          {
+            "label": "Off",
+            "value": "0"
+          },
+          {
+            "label": "Reinhard",
+            "value": "1"
+          },
+          {
+            "label": "Filmic ACES (default)",
+            "value": "2"
+          },
+          {
+            "label": "AgX",
+            "value": "3"
+          }
+        ]
+      },
+      "contrast": {
+        "order": 188,
+        "text": "POST: Contrast (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 50,
+        "max": 200,
+        "fraction": false,
+        "editable": true
+      },
+      "saturation": {
+        "order": 189,
+        "text": "POST: Saturation (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 250,
+        "fraction": false,
+        "editable": true
+      },
+      "chroma": {
+        "order": 190,
+        "text": "POST: Chromatic Aberration (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "lensdist": {
+        "order": 191,
+        "text": "POST: Barrel Lens Distortion",
+        "type": "slider",
+        "value": 0,
+        "min": -50,
+        "max": 50,
+        "fraction": false,
+        "editable": true
+      },
+      "swirl": {
+        "order": 192,
+        "text": "POST: Swirl / Twist Distortion",
+        "type": "slider",
+        "value": 0,
+        "min": -100,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "swirlradius": {
+        "order": 193,
+        "text": "POST: Swirl Radius (%)",
+        "type": "slider",
+        "value": 50,
+        "min": 10,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "swirlspeed": {
+        "order": 194,
+        "text": "POST: Swirl Pulse Speed (0 = static)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 3,
+        "fraction": true,
+        "editable": true,
+        "precision": 2
+      },
+      "zoomblur": {
+        "order": 195,
+        "text": "POST: Warp Zoom Blur (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "ripple": {
+        "order": 196,
+        "text": "POST: Heat Ripple (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "ripplespeed": {
+        "order": 197,
+        "text": "POST: Ripple Speed",
+        "type": "slider",
+        "value": 1,
+        "min": 0.1,
+        "max": 5,
+        "fraction": true,
+        "editable": true,
+        "precision": 1
+      },
+      "pixelate": {
+        "order": 198,
+        "text": "POST: Pixelate (px, 1 = off)",
+        "type": "slider",
+        "value": 1,
+        "min": 1,
+        "max": 16,
+        "fraction": false,
+        "editable": true
+      },
+      "scanlines": {
+        "order": 199,
+        "text": "POST: Scanlines (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "grain": {
+        "order": 200,
+        "text": "POST: Film Grain (%)",
+        "type": "slider",
+        "value": 8,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "vignette": {
+        "order": 201,
+        "text": "POST: Vignette (%)",
+        "type": "slider",
+        "value": 35,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "vigradius": {
+        "order": 202,
+        "text": "POST: Vignette Radius (%)",
+        "type": "slider",
+        "value": 85,
+        "min": 30,
+        "max": 150,
+        "fraction": false,
+        "editable": true
+      },
+      "renderscale": {
+        "order": 203,
+        "text": "PERF: Render Resolution (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 40,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      }
+    }
+  },
+  "tags": [
+    "Sci-Fi"
+  ],
+  "title": "Galaxy Three.js + Models",
+  "type": "web"
+}
