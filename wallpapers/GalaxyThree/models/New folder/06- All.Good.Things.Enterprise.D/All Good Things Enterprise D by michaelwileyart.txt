@@ -1,0 +1,29 @@
+Title: All Good Things Enterprise D
+URL: http://sketchfab.com/3d-models/all-good-things-enterprise-d-f005d757d95a4792b3412e2e2af63302
+Author: https://sketchfab.com/michaelwileyart
+
+Vertices: 15712
+Polygons: 31310
+Animations: 0
+
+Download Date: 08/12/2026
+Download Format: GLTF
+Download Path: D:\Games\3d_Ripper_Pro_v110b\Downloads\michaelwileyart\06- All.Good.Things.Enterprise.D\
+Download File: f005d757d95a4792b3412e2e2af63302_Textured.gltf
+
+Textures: 15
+#1: 0a319539dc4a474db42a0bbfce91019a_R_AGTbottomsaucer_spec.tga.png
+#2: 248014783c194bc8b693b9788558ce9d_RGB_AGTtopsaucer_glow.png
+#3: 3acd8357f2fa4d77b50bbf3860e562d3_RGB_sechull_ILLUM.tga.png
+#4: 443af5e9ddde45b6b203abd25dd3b68b_RGB_AGTbottomsaucer_glow.png
+#5: 462739d1fe2b4b8aab102245c4fae258_RGB_AGTbits_glow.tga.png
+#6: 46cbea465936486d9af5cec8b3f19b9b_R_AGTtopsaucer_spec.png
+#7: 4ed2d939f2d6461890545126346406b0_RGB_AGTtopsaucer_ILLUM.tga.png
+#8: 6e95ec1df51143f8b6ef251ad4b853b5_R_agtblankID_spec.tga.png
+#9: 846744322be8401e89f2dc9163f47eff_RGB_agtenterpriseID_ILLUM.tga.png
+#10: 86f44cbf60474053a5c466d161ef14b3_RGB_AGTbits_ILLUM.tga.png
+#11: 8d36da0a1e944ec4994479685ca08580_RGB_AGTbottomsaucer_ILLUM.tga.png
+#12: 92d6c80ad8914e8c98e4b882c0a41e8e_RGB_agtenterpriseID_glow.tga.png
+#13: a2984fc6b9104aac84f5b794e593b471_R_sechull_spec.tga.png
+#14: c6e7980325a140fb91fc15daf9920a27_R_AGTbits_spec.tga.png
+#15: fd3ff20dffdf4315a712e17bc51efbb2_RGB_sechull_glow.tga.png

@@ -1,5 +1,5 @@
 {
-  "description": "Live Desktop Model Viewer: Three.js galaxy + 3D model flight paths (100 paths, GLB/GLTF/OBJ/FBX/DAE/STL/PLY/3DS, folders with textures).",
+  "description": "Live Desktop Model Viewer: Three.js galaxy + 3D model flight paths (226 paths including chase/dogfight engagements), 23 chase cameras, dotted path preview lines, GLB/GLTF/OBJ/FBX/DAE/STL/PLY/3DS models and texture folders.",
   "file": "index.html",
   "general": {
     "properties": {
@@ -1022,8 +1022,230 @@
         "fraction": false,
         "editable": true
       },
-      "model1_model": {
+      "cam_mode": {
         "order": 108,
+        "text": "CAMERA: Follow Mode (Off = normal view)",
+        "type": "combo",
+        "value": "off",
+        "options": [
+          {
+            "label": "Off (normal view)",
+            "value": "off"
+          },
+          {
+            "label": "1. Glide chase",
+            "value": "c01"
+          },
+          {
+            "label": "2. Tight chase",
+            "value": "c02"
+          },
+          {
+            "label": "3. High chase",
+            "value": "c03"
+          },
+          {
+            "label": "4. Low chase",
+            "value": "c04"
+          },
+          {
+            "label": "5. Drag-back chase",
+            "value": "c05"
+          },
+          {
+            "label": "6. FPV drone",
+            "value": "c06"
+          },
+          {
+            "label": "7. Side tracking",
+            "value": "c07"
+          },
+          {
+            "label": "8. Wingtip cam",
+            "value": "c08"
+          },
+          {
+            "label": "9. Lead cam",
+            "value": "c09"
+          },
+          {
+            "label": "10. Diagonal follow",
+            "value": "c10"
+          },
+          {
+            "label": "11. Wide action shot (fixed position)",
+            "value": "c11"
+          },
+          {
+            "label": "12. Long-lens tracker (fixed position)",
+            "value": "c12"
+          },
+          {
+            "label": "13. Corner tracker (fixed position)",
+            "value": "c13"
+          },
+          {
+            "label": "14. Low hero angle (fixed position)",
+            "value": "c14"
+          },
+          {
+            "label": "15. Fly-by cam",
+            "value": "c15"
+          },
+          {
+            "label": "16. Drone overhead",
+            "value": "c16"
+          },
+          {
+            "label": "17. Crane rise",
+            "value": "c17"
+          },
+          {
+            "label": "18. Pull-back reveal",
+            "value": "c18"
+          },
+          {
+            "label": "19. Dolly zoom",
+            "value": "c19"
+          },
+          {
+            "label": "20. Nose cam (first person)",
+            "value": "c20"
+          },
+          {
+            "label": "21. Frame both models",
+            "value": "c21"
+          },
+          {
+            "label": "22. Pursuer POV (from chaser to prey)",
+            "value": "c22"
+          },
+          {
+            "label": "23. Rear view (from prey to chaser)",
+            "value": "c23"
+          }
+        ]
+      },
+      "cam_target": {
+        "order": 109,
+        "text": "CAMERA: Follow Which Model",
+        "type": "combo",
+        "value": "m1",
+        "options": [
+          {
+            "label": "Model 1",
+            "value": "m1"
+          },
+          {
+            "label": "Model 2",
+            "value": "m2"
+          },
+          {
+            "label": "Model 3",
+            "value": "m3"
+          }
+        ]
+      },
+      "cam_dist": {
+        "order": 110,
+        "text": "CAMERA: Distance (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_height": {
+        "order": 111,
+        "text": "CAMERA: Height (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 0,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_smooth": {
+        "order": 112,
+        "text": "CAMERA: Glide Smoothness (higher = floatier)",
+        "type": "slider",
+        "value": 50,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_look": {
+        "order": 113,
+        "text": "CAMERA: Look-Ahead (%)",
+        "type": "slider",
+        "value": 30,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_bank": {
+        "order": 114,
+        "text": "CAMERA: Banking With The Model (%)",
+        "type": "slider",
+        "value": 25,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_shake": {
+        "order": 115,
+        "text": "CAMERA: Handheld Shake (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_zoomfx": {
+        "order": 116,
+        "text": "CAMERA: Speed Zoom (%)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 100,
+        "fraction": false,
+        "editable": true
+      },
+      "cam_auto": {
+        "order": 117,
+        "text": "CAMERA: Auto Director (cuts between views every 14 seconds)",
+        "type": "bool",
+        "value": false
+      },
+      "pv_always": {
+        "order": 118,
+        "text": "PATH LINES: Always Show Dotted Path Lines",
+        "type": "bool",
+        "value": false
+      },
+      "pv_seconds": {
+        "order": 119,
+        "text": "PATH LINES: Engagement Preview Length (seconds)",
+        "type": "slider",
+        "value": 25,
+        "min": 5,
+        "max": 60,
+        "fraction": false,
+        "editable": true
+      },
+      "pv_grid": {
+        "order": 120,
+        "text": "PATH LINES: Show Alignment Grid",
+        "type": "bool",
+        "value": false
+      },
+      "model1_model": {
+        "order": 121,
         "text": "MODEL 1: Model or Folder (from the models folder)",
         "type": "combo",
         "value": "builtin",
@@ -1040,7 +1262,7 @@
         "dynamicOptions": "models"
       },
       "model1_scale": {
-        "order": 109,
+        "order": 122,
         "text": "MODEL 1: Size (%)",
         "type": "slider",
         "value": 100,
@@ -1050,415 +1272,1013 @@
         "editable": true
       },
       "model1_path": {
-        "order": 110,
-        "text": "MODEL 1: Flight Path (100 choices)",
+        "order": 123,
+        "text": "MODEL 1: Flight Path (226 choices)",
         "type": "combo",
         "value": "p001",
         "options": [
           {
-            "label": "Circular orbit, 0\u00b0 inclination",
+            "label": "1. Flat circular orbit",
             "value": "p001"
           },
           {
-            "label": "Circular orbit, 15\u00b0 inclination",
+            "label": "2. Orbit tilted 15\u00b0",
             "value": "p002"
           },
           {
-            "label": "Circular orbit, 30\u00b0 inclination",
+            "label": "3. Orbit tilted 30\u00b0",
             "value": "p003"
           },
           {
-            "label": "Circular orbit, 45\u00b0 inclination",
+            "label": "4. Orbit tilted 45\u00b0",
             "value": "p004"
           },
           {
-            "label": "Circular orbit, 60\u00b0 inclination",
+            "label": "5. Orbit tilted 60\u00b0",
             "value": "p005"
           },
           {
-            "label": "Circular orbit, 75\u00b0 inclination",
+            "label": "6. Polar orbit",
             "value": "p006"
           },
           {
-            "label": "Circular orbit, 90\u00b0 inclination",
+            "label": "7. Reverse orbit",
             "value": "p007"
           },
           {
-            "label": "Circular orbit, 105\u00b0 inclination",
+            "label": "8. Sun-sync style orbit",
             "value": "p008"
           },
           {
-            "label": "Circular orbit, 120\u00b0 inclination",
+            "label": "9. Geostationary hover",
             "value": "p009"
           },
           {
-            "label": "Circular orbit, 135\u00b0 inclination",
+            "label": "10. Low fast orbit",
             "value": "p010"
           },
           {
-            "label": "Circular orbit, 150\u00b0 inclination",
+            "label": "11. High slow orbit",
             "value": "p011"
           },
           {
-            "label": "Circular orbit, 165\u00b0 inclination",
+            "label": "12. Station-keeping drift",
             "value": "p012"
           },
           {
-            "label": "Comet orbit e=0.3, 20\u00b0 tilt",
+            "label": "13. Comet orbit",
             "value": "p013"
           },
           {
-            "label": "Comet orbit e=0.3, 55\u00b0 tilt",
+            "label": "14. Molniya-style orbit",
             "value": "p014"
           },
           {
-            "label": "Comet orbit e=0.3, 100\u00b0 tilt",
+            "label": "15. Halo orbit",
             "value": "p015"
           },
           {
-            "label": "Comet orbit e=0.3, 150\u00b0 tilt",
+            "label": "16. Lissajous orbit",
             "value": "p016"
           },
           {
-            "label": "Comet orbit e=0.5, 20\u00b0 tilt",
+            "label": "17. Precessing orbit",
             "value": "p017"
           },
           {
-            "label": "Comet orbit e=0.5, 55\u00b0 tilt",
+            "label": "18. Walking orbit",
             "value": "p018"
           },
           {
-            "label": "Comet orbit e=0.5, 100\u00b0 tilt",
+            "label": "19. Orbit station, close (target)",
             "value": "p019"
           },
           {
-            "label": "Comet orbit e=0.5, 150\u00b0 tilt",
+            "label": "20. Orbit station, wide (target)",
             "value": "p020"
           },
           {
-            "label": "Comet orbit e=0.7, 20\u00b0 tilt",
+            "label": "21. Orbit station, tilted (target)",
             "value": "p021"
           },
           {
-            "label": "Comet orbit e=0.7, 55\u00b0 tilt",
+            "label": "22. Orbit station, polar (target)",
             "value": "p022"
           },
           {
-            "label": "Comet orbit e=0.7, 100\u00b0 tilt",
+            "label": "23. Orbit station, reverse (target)",
             "value": "p023"
           },
           {
-            "label": "Comet orbit e=0.7, 150\u00b0 tilt",
+            "label": "24. Orbit station, oval (target)",
             "value": "p024"
           },
           {
-            "label": "Comet orbit e=0.85, 20\u00b0 tilt",
+            "label": "25. Docking approach (target)",
             "value": "p025"
           },
           {
-            "label": "Comet orbit e=0.85, 55\u00b0 tilt",
+            "label": "26. Departure spiral (target)",
             "value": "p026"
           },
           {
-            "label": "Comet orbit e=0.85, 100\u00b0 tilt",
+            "label": "27. Inspection loop (target)",
             "value": "p027"
           },
           {
-            "label": "Comet orbit e=0.85, 150\u00b0 tilt",
+            "label": "28. Escort (target)",
             "value": "p028"
           },
           {
-            "label": "Lissajous 1:2:3",
+            "label": "29. Left wing formation (target)",
             "value": "p029"
           },
           {
-            "label": "Lissajous 2:3:4",
+            "label": "30. Right wing formation (target)",
             "value": "p030"
           },
           {
-            "label": "Lissajous 3:2:1",
+            "label": "31. Trail behind (target)",
             "value": "p031"
           },
           {
-            "label": "Lissajous 1:3:2",
+            "label": "32. Lead ahead (target)",
             "value": "p032"
           },
           {
-            "label": "Lissajous 2:1:3",
+            "label": "33. Guard orbit (target)",
             "value": "p033"
           },
           {
-            "label": "Lissajous 3:4:5",
+            "label": "34. Binary dance (target)",
             "value": "p034"
           },
           {
-            "label": "Lissajous 1:1:2",
+            "label": "35. Moon orbit (target)",
             "value": "p035"
           },
           {
-            "label": "Lissajous 2:2:3",
+            "label": "36. Trojan orbit (target)",
             "value": "p036"
           },
           {
-            "label": "Lissajous 3:3:2",
+            "label": "37. Lagrange hover (target)",
             "value": "p037"
           },
           {
-            "label": "Lissajous 1:2:2",
+            "label": "38. Slingshot flyby",
             "value": "p038"
           },
           {
-            "label": "Lissajous 4:3:2",
+            "label": "39. Gravity assist arc",
             "value": "p039"
           },
           {
-            "label": "Lissajous 2:5:3",
+            "label": "40. Transfer orbit",
             "value": "p040"
           },
           {
-            "label": "Lissajous 3:1:4",
+            "label": "41. Falling spiral",
             "value": "p041"
           },
           {
-            "label": "Lissajous 5:4:3",
+            "label": "42. Climbing spiral",
             "value": "p042"
           },
           {
-            "label": "Lissajous 1:4:3",
+            "label": "43. Breathing orbit",
             "value": "p043"
           },
           {
-            "label": "Lissajous 2:3:1",
+            "label": "44. Figure-eight around two points",
             "value": "p044"
           },
           {
-            "label": "Lissajous 4:1:3",
+            "label": "45. Cloverleaf orbit",
             "value": "p045"
           },
           {
-            "label": "Lissajous 3:5:2",
+            "label": "46. Three-body weave",
             "value": "p046"
           },
           {
-            "label": "Lissajous 5:2:4",
+            "label": "47. Asteroid-belt weave",
             "value": "p047"
           },
           {
-            "label": "Lissajous 1:3:5",
+            "label": "48. Hyperbolic flyby",
             "value": "p048"
           },
           {
-            "label": "Torus knot 2:3",
+            "label": "49. Warp-in arrival",
             "value": "p049"
           },
           {
-            "label": "Torus knot 3:2",
+            "label": "50. Warp-out departure",
             "value": "p050"
           },
           {
-            "label": "Torus knot 2:5",
+            "label": "51. Loop",
             "value": "p051"
           },
           {
-            "label": "Torus knot 3:4",
+            "label": "52. Barrel roll",
             "value": "p052"
           },
           {
-            "label": "Torus knot 4:3",
+            "label": "53. Aileron roll",
             "value": "p053"
           },
           {
-            "label": "Torus knot 3:5",
+            "label": "54. Immelmann",
             "value": "p054"
           },
           {
-            "label": "Torus knot 5:2",
+            "label": "55. Split-S",
             "value": "p055"
           },
           {
-            "label": "Torus knot 5:3",
+            "label": "56. Hammerhead",
             "value": "p056"
           },
           {
-            "label": "Torus knot 2:7",
+            "label": "57. Cuban eight",
             "value": "p057"
           },
           {
-            "label": "Torus knot 4:5",
+            "label": "58. Half Cuban eight",
             "value": "p058"
           },
           {
-            "label": "Torus knot 3:7",
+            "label": "59. Chandelle",
             "value": "p059"
           },
           {
-            "label": "Torus knot 5:4",
+            "label": "60. Lazy eight",
             "value": "p060"
           },
           {
-            "label": "Rose curve, 2 petal pattern",
+            "label": "61. Wingover",
             "value": "p061"
           },
           {
-            "label": "Rose curve, 3 petal pattern",
+            "label": "62. Vertical climb",
             "value": "p062"
           },
           {
-            "label": "Rose curve, 4 petal pattern",
+            "label": "63. Dive and pull-out",
             "value": "p063"
           },
           {
-            "label": "Rose curve, 5 petal pattern",
+            "label": "64. Zoom climb",
             "value": "p064"
           },
           {
-            "label": "Rose curve, 6 petal pattern",
+            "label": "65. High yo-yo (target)",
             "value": "p065"
           },
           {
-            "label": "Rose curve, 7 petal pattern",
+            "label": "66. Low yo-yo (target)",
             "value": "p066"
           },
           {
-            "label": "Rose curve, 2.5 petal pattern",
+            "label": "67. Lag pursuit (target)",
             "value": "p067"
           },
           {
-            "label": "Rose curve, 3.5 petal pattern",
+            "label": "68. Pure pursuit (target)",
             "value": "p068"
           },
           {
-            "label": "Roller coaster corkscrew x3 (horizontal)",
+            "label": "69. Lead pursuit (target)",
             "value": "p069"
           },
           {
-            "label": "Roller coaster corkscrew x4 (vertical)",
+            "label": "70. Scissors (target)",
             "value": "p070"
           },
           {
-            "label": "Roller coaster corkscrew x5 (horizontal)",
+            "label": "71. Flat scissors (target)",
             "value": "p071"
           },
           {
-            "label": "Roller coaster corkscrew x6 (vertical)",
+            "label": "72. Rolling scissors (target)",
             "value": "p072"
           },
           {
-            "label": "Roller coaster corkscrew x8 (vertical)",
+            "label": "73. Defensive spiral",
             "value": "p073"
           },
           {
-            "label": "Roller coaster corkscrew x10 (vertical)",
+            "label": "74. Break turn",
             "value": "p074"
           },
           {
-            "label": "Roller coaster corkscrew x12 (vertical)",
+            "label": "75. Barrel roll attack (target)",
             "value": "p075"
           },
           {
-            "label": "Roller coaster corkscrew x16 (vertical)",
+            "label": "76. One-circle fight (target)",
             "value": "p076"
           },
           {
-            "label": "Roller coaster hills x2",
+            "label": "77. Two-circle fight (target)",
             "value": "p077"
           },
           {
-            "label": "Roller coaster hills x3",
+            "label": "78. Chase tail (target)",
             "value": "p078"
           },
           {
-            "label": "Roller coaster hills x4",
+            "label": "79. Evasive jink",
             "value": "p079"
           },
           {
-            "label": "Roller coaster hills x5",
+            "label": "80. S-turn weave",
             "value": "p080"
           },
           {
-            "label": "Roller coaster hills x6",
+            "label": "81. Reversal turn",
             "value": "p081"
           },
           {
-            "label": "Roller coaster hills x7",
+            "label": "82. Fighter sweep",
             "value": "p082"
           },
           {
-            "label": "Fly-by left to right",
+            "label": "83. Combat air patrol",
             "value": "p083"
           },
           {
-            "label": "Fly-by right to left",
+            "label": "84. Wing pass (target)",
             "value": "p084"
           },
           {
-            "label": "Diagonal dive fly-by",
+            "label": "85. Head-on pass (target)",
             "value": "p085"
           },
           {
-            "label": "Deep sweeping fly-by",
+            "label": "86. Hard bank reversal",
             "value": "p086"
           },
           {
-            "label": "Arching fly-by",
+            "label": "87. Strafing run",
             "value": "p087"
           },
           {
-            "label": "Approach from the distance",
+            "label": "88. Bombing run",
             "value": "p088"
           },
           {
-            "label": "Departure into the distance",
+            "label": "89. Carrier circle (target)",
             "value": "p089"
           },
           {
-            "label": "Big banking fly-by",
+            "label": "90. Touch-and-go",
             "value": "p090"
           },
           {
-            "label": "Curving return fly-by",
+            "label": "91. Victory roll pass",
             "value": "p091"
           },
           {
-            "label": "Sinking diagonal fly-by",
+            "label": "92. Slow-roll pass",
             "value": "p092"
           },
           {
-            "label": "Figure eight, flat",
+            "label": "93. Double-roll dash",
             "value": "p093"
           },
           {
-            "label": "Figure eight, tilted",
+            "label": "94. Corkscrew climb",
             "value": "p094"
           },
           {
-            "label": "Lemniscate loop, flat",
+            "label": "95. Corkscrew dive",
             "value": "p095"
           },
           {
-            "label": "Lemniscate loop, banked",
+            "label": "96. Loop-the-loop dash",
             "value": "p096"
           },
           {
-            "label": "Gentle hover drift",
+            "label": "97. Square loop",
             "value": "p097"
           },
           {
-            "label": "Patrol box (wide hover)",
+            "label": "98. Triangle loop",
             "value": "p098"
           },
           {
-            "label": "Slow figure hover",
+            "label": "99. Reverse Cuban eight",
             "value": "p099"
           },
           {
-            "label": "Lazy circle hover",
+            "label": "100. Vertical figure eight",
             "value": "p100"
+          },
+          {
+            "label": "101. Figure-8 track",
+            "value": "p101"
+          },
+          {
+            "label": "102. Big figure 8",
+            "value": "p102"
+          },
+          {
+            "label": "103. Small figure 8",
+            "value": "p103"
+          },
+          {
+            "label": "104. Tilted figure 8",
+            "value": "p104"
+          },
+          {
+            "label": "105. Oval speedway",
+            "value": "p105"
+          },
+          {
+            "label": "106. Short-track oval",
+            "value": "p106"
+          },
+          {
+            "label": "107. Superspeedway",
+            "value": "p107"
+          },
+          {
+            "label": "108. Banked oval",
+            "value": "p108"
+          },
+          {
+            "label": "109. Rounded rectangle circuit",
+            "value": "p109"
+          },
+          {
+            "label": "110. Road course",
+            "value": "p110"
+          },
+          {
+            "label": "111. Hairpin",
+            "value": "p111"
+          },
+          {
+            "label": "112. Chicane",
+            "value": "p112"
+          },
+          {
+            "label": "113. Slalom",
+            "value": "p113"
+          },
+          {
+            "label": "114. Wide slalom",
+            "value": "p114"
+          },
+          {
+            "label": "115. Drift circle",
+            "value": "p115"
+          },
+          {
+            "label": "116. Donuts",
+            "value": "p116"
+          },
+          {
+            "label": "117. Drift figure 8",
+            "value": "p117"
+          },
+          {
+            "label": "118. Parking-lot loop",
+            "value": "p118"
+          },
+          {
+            "label": "119. Racing line lap",
+            "value": "p119"
+          },
+          {
+            "label": "120. Pit stop lap",
+            "value": "p120"
+          },
+          {
+            "label": "121. Stunt jump",
+            "value": "p121"
+          },
+          {
+            "label": "122. Rally road",
+            "value": "p122"
+          },
+          {
+            "label": "123. Parade lap",
+            "value": "p123"
+          },
+          {
+            "label": "124. Drag strip run",
+            "value": "p124"
+          },
+          {
+            "label": "125. Drag strip, round trip",
+            "value": "p125"
+          },
+          {
+            "label": "126. Convoy (target)",
+            "value": "p126"
+          },
+          {
+            "label": "127. Overtake (target)",
+            "value": "p127"
+          },
+          {
+            "label": "128. Side-by-side race (target)",
+            "value": "p128"
+          },
+          {
+            "label": "129. Pack racing (target)",
+            "value": "p129"
+          },
+          {
+            "label": "130. Boat circle",
+            "value": "p130"
+          },
+          {
+            "label": "131. Boat figure 8",
+            "value": "p131"
+          },
+          {
+            "label": "132. Buoy oval",
+            "value": "p132"
+          },
+          {
+            "label": "133. Buoy slalom",
+            "value": "p133"
+          },
+          {
+            "label": "134. Harbor patrol",
+            "value": "p134"
+          },
+          {
+            "label": "135. Speedboat dash",
+            "value": "p135"
+          },
+          {
+            "label": "136. Wave rider",
+            "value": "p136"
+          },
+          {
+            "label": "137. Yacht tack",
+            "value": "p137"
+          },
+          {
+            "label": "138. Sailing triangle",
+            "value": "p138"
+          },
+          {
+            "label": "139. Ferry shuttle",
+            "value": "p139"
+          },
+          {
+            "label": "140. Cruise loop",
+            "value": "p140"
+          },
+          {
+            "label": "141. Tug circle (target)",
+            "value": "p141"
+          },
+          {
+            "label": "142. Sub search sweep",
+            "value": "p142"
+          },
+          {
+            "label": "143. Sub dive and rise",
+            "value": "p143"
+          },
+          {
+            "label": "144. Patrol boat sector search",
+            "value": "p144"
+          },
+          {
+            "label": "145. Convoy zigzag",
+            "value": "p145"
+          },
+          {
+            "label": "146. Dash left to right",
+            "value": "p146"
+          },
+          {
+            "label": "147. Dash right to left",
+            "value": "p147"
+          },
+          {
+            "label": "148. Dash top to bottom",
+            "value": "p148"
+          },
+          {
+            "label": "149. Dash bottom to top",
+            "value": "p149"
+          },
+          {
+            "label": "150. Dash diagonal down-right",
+            "value": "p150"
+          },
+          {
+            "label": "151. Dash diagonal up-right",
+            "value": "p151"
+          },
+          {
+            "label": "152. Dash diagonal down-left",
+            "value": "p152"
+          },
+          {
+            "label": "153. Dash diagonal up-left",
+            "value": "p153"
+          },
+          {
+            "label": "154. Dash toward camera",
+            "value": "p154"
+          },
+          {
+            "label": "155. Dash away from camera",
+            "value": "p155"
+          },
+          {
+            "label": "156. Slow cruise across",
+            "value": "p156"
+          },
+          {
+            "label": "157. Fast streak across",
+            "value": "p157"
+          },
+          {
+            "label": "158. Up-arch across",
+            "value": "p158"
+          },
+          {
+            "label": "159. Down-arch across",
+            "value": "p159"
+          },
+          {
+            "label": "160. S-curve across",
+            "value": "p160"
+          },
+          {
+            "label": "161. Wave across",
+            "value": "p161"
+          },
+          {
+            "label": "162. Close flyby",
+            "value": "p162"
+          },
+          {
+            "label": "163. Far flyby",
+            "value": "p163"
+          },
+          {
+            "label": "164. Flyby and return",
+            "value": "p164"
+          },
+          {
+            "label": "165. Flyby with U-turn",
+            "value": "p165"
+          },
+          {
+            "label": "166. Cross and loop",
+            "value": "p166"
+          },
+          {
+            "label": "167. Cross and roll",
+            "value": "p167"
+          },
+          {
+            "label": "168. Swoop dive",
+            "value": "p168"
+          },
+          {
+            "label": "169. Pop-up pass",
+            "value": "p169"
+          },
+          {
+            "label": "170. Skim",
+            "value": "p170"
+          },
+          {
+            "label": "171. X crossing",
+            "value": "p171"
+          },
+          {
+            "label": "172. Zigzag across",
+            "value": "p172"
+          },
+          {
+            "label": "173. Spiral approach",
+            "value": "p173"
+          },
+          {
+            "label": "174. Spiral away",
+            "value": "p174"
+          },
+          {
+            "label": "175. Pass target (target)",
+            "value": "p175"
+          },
+          {
+            "label": "176. Spin left",
+            "value": "p176"
+          },
+          {
+            "label": "177. Spin right",
+            "value": "p177"
+          },
+          {
+            "label": "178. Slow turntable",
+            "value": "p178"
+          },
+          {
+            "label": "179. Fast spin",
+            "value": "p179"
+          },
+          {
+            "label": "180. Tumble forward",
+            "value": "p180"
+          },
+          {
+            "label": "181. Tumble backward",
+            "value": "p181"
+          },
+          {
+            "label": "182. Roll left",
+            "value": "p182"
+          },
+          {
+            "label": "183. Roll right",
+            "value": "p183"
+          },
+          {
+            "label": "184. Diagonal spin",
+            "value": "p184"
+          },
+          {
+            "label": "185. Diagonal spin, opposite",
+            "value": "p185"
+          },
+          {
+            "label": "186. Steep diagonal spin",
+            "value": "p186"
+          },
+          {
+            "label": "187. Shallow diagonal spin",
+            "value": "p187"
+          },
+          {
+            "label": "188. Gyroscope",
+            "value": "p188"
+          },
+          {
+            "label": "189. Slow tumble",
+            "value": "p189"
+          },
+          {
+            "label": "190. Wobble spin",
+            "value": "p190"
+          },
+          {
+            "label": "191. Nose-up turntable",
+            "value": "p191"
+          },
+          {
+            "label": "192. Nose-down turntable",
+            "value": "p192"
+          },
+          {
+            "label": "193. Side-on turntable",
+            "value": "p193"
+          },
+          {
+            "label": "194. Rock side to side",
+            "value": "p194"
+          },
+          {
+            "label": "195. Nod",
+            "value": "p195"
+          },
+          {
+            "label": "196. Shake",
+            "value": "p196"
+          },
+          {
+            "label": "197. Figure-8 sway",
+            "value": "p197"
+          },
+          {
+            "label": "198. Hover bob",
+            "value": "p198"
+          },
+          {
+            "label": "199. Float and spin",
+            "value": "p199"
+          },
+          {
+            "label": "200. Orbiting spin",
+            "value": "p200"
+          },
+          {
+            "label": "201. Pendulum",
+            "value": "p201"
+          },
+          {
+            "label": "202. Showroom turn",
+            "value": "p202"
+          },
+          {
+            "label": "203. Half-turn flip",
+            "value": "p203"
+          },
+          {
+            "label": "204. Stop-and-go spin",
+            "value": "p204"
+          },
+          {
+            "label": "205. Accelerating spin",
+            "value": "p205"
+          },
+          {
+            "label": "206. Pulse spin",
+            "value": "p206"
+          },
+          {
+            "label": "207. Corkscrew in place",
+            "value": "p207"
+          },
+          {
+            "label": "208. Sweep",
+            "value": "p208"
+          },
+          {
+            "label": "209. Static hold",
+            "value": "p209"
+          },
+          {
+            "label": "210. Custom-axis spin",
+            "value": "p210"
+          },
+          {
+            "label": "211. ENGAGE: Tail chase (target)",
+            "value": "p211"
+          },
+          {
+            "label": "212. ENGAGE: Intercept (target)",
+            "value": "p212"
+          },
+          {
+            "label": "213. ENGAGE: Flank left (target)",
+            "value": "p213"
+          },
+          {
+            "label": "214. ENGAGE: Flank right (target)",
+            "value": "p214"
+          },
+          {
+            "label": "215. ENGAGE: Top cover (target)",
+            "value": "p215"
+          },
+          {
+            "label": "216. ENGAGE: Shadow, hold station (target)",
+            "value": "p216"
+          },
+          {
+            "label": "217. ENGAGE: Run and turn back (target)",
+            "value": "p217"
+          },
+          {
+            "label": "218. ENGAGE: Evasive jinks (target)",
+            "value": "p218"
+          },
+          {
+            "label": "219. ENGAGE: Spiral dive escape (target)",
+            "value": "p219"
+          },
+          {
+            "label": "220. ENGAGE: Hunter and prey, swap roles (target)",
+            "value": "p220"
+          },
+          {
+            "label": "221. ENGAGE: Head-on pass and re-engage (target)",
+            "value": "p221"
+          },
+          {
+            "label": "222. ENGAGE: Circling fight (target)",
+            "value": "p222"
+          },
+          {
+            "label": "223. ENGAGE: Attack run (target)",
+            "value": "p223"
+          },
+          {
+            "label": "224. ENGAGE: Wingman V formation (target)",
+            "value": "p224"
+          },
+          {
+            "label": "225. ENGAGE: Swarm (target)",
+            "value": "p225"
+          },
+          {
+            "label": "226. ENGAGE: Stalk (target)",
+            "value": "p226"
           }
         ]
       },
+      "model1_target": {
+        "order": 124,
+        "text": "MODEL 1: Path Target (orbit / escort / chase / ENGAGE paths use this)",
+        "type": "combo",
+        "value": "center",
+        "options": [
+          {
+            "label": "Galaxy center",
+            "value": "center"
+          },
+          {
+            "label": "Model 1",
+            "value": "m1"
+          },
+          {
+            "label": "Model 2",
+            "value": "m2"
+          },
+          {
+            "label": "Model 3",
+            "value": "m3"
+          }
+        ]
+      },
+      "model1_axis": {
+        "order": 125,
+        "text": "MODEL 1: Custom Spin Axis Direction (0-360, used by Custom-axis spin)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_axistilt": {
+        "order": 126,
+        "text": "MODEL 1: Custom Spin Axis Tilt Toward Camera (-90 to 90)",
+        "type": "slider",
+        "value": 0,
+        "min": -90,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_spinrate": {
+        "order": 127,
+        "text": "MODEL 1: Custom Spin Rate (degrees per second)",
+        "type": "slider",
+        "value": 45,
+        "min": -360,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_aggr": {
+        "order": 128,
+        "text": "MODEL 1: ENGAGE Aggression / Turn Rate (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_topspeed": {
+        "order": 129,
+        "text": "MODEL 1: ENGAGE Top Speed (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_standoff": {
+        "order": 130,
+        "text": "MODEL 1: ENGAGE Standoff Distance",
+        "type": "slider",
+        "value": 25,
+        "min": 5,
+        "max": 120,
+        "fraction": false,
+        "editable": true
+      },
+      "model1_arena": {
+        "order": 131,
+        "text": "MODEL 1: ENGAGE Arena Size (keeps it on screen)",
+        "type": "slider",
+        "value": 90,
+        "min": 30,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
       "model1_speed": {
-        "order": 111,
+        "order": 132,
         "text": "MODEL 1: Flight Speed",
         "type": "slider",
         "value": 1.0,
@@ -1469,13 +2289,13 @@
         "precision": 2
       },
       "model1_reverse": {
-        "order": 112,
+        "order": 133,
         "text": "MODEL 1: Reverse Direction",
         "type": "bool",
         "value": false
       },
       "model1_phase": {
-        "order": 113,
+        "order": 134,
         "text": "MODEL 1: Start Position On Path (%)",
         "type": "slider",
         "value": 0,
@@ -1485,7 +2305,7 @@
         "editable": true
       },
       "model1_radius": {
-        "order": 114,
+        "order": 135,
         "text": "MODEL 1: Path Size",
         "type": "slider",
         "value": 55,
@@ -1495,7 +2315,7 @@
         "editable": true
       },
       "model1_stretchx": {
-        "order": 115,
+        "order": 136,
         "text": "MODEL 1: Path Stretch X (%)",
         "type": "slider",
         "value": 100,
@@ -1505,7 +2325,7 @@
         "editable": true
       },
       "model1_stretchy": {
-        "order": 116,
+        "order": 137,
         "text": "MODEL 1: Path Stretch Y (%)",
         "type": "slider",
         "value": 100,
@@ -1515,7 +2335,7 @@
         "editable": true
       },
       "model1_stretchz": {
-        "order": 117,
+        "order": 138,
         "text": "MODEL 1: Path Stretch Z (%)",
         "type": "slider",
         "value": 100,
@@ -1525,7 +2345,7 @@
         "editable": true
       },
       "model1_pathyaw": {
-        "order": 118,
+        "order": 139,
         "text": "MODEL 1: Rotate Whole Path: Yaw",
         "type": "slider",
         "value": 0,
@@ -1535,7 +2355,7 @@
         "editable": true
       },
       "model1_pathpitch": {
-        "order": 119,
+        "order": 140,
         "text": "MODEL 1: Rotate Whole Path: Pitch",
         "type": "slider",
         "value": 0,
@@ -1545,7 +2365,7 @@
         "editable": true
       },
       "model1_pathroll": {
-        "order": 120,
+        "order": 141,
         "text": "MODEL 1: Rotate Whole Path: Roll",
         "type": "slider",
         "value": 0,
@@ -1555,7 +2375,7 @@
         "editable": true
       },
       "model1_height": {
-        "order": 121,
+        "order": 142,
         "text": "MODEL 1: Height Offset",
         "type": "slider",
         "value": 0,
@@ -1565,37 +2385,40 @@
         "editable": true
       },
       "model1_x": {
-        "order": 122,
-        "text": "MODEL 1: Position X",
+        "order": 143,
+        "text": "MODEL 1: Position X (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -150,
-        "max": 150,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model1_y": {
-        "order": 123,
-        "text": "MODEL 1: Position Y",
+        "order": 144,
+        "text": "MODEL 1: Position Y (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -100,
-        "max": 100,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model1_z": {
-        "order": 124,
-        "text": "MODEL 1: Position Z (depth)",
+        "order": 145,
+        "text": "MODEL 1: Position Z (depth) (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -150,
-        "max": 150,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model1_yaw": {
-        "order": 125,
+        "order": 146,
         "text": "MODEL 1: Fix Model Facing: Yaw",
         "type": "slider",
         "value": 0,
@@ -1605,7 +2428,7 @@
         "editable": true
       },
       "model1_pitch": {
-        "order": 126,
+        "order": 147,
         "text": "MODEL 1: Fix Model Facing: Pitch",
         "type": "slider",
         "value": 0,
@@ -1615,7 +2438,7 @@
         "editable": true
       },
       "model1_roll": {
-        "order": 127,
+        "order": 148,
         "text": "MODEL 1: Fix Model Facing: Roll",
         "type": "slider",
         "value": 0,
@@ -1625,7 +2448,7 @@
         "editable": true
       },
       "model1_bank": {
-        "order": 128,
+        "order": 149,
         "text": "MODEL 1: Banking Into Turns (%)",
         "type": "slider",
         "value": 60,
@@ -1635,7 +2458,7 @@
         "editable": true
       },
       "model1_autolevel": {
-        "order": 129,
+        "order": 150,
         "text": "MODEL 1: Auto-Level Horizon (%)",
         "type": "slider",
         "value": 60,
@@ -1645,7 +2468,7 @@
         "editable": true
       },
       "model1_smooth": {
-        "order": 130,
+        "order": 151,
         "text": "MODEL 1: Motion Smoothing (low = silkier)",
         "type": "slider",
         "value": 6,
@@ -1655,7 +2478,7 @@
         "editable": true
       },
       "model1_spin": {
-        "order": 131,
+        "order": 152,
         "text": "MODEL 1: Barrel-Roll Spin (degrees per second)",
         "type": "slider",
         "value": 0,
@@ -1665,7 +2488,7 @@
         "editable": true
       },
       "model1_bob": {
-        "order": 132,
+        "order": 153,
         "text": "MODEL 1: Gentle Bobbing",
         "type": "slider",
         "value": 0,
@@ -1676,7 +2499,7 @@
         "precision": 1
       },
       "model2_model": {
-        "order": 133,
+        "order": 154,
         "text": "MODEL 2: Model or Folder (from the models folder)",
         "type": "combo",
         "value": "none",
@@ -1693,7 +2516,7 @@
         "dynamicOptions": "models"
       },
       "model2_scale": {
-        "order": 134,
+        "order": 155,
         "text": "MODEL 2: Size (%)",
         "type": "slider",
         "value": 100,
@@ -1703,415 +2526,1013 @@
         "editable": true
       },
       "model2_path": {
-        "order": 135,
-        "text": "MODEL 2: Flight Path (100 choices)",
+        "order": 156,
+        "text": "MODEL 2: Flight Path (226 choices)",
         "type": "combo",
-        "value": "p050",
+        "value": "p101",
         "options": [
           {
-            "label": "Circular orbit, 0\u00b0 inclination",
+            "label": "1. Flat circular orbit",
             "value": "p001"
           },
           {
-            "label": "Circular orbit, 15\u00b0 inclination",
+            "label": "2. Orbit tilted 15\u00b0",
             "value": "p002"
           },
           {
-            "label": "Circular orbit, 30\u00b0 inclination",
+            "label": "3. Orbit tilted 30\u00b0",
             "value": "p003"
           },
           {
-            "label": "Circular orbit, 45\u00b0 inclination",
+            "label": "4. Orbit tilted 45\u00b0",
             "value": "p004"
           },
           {
-            "label": "Circular orbit, 60\u00b0 inclination",
+            "label": "5. Orbit tilted 60\u00b0",
             "value": "p005"
           },
           {
-            "label": "Circular orbit, 75\u00b0 inclination",
+            "label": "6. Polar orbit",
             "value": "p006"
           },
           {
-            "label": "Circular orbit, 90\u00b0 inclination",
+            "label": "7. Reverse orbit",
             "value": "p007"
           },
           {
-            "label": "Circular orbit, 105\u00b0 inclination",
+            "label": "8. Sun-sync style orbit",
             "value": "p008"
           },
           {
-            "label": "Circular orbit, 120\u00b0 inclination",
+            "label": "9. Geostationary hover",
             "value": "p009"
           },
           {
-            "label": "Circular orbit, 135\u00b0 inclination",
+            "label": "10. Low fast orbit",
             "value": "p010"
           },
           {
-            "label": "Circular orbit, 150\u00b0 inclination",
+            "label": "11. High slow orbit",
             "value": "p011"
           },
           {
-            "label": "Circular orbit, 165\u00b0 inclination",
+            "label": "12. Station-keeping drift",
             "value": "p012"
           },
           {
-            "label": "Comet orbit e=0.3, 20\u00b0 tilt",
+            "label": "13. Comet orbit",
             "value": "p013"
           },
           {
-            "label": "Comet orbit e=0.3, 55\u00b0 tilt",
+            "label": "14. Molniya-style orbit",
             "value": "p014"
           },
           {
-            "label": "Comet orbit e=0.3, 100\u00b0 tilt",
+            "label": "15. Halo orbit",
             "value": "p015"
           },
           {
-            "label": "Comet orbit e=0.3, 150\u00b0 tilt",
+            "label": "16. Lissajous orbit",
             "value": "p016"
           },
           {
-            "label": "Comet orbit e=0.5, 20\u00b0 tilt",
+            "label": "17. Precessing orbit",
             "value": "p017"
           },
           {
-            "label": "Comet orbit e=0.5, 55\u00b0 tilt",
+            "label": "18. Walking orbit",
             "value": "p018"
           },
           {
-            "label": "Comet orbit e=0.5, 100\u00b0 tilt",
+            "label": "19. Orbit station, close (target)",
             "value": "p019"
           },
           {
-            "label": "Comet orbit e=0.5, 150\u00b0 tilt",
+            "label": "20. Orbit station, wide (target)",
             "value": "p020"
           },
           {
-            "label": "Comet orbit e=0.7, 20\u00b0 tilt",
+            "label": "21. Orbit station, tilted (target)",
             "value": "p021"
           },
           {
-            "label": "Comet orbit e=0.7, 55\u00b0 tilt",
+            "label": "22. Orbit station, polar (target)",
             "value": "p022"
           },
           {
-            "label": "Comet orbit e=0.7, 100\u00b0 tilt",
+            "label": "23. Orbit station, reverse (target)",
             "value": "p023"
           },
           {
-            "label": "Comet orbit e=0.7, 150\u00b0 tilt",
+            "label": "24. Orbit station, oval (target)",
             "value": "p024"
           },
           {
-            "label": "Comet orbit e=0.85, 20\u00b0 tilt",
+            "label": "25. Docking approach (target)",
             "value": "p025"
           },
           {
-            "label": "Comet orbit e=0.85, 55\u00b0 tilt",
+            "label": "26. Departure spiral (target)",
             "value": "p026"
           },
           {
-            "label": "Comet orbit e=0.85, 100\u00b0 tilt",
+            "label": "27. Inspection loop (target)",
             "value": "p027"
           },
           {
-            "label": "Comet orbit e=0.85, 150\u00b0 tilt",
+            "label": "28. Escort (target)",
             "value": "p028"
           },
           {
-            "label": "Lissajous 1:2:3",
+            "label": "29. Left wing formation (target)",
             "value": "p029"
           },
           {
-            "label": "Lissajous 2:3:4",
+            "label": "30. Right wing formation (target)",
             "value": "p030"
           },
           {
-            "label": "Lissajous 3:2:1",
+            "label": "31. Trail behind (target)",
             "value": "p031"
           },
           {
-            "label": "Lissajous 1:3:2",
+            "label": "32. Lead ahead (target)",
             "value": "p032"
           },
           {
-            "label": "Lissajous 2:1:3",
+            "label": "33. Guard orbit (target)",
             "value": "p033"
           },
           {
-            "label": "Lissajous 3:4:5",
+            "label": "34. Binary dance (target)",
             "value": "p034"
           },
           {
-            "label": "Lissajous 1:1:2",
+            "label": "35. Moon orbit (target)",
             "value": "p035"
           },
           {
-            "label": "Lissajous 2:2:3",
+            "label": "36. Trojan orbit (target)",
             "value": "p036"
           },
           {
-            "label": "Lissajous 3:3:2",
+            "label": "37. Lagrange hover (target)",
             "value": "p037"
           },
           {
-            "label": "Lissajous 1:2:2",
+            "label": "38. Slingshot flyby",
             "value": "p038"
           },
           {
-            "label": "Lissajous 4:3:2",
+            "label": "39. Gravity assist arc",
             "value": "p039"
           },
           {
-            "label": "Lissajous 2:5:3",
+            "label": "40. Transfer orbit",
             "value": "p040"
           },
           {
-            "label": "Lissajous 3:1:4",
+            "label": "41. Falling spiral",
             "value": "p041"
           },
           {
-            "label": "Lissajous 5:4:3",
+            "label": "42. Climbing spiral",
             "value": "p042"
           },
           {
-            "label": "Lissajous 1:4:3",
+            "label": "43. Breathing orbit",
             "value": "p043"
           },
           {
-            "label": "Lissajous 2:3:1",
+            "label": "44. Figure-eight around two points",
             "value": "p044"
           },
           {
-            "label": "Lissajous 4:1:3",
+            "label": "45. Cloverleaf orbit",
             "value": "p045"
           },
           {
-            "label": "Lissajous 3:5:2",
+            "label": "46. Three-body weave",
             "value": "p046"
           },
           {
-            "label": "Lissajous 5:2:4",
+            "label": "47. Asteroid-belt weave",
             "value": "p047"
           },
           {
-            "label": "Lissajous 1:3:5",
+            "label": "48. Hyperbolic flyby",
             "value": "p048"
           },
           {
-            "label": "Torus knot 2:3",
+            "label": "49. Warp-in arrival",
             "value": "p049"
           },
           {
-            "label": "Torus knot 3:2",
+            "label": "50. Warp-out departure",
             "value": "p050"
           },
           {
-            "label": "Torus knot 2:5",
+            "label": "51. Loop",
             "value": "p051"
           },
           {
-            "label": "Torus knot 3:4",
+            "label": "52. Barrel roll",
             "value": "p052"
           },
           {
-            "label": "Torus knot 4:3",
+            "label": "53. Aileron roll",
             "value": "p053"
           },
           {
-            "label": "Torus knot 3:5",
+            "label": "54. Immelmann",
             "value": "p054"
           },
           {
-            "label": "Torus knot 5:2",
+            "label": "55. Split-S",
             "value": "p055"
           },
           {
-            "label": "Torus knot 5:3",
+            "label": "56. Hammerhead",
             "value": "p056"
           },
           {
-            "label": "Torus knot 2:7",
+            "label": "57. Cuban eight",
             "value": "p057"
           },
           {
-            "label": "Torus knot 4:5",
+            "label": "58. Half Cuban eight",
             "value": "p058"
           },
           {
-            "label": "Torus knot 3:7",
+            "label": "59. Chandelle",
             "value": "p059"
           },
           {
-            "label": "Torus knot 5:4",
+            "label": "60. Lazy eight",
             "value": "p060"
           },
           {
-            "label": "Rose curve, 2 petal pattern",
+            "label": "61. Wingover",
             "value": "p061"
           },
           {
-            "label": "Rose curve, 3 petal pattern",
+            "label": "62. Vertical climb",
             "value": "p062"
           },
           {
-            "label": "Rose curve, 4 petal pattern",
+            "label": "63. Dive and pull-out",
             "value": "p063"
           },
           {
-            "label": "Rose curve, 5 petal pattern",
+            "label": "64. Zoom climb",
             "value": "p064"
           },
           {
-            "label": "Rose curve, 6 petal pattern",
+            "label": "65. High yo-yo (target)",
             "value": "p065"
           },
           {
-            "label": "Rose curve, 7 petal pattern",
+            "label": "66. Low yo-yo (target)",
             "value": "p066"
           },
           {
-            "label": "Rose curve, 2.5 petal pattern",
+            "label": "67. Lag pursuit (target)",
             "value": "p067"
           },
           {
-            "label": "Rose curve, 3.5 petal pattern",
+            "label": "68. Pure pursuit (target)",
             "value": "p068"
           },
           {
-            "label": "Roller coaster corkscrew x3 (horizontal)",
+            "label": "69. Lead pursuit (target)",
             "value": "p069"
           },
           {
-            "label": "Roller coaster corkscrew x4 (vertical)",
+            "label": "70. Scissors (target)",
             "value": "p070"
           },
           {
-            "label": "Roller coaster corkscrew x5 (horizontal)",
+            "label": "71. Flat scissors (target)",
             "value": "p071"
           },
           {
-            "label": "Roller coaster corkscrew x6 (vertical)",
+            "label": "72. Rolling scissors (target)",
             "value": "p072"
           },
           {
-            "label": "Roller coaster corkscrew x8 (vertical)",
+            "label": "73. Defensive spiral",
             "value": "p073"
           },
           {
-            "label": "Roller coaster corkscrew x10 (vertical)",
+            "label": "74. Break turn",
             "value": "p074"
           },
           {
-            "label": "Roller coaster corkscrew x12 (vertical)",
+            "label": "75. Barrel roll attack (target)",
             "value": "p075"
           },
           {
-            "label": "Roller coaster corkscrew x16 (vertical)",
+            "label": "76. One-circle fight (target)",
             "value": "p076"
           },
           {
-            "label": "Roller coaster hills x2",
+            "label": "77. Two-circle fight (target)",
             "value": "p077"
           },
           {
-            "label": "Roller coaster hills x3",
+            "label": "78. Chase tail (target)",
             "value": "p078"
           },
           {
-            "label": "Roller coaster hills x4",
+            "label": "79. Evasive jink",
             "value": "p079"
           },
           {
-            "label": "Roller coaster hills x5",
+            "label": "80. S-turn weave",
             "value": "p080"
           },
           {
-            "label": "Roller coaster hills x6",
+            "label": "81. Reversal turn",
             "value": "p081"
           },
           {
-            "label": "Roller coaster hills x7",
+            "label": "82. Fighter sweep",
             "value": "p082"
           },
           {
-            "label": "Fly-by left to right",
+            "label": "83. Combat air patrol",
             "value": "p083"
           },
           {
-            "label": "Fly-by right to left",
+            "label": "84. Wing pass (target)",
             "value": "p084"
           },
           {
-            "label": "Diagonal dive fly-by",
+            "label": "85. Head-on pass (target)",
             "value": "p085"
           },
           {
-            "label": "Deep sweeping fly-by",
+            "label": "86. Hard bank reversal",
             "value": "p086"
           },
           {
-            "label": "Arching fly-by",
+            "label": "87. Strafing run",
             "value": "p087"
           },
           {
-            "label": "Approach from the distance",
+            "label": "88. Bombing run",
             "value": "p088"
           },
           {
-            "label": "Departure into the distance",
+            "label": "89. Carrier circle (target)",
             "value": "p089"
           },
           {
-            "label": "Big banking fly-by",
+            "label": "90. Touch-and-go",
             "value": "p090"
           },
           {
-            "label": "Curving return fly-by",
+            "label": "91. Victory roll pass",
             "value": "p091"
           },
           {
-            "label": "Sinking diagonal fly-by",
+            "label": "92. Slow-roll pass",
             "value": "p092"
           },
           {
-            "label": "Figure eight, flat",
+            "label": "93. Double-roll dash",
             "value": "p093"
           },
           {
-            "label": "Figure eight, tilted",
+            "label": "94. Corkscrew climb",
             "value": "p094"
           },
           {
-            "label": "Lemniscate loop, flat",
+            "label": "95. Corkscrew dive",
             "value": "p095"
           },
           {
-            "label": "Lemniscate loop, banked",
+            "label": "96. Loop-the-loop dash",
             "value": "p096"
           },
           {
-            "label": "Gentle hover drift",
+            "label": "97. Square loop",
             "value": "p097"
           },
           {
-            "label": "Patrol box (wide hover)",
+            "label": "98. Triangle loop",
             "value": "p098"
           },
           {
-            "label": "Slow figure hover",
+            "label": "99. Reverse Cuban eight",
             "value": "p099"
           },
           {
-            "label": "Lazy circle hover",
+            "label": "100. Vertical figure eight",
             "value": "p100"
+          },
+          {
+            "label": "101. Figure-8 track",
+            "value": "p101"
+          },
+          {
+            "label": "102. Big figure 8",
+            "value": "p102"
+          },
+          {
+            "label": "103. Small figure 8",
+            "value": "p103"
+          },
+          {
+            "label": "104. Tilted figure 8",
+            "value": "p104"
+          },
+          {
+            "label": "105. Oval speedway",
+            "value": "p105"
+          },
+          {
+            "label": "106. Short-track oval",
+            "value": "p106"
+          },
+          {
+            "label": "107. Superspeedway",
+            "value": "p107"
+          },
+          {
+            "label": "108. Banked oval",
+            "value": "p108"
+          },
+          {
+            "label": "109. Rounded rectangle circuit",
+            "value": "p109"
+          },
+          {
+            "label": "110. Road course",
+            "value": "p110"
+          },
+          {
+            "label": "111. Hairpin",
+            "value": "p111"
+          },
+          {
+            "label": "112. Chicane",
+            "value": "p112"
+          },
+          {
+            "label": "113. Slalom",
+            "value": "p113"
+          },
+          {
+            "label": "114. Wide slalom",
+            "value": "p114"
+          },
+          {
+            "label": "115. Drift circle",
+            "value": "p115"
+          },
+          {
+            "label": "116. Donuts",
+            "value": "p116"
+          },
+          {
+            "label": "117. Drift figure 8",
+            "value": "p117"
+          },
+          {
+            "label": "118. Parking-lot loop",
+            "value": "p118"
+          },
+          {
+            "label": "119. Racing line lap",
+            "value": "p119"
+          },
+          {
+            "label": "120. Pit stop lap",
+            "value": "p120"
+          },
+          {
+            "label": "121. Stunt jump",
+            "value": "p121"
+          },
+          {
+            "label": "122. Rally road",
+            "value": "p122"
+          },
+          {
+            "label": "123. Parade lap",
+            "value": "p123"
+          },
+          {
+            "label": "124. Drag strip run",
+            "value": "p124"
+          },
+          {
+            "label": "125. Drag strip, round trip",
+            "value": "p125"
+          },
+          {
+            "label": "126. Convoy (target)",
+            "value": "p126"
+          },
+          {
+            "label": "127. Overtake (target)",
+            "value": "p127"
+          },
+          {
+            "label": "128. Side-by-side race (target)",
+            "value": "p128"
+          },
+          {
+            "label": "129. Pack racing (target)",
+            "value": "p129"
+          },
+          {
+            "label": "130. Boat circle",
+            "value": "p130"
+          },
+          {
+            "label": "131. Boat figure 8",
+            "value": "p131"
+          },
+          {
+            "label": "132. Buoy oval",
+            "value": "p132"
+          },
+          {
+            "label": "133. Buoy slalom",
+            "value": "p133"
+          },
+          {
+            "label": "134. Harbor patrol",
+            "value": "p134"
+          },
+          {
+            "label": "135. Speedboat dash",
+            "value": "p135"
+          },
+          {
+            "label": "136. Wave rider",
+            "value": "p136"
+          },
+          {
+            "label": "137. Yacht tack",
+            "value": "p137"
+          },
+          {
+            "label": "138. Sailing triangle",
+            "value": "p138"
+          },
+          {
+            "label": "139. Ferry shuttle",
+            "value": "p139"
+          },
+          {
+            "label": "140. Cruise loop",
+            "value": "p140"
+          },
+          {
+            "label": "141. Tug circle (target)",
+            "value": "p141"
+          },
+          {
+            "label": "142. Sub search sweep",
+            "value": "p142"
+          },
+          {
+            "label": "143. Sub dive and rise",
+            "value": "p143"
+          },
+          {
+            "label": "144. Patrol boat sector search",
+            "value": "p144"
+          },
+          {
+            "label": "145. Convoy zigzag",
+            "value": "p145"
+          },
+          {
+            "label": "146. Dash left to right",
+            "value": "p146"
+          },
+          {
+            "label": "147. Dash right to left",
+            "value": "p147"
+          },
+          {
+            "label": "148. Dash top to bottom",
+            "value": "p148"
+          },
+          {
+            "label": "149. Dash bottom to top",
+            "value": "p149"
+          },
+          {
+            "label": "150. Dash diagonal down-right",
+            "value": "p150"
+          },
+          {
+            "label": "151. Dash diagonal up-right",
+            "value": "p151"
+          },
+          {
+            "label": "152. Dash diagonal down-left",
+            "value": "p152"
+          },
+          {
+            "label": "153. Dash diagonal up-left",
+            "value": "p153"
+          },
+          {
+            "label": "154. Dash toward camera",
+            "value": "p154"
+          },
+          {
+            "label": "155. Dash away from camera",
+            "value": "p155"
+          },
+          {
+            "label": "156. Slow cruise across",
+            "value": "p156"
+          },
+          {
+            "label": "157. Fast streak across",
+            "value": "p157"
+          },
+          {
+            "label": "158. Up-arch across",
+            "value": "p158"
+          },
+          {
+            "label": "159. Down-arch across",
+            "value": "p159"
+          },
+          {
+            "label": "160. S-curve across",
+            "value": "p160"
+          },
+          {
+            "label": "161. Wave across",
+            "value": "p161"
+          },
+          {
+            "label": "162. Close flyby",
+            "value": "p162"
+          },
+          {
+            "label": "163. Far flyby",
+            "value": "p163"
+          },
+          {
+            "label": "164. Flyby and return",
+            "value": "p164"
+          },
+          {
+            "label": "165. Flyby with U-turn",
+            "value": "p165"
+          },
+          {
+            "label": "166. Cross and loop",
+            "value": "p166"
+          },
+          {
+            "label": "167. Cross and roll",
+            "value": "p167"
+          },
+          {
+            "label": "168. Swoop dive",
+            "value": "p168"
+          },
+          {
+            "label": "169. Pop-up pass",
+            "value": "p169"
+          },
+          {
+            "label": "170. Skim",
+            "value": "p170"
+          },
+          {
+            "label": "171. X crossing",
+            "value": "p171"
+          },
+          {
+            "label": "172. Zigzag across",
+            "value": "p172"
+          },
+          {
+            "label": "173. Spiral approach",
+            "value": "p173"
+          },
+          {
+            "label": "174. Spiral away",
+            "value": "p174"
+          },
+          {
+            "label": "175. Pass target (target)",
+            "value": "p175"
+          },
+          {
+            "label": "176. Spin left",
+            "value": "p176"
+          },
+          {
+            "label": "177. Spin right",
+            "value": "p177"
+          },
+          {
+            "label": "178. Slow turntable",
+            "value": "p178"
+          },
+          {
+            "label": "179. Fast spin",
+            "value": "p179"
+          },
+          {
+            "label": "180. Tumble forward",
+            "value": "p180"
+          },
+          {
+            "label": "181. Tumble backward",
+            "value": "p181"
+          },
+          {
+            "label": "182. Roll left",
+            "value": "p182"
+          },
+          {
+            "label": "183. Roll right",
+            "value": "p183"
+          },
+          {
+            "label": "184. Diagonal spin",
+            "value": "p184"
+          },
+          {
+            "label": "185. Diagonal spin, opposite",
+            "value": "p185"
+          },
+          {
+            "label": "186. Steep diagonal spin",
+            "value": "p186"
+          },
+          {
+            "label": "187. Shallow diagonal spin",
+            "value": "p187"
+          },
+          {
+            "label": "188. Gyroscope",
+            "value": "p188"
+          },
+          {
+            "label": "189. Slow tumble",
+            "value": "p189"
+          },
+          {
+            "label": "190. Wobble spin",
+            "value": "p190"
+          },
+          {
+            "label": "191. Nose-up turntable",
+            "value": "p191"
+          },
+          {
+            "label": "192. Nose-down turntable",
+            "value": "p192"
+          },
+          {
+            "label": "193. Side-on turntable",
+            "value": "p193"
+          },
+          {
+            "label": "194. Rock side to side",
+            "value": "p194"
+          },
+          {
+            "label": "195. Nod",
+            "value": "p195"
+          },
+          {
+            "label": "196. Shake",
+            "value": "p196"
+          },
+          {
+            "label": "197. Figure-8 sway",
+            "value": "p197"
+          },
+          {
+            "label": "198. Hover bob",
+            "value": "p198"
+          },
+          {
+            "label": "199. Float and spin",
+            "value": "p199"
+          },
+          {
+            "label": "200. Orbiting spin",
+            "value": "p200"
+          },
+          {
+            "label": "201. Pendulum",
+            "value": "p201"
+          },
+          {
+            "label": "202. Showroom turn",
+            "value": "p202"
+          },
+          {
+            "label": "203. Half-turn flip",
+            "value": "p203"
+          },
+          {
+            "label": "204. Stop-and-go spin",
+            "value": "p204"
+          },
+          {
+            "label": "205. Accelerating spin",
+            "value": "p205"
+          },
+          {
+            "label": "206. Pulse spin",
+            "value": "p206"
+          },
+          {
+            "label": "207. Corkscrew in place",
+            "value": "p207"
+          },
+          {
+            "label": "208. Sweep",
+            "value": "p208"
+          },
+          {
+            "label": "209. Static hold",
+            "value": "p209"
+          },
+          {
+            "label": "210. Custom-axis spin",
+            "value": "p210"
+          },
+          {
+            "label": "211. ENGAGE: Tail chase (target)",
+            "value": "p211"
+          },
+          {
+            "label": "212. ENGAGE: Intercept (target)",
+            "value": "p212"
+          },
+          {
+            "label": "213. ENGAGE: Flank left (target)",
+            "value": "p213"
+          },
+          {
+            "label": "214. ENGAGE: Flank right (target)",
+            "value": "p214"
+          },
+          {
+            "label": "215. ENGAGE: Top cover (target)",
+            "value": "p215"
+          },
+          {
+            "label": "216. ENGAGE: Shadow, hold station (target)",
+            "value": "p216"
+          },
+          {
+            "label": "217. ENGAGE: Run and turn back (target)",
+            "value": "p217"
+          },
+          {
+            "label": "218. ENGAGE: Evasive jinks (target)",
+            "value": "p218"
+          },
+          {
+            "label": "219. ENGAGE: Spiral dive escape (target)",
+            "value": "p219"
+          },
+          {
+            "label": "220. ENGAGE: Hunter and prey, swap roles (target)",
+            "value": "p220"
+          },
+          {
+            "label": "221. ENGAGE: Head-on pass and re-engage (target)",
+            "value": "p221"
+          },
+          {
+            "label": "222. ENGAGE: Circling fight (target)",
+            "value": "p222"
+          },
+          {
+            "label": "223. ENGAGE: Attack run (target)",
+            "value": "p223"
+          },
+          {
+            "label": "224. ENGAGE: Wingman V formation (target)",
+            "value": "p224"
+          },
+          {
+            "label": "225. ENGAGE: Swarm (target)",
+            "value": "p225"
+          },
+          {
+            "label": "226. ENGAGE: Stalk (target)",
+            "value": "p226"
           }
         ]
       },
+      "model2_target": {
+        "order": 157,
+        "text": "MODEL 2: Path Target (orbit / escort / chase / ENGAGE paths use this)",
+        "type": "combo",
+        "value": "center",
+        "options": [
+          {
+            "label": "Galaxy center",
+            "value": "center"
+          },
+          {
+            "label": "Model 1",
+            "value": "m1"
+          },
+          {
+            "label": "Model 2",
+            "value": "m2"
+          },
+          {
+            "label": "Model 3",
+            "value": "m3"
+          }
+        ]
+      },
+      "model2_axis": {
+        "order": 158,
+        "text": "MODEL 2: Custom Spin Axis Direction (0-360, used by Custom-axis spin)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_axistilt": {
+        "order": 159,
+        "text": "MODEL 2: Custom Spin Axis Tilt Toward Camera (-90 to 90)",
+        "type": "slider",
+        "value": 0,
+        "min": -90,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_spinrate": {
+        "order": 160,
+        "text": "MODEL 2: Custom Spin Rate (degrees per second)",
+        "type": "slider",
+        "value": 45,
+        "min": -360,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_aggr": {
+        "order": 161,
+        "text": "MODEL 2: ENGAGE Aggression / Turn Rate (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_topspeed": {
+        "order": 162,
+        "text": "MODEL 2: ENGAGE Top Speed (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_standoff": {
+        "order": 163,
+        "text": "MODEL 2: ENGAGE Standoff Distance",
+        "type": "slider",
+        "value": 25,
+        "min": 5,
+        "max": 120,
+        "fraction": false,
+        "editable": true
+      },
+      "model2_arena": {
+        "order": 164,
+        "text": "MODEL 2: ENGAGE Arena Size (keeps it on screen)",
+        "type": "slider",
+        "value": 90,
+        "min": 30,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
       "model2_speed": {
-        "order": 136,
+        "order": 165,
         "text": "MODEL 2: Flight Speed",
         "type": "slider",
         "value": 1.0,
@@ -2122,13 +3543,13 @@
         "precision": 2
       },
       "model2_reverse": {
-        "order": 137,
+        "order": 166,
         "text": "MODEL 2: Reverse Direction",
         "type": "bool",
         "value": false
       },
       "model2_phase": {
-        "order": 138,
+        "order": 167,
         "text": "MODEL 2: Start Position On Path (%)",
         "type": "slider",
         "value": 33,
@@ -2138,7 +3559,7 @@
         "editable": true
       },
       "model2_radius": {
-        "order": 139,
+        "order": 168,
         "text": "MODEL 2: Path Size",
         "type": "slider",
         "value": 55,
@@ -2148,7 +3569,7 @@
         "editable": true
       },
       "model2_stretchx": {
-        "order": 140,
+        "order": 169,
         "text": "MODEL 2: Path Stretch X (%)",
         "type": "slider",
         "value": 100,
@@ -2158,7 +3579,7 @@
         "editable": true
       },
       "model2_stretchy": {
-        "order": 141,
+        "order": 170,
         "text": "MODEL 2: Path Stretch Y (%)",
         "type": "slider",
         "value": 100,
@@ -2168,7 +3589,7 @@
         "editable": true
       },
       "model2_stretchz": {
-        "order": 142,
+        "order": 171,
         "text": "MODEL 2: Path Stretch Z (%)",
         "type": "slider",
         "value": 100,
@@ -2178,7 +3599,7 @@
         "editable": true
       },
       "model2_pathyaw": {
-        "order": 143,
+        "order": 172,
         "text": "MODEL 2: Rotate Whole Path: Yaw",
         "type": "slider",
         "value": 0,
@@ -2188,7 +3609,7 @@
         "editable": true
       },
       "model2_pathpitch": {
-        "order": 144,
+        "order": 173,
         "text": "MODEL 2: Rotate Whole Path: Pitch",
         "type": "slider",
         "value": 0,
@@ -2198,7 +3619,7 @@
         "editable": true
       },
       "model2_pathroll": {
-        "order": 145,
+        "order": 174,
         "text": "MODEL 2: Rotate Whole Path: Roll",
         "type": "slider",
         "value": 0,
@@ -2208,7 +3629,7 @@
         "editable": true
       },
       "model2_height": {
-        "order": 146,
+        "order": 175,
         "text": "MODEL 2: Height Offset",
         "type": "slider",
         "value": 0,
@@ -2218,37 +3639,40 @@
         "editable": true
       },
       "model2_x": {
-        "order": 147,
-        "text": "MODEL 2: Position X",
+        "order": 176,
+        "text": "MODEL 2: Position X (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -150,
-        "max": 150,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model2_y": {
-        "order": 148,
-        "text": "MODEL 2: Position Y",
+        "order": 177,
+        "text": "MODEL 2: Position Y (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -100,
-        "max": 100,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model2_z": {
-        "order": 149,
-        "text": "MODEL 2: Position Z (depth)",
+        "order": 178,
+        "text": "MODEL 2: Position Z (depth) (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -150,
-        "max": 150,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model2_yaw": {
-        "order": 150,
+        "order": 179,
         "text": "MODEL 2: Fix Model Facing: Yaw",
         "type": "slider",
         "value": 0,
@@ -2258,7 +3682,7 @@
         "editable": true
       },
       "model2_pitch": {
-        "order": 151,
+        "order": 180,
         "text": "MODEL 2: Fix Model Facing: Pitch",
         "type": "slider",
         "value": 0,
@@ -2268,7 +3692,7 @@
         "editable": true
       },
       "model2_roll": {
-        "order": 152,
+        "order": 181,
         "text": "MODEL 2: Fix Model Facing: Roll",
         "type": "slider",
         "value": 0,
@@ -2278,7 +3702,7 @@
         "editable": true
       },
       "model2_bank": {
-        "order": 153,
+        "order": 182,
         "text": "MODEL 2: Banking Into Turns (%)",
         "type": "slider",
         "value": 60,
@@ -2288,7 +3712,7 @@
         "editable": true
       },
       "model2_autolevel": {
-        "order": 154,
+        "order": 183,
         "text": "MODEL 2: Auto-Level Horizon (%)",
         "type": "slider",
         "value": 60,
@@ -2298,7 +3722,7 @@
         "editable": true
       },
       "model2_smooth": {
-        "order": 155,
+        "order": 184,
         "text": "MODEL 2: Motion Smoothing (low = silkier)",
         "type": "slider",
         "value": 6,
@@ -2308,7 +3732,7 @@
         "editable": true
       },
       "model2_spin": {
-        "order": 156,
+        "order": 185,
         "text": "MODEL 2: Barrel-Roll Spin (degrees per second)",
         "type": "slider",
         "value": 0,
@@ -2318,7 +3742,7 @@
         "editable": true
       },
       "model2_bob": {
-        "order": 157,
+        "order": 186,
         "text": "MODEL 2: Gentle Bobbing",
         "type": "slider",
         "value": 0,
@@ -2329,7 +3753,7 @@
         "precision": 1
       },
       "model3_model": {
-        "order": 158,
+        "order": 187,
         "text": "MODEL 3: Model or Folder (from the models folder)",
         "type": "combo",
         "value": "none",
@@ -2346,7 +3770,7 @@
         "dynamicOptions": "models"
       },
       "model3_scale": {
-        "order": 159,
+        "order": 188,
         "text": "MODEL 3: Size (%)",
         "type": "slider",
         "value": 100,
@@ -2356,415 +3780,1013 @@
         "editable": true
       },
       "model3_path": {
-        "order": 160,
-        "text": "MODEL 3: Flight Path (100 choices)",
+        "order": 189,
+        "text": "MODEL 3: Flight Path (226 choices)",
         "type": "combo",
-        "value": "p080",
+        "value": "p156",
         "options": [
           {
-            "label": "Circular orbit, 0\u00b0 inclination",
+            "label": "1. Flat circular orbit",
             "value": "p001"
           },
           {
-            "label": "Circular orbit, 15\u00b0 inclination",
+            "label": "2. Orbit tilted 15\u00b0",
             "value": "p002"
           },
           {
-            "label": "Circular orbit, 30\u00b0 inclination",
+            "label": "3. Orbit tilted 30\u00b0",
             "value": "p003"
           },
           {
-            "label": "Circular orbit, 45\u00b0 inclination",
+            "label": "4. Orbit tilted 45\u00b0",
             "value": "p004"
           },
           {
-            "label": "Circular orbit, 60\u00b0 inclination",
+            "label": "5. Orbit tilted 60\u00b0",
             "value": "p005"
           },
           {
-            "label": "Circular orbit, 75\u00b0 inclination",
+            "label": "6. Polar orbit",
             "value": "p006"
           },
           {
-            "label": "Circular orbit, 90\u00b0 inclination",
+            "label": "7. Reverse orbit",
             "value": "p007"
           },
           {
-            "label": "Circular orbit, 105\u00b0 inclination",
+            "label": "8. Sun-sync style orbit",
             "value": "p008"
           },
           {
-            "label": "Circular orbit, 120\u00b0 inclination",
+            "label": "9. Geostationary hover",
             "value": "p009"
           },
           {
-            "label": "Circular orbit, 135\u00b0 inclination",
+            "label": "10. Low fast orbit",
             "value": "p010"
           },
           {
-            "label": "Circular orbit, 150\u00b0 inclination",
+            "label": "11. High slow orbit",
             "value": "p011"
           },
           {
-            "label": "Circular orbit, 165\u00b0 inclination",
+            "label": "12. Station-keeping drift",
             "value": "p012"
           },
           {
-            "label": "Comet orbit e=0.3, 20\u00b0 tilt",
+            "label": "13. Comet orbit",
             "value": "p013"
           },
           {
-            "label": "Comet orbit e=0.3, 55\u00b0 tilt",
+            "label": "14. Molniya-style orbit",
             "value": "p014"
           },
           {
-            "label": "Comet orbit e=0.3, 100\u00b0 tilt",
+            "label": "15. Halo orbit",
             "value": "p015"
           },
           {
-            "label": "Comet orbit e=0.3, 150\u00b0 tilt",
+            "label": "16. Lissajous orbit",
             "value": "p016"
           },
           {
-            "label": "Comet orbit e=0.5, 20\u00b0 tilt",
+            "label": "17. Precessing orbit",
             "value": "p017"
           },
           {
-            "label": "Comet orbit e=0.5, 55\u00b0 tilt",
+            "label": "18. Walking orbit",
             "value": "p018"
           },
           {
-            "label": "Comet orbit e=0.5, 100\u00b0 tilt",
+            "label": "19. Orbit station, close (target)",
             "value": "p019"
           },
           {
-            "label": "Comet orbit e=0.5, 150\u00b0 tilt",
+            "label": "20. Orbit station, wide (target)",
             "value": "p020"
           },
           {
-            "label": "Comet orbit e=0.7, 20\u00b0 tilt",
+            "label": "21. Orbit station, tilted (target)",
             "value": "p021"
           },
           {
-            "label": "Comet orbit e=0.7, 55\u00b0 tilt",
+            "label": "22. Orbit station, polar (target)",
             "value": "p022"
           },
           {
-            "label": "Comet orbit e=0.7, 100\u00b0 tilt",
+            "label": "23. Orbit station, reverse (target)",
             "value": "p023"
           },
           {
-            "label": "Comet orbit e=0.7, 150\u00b0 tilt",
+            "label": "24. Orbit station, oval (target)",
             "value": "p024"
           },
           {
-            "label": "Comet orbit e=0.85, 20\u00b0 tilt",
+            "label": "25. Docking approach (target)",
             "value": "p025"
           },
           {
-            "label": "Comet orbit e=0.85, 55\u00b0 tilt",
+            "label": "26. Departure spiral (target)",
             "value": "p026"
           },
           {
-            "label": "Comet orbit e=0.85, 100\u00b0 tilt",
+            "label": "27. Inspection loop (target)",
             "value": "p027"
           },
           {
-            "label": "Comet orbit e=0.85, 150\u00b0 tilt",
+            "label": "28. Escort (target)",
             "value": "p028"
           },
           {
-            "label": "Lissajous 1:2:3",
+            "label": "29. Left wing formation (target)",
             "value": "p029"
           },
           {
-            "label": "Lissajous 2:3:4",
+            "label": "30. Right wing formation (target)",
             "value": "p030"
           },
           {
-            "label": "Lissajous 3:2:1",
+            "label": "31. Trail behind (target)",
             "value": "p031"
           },
           {
-            "label": "Lissajous 1:3:2",
+            "label": "32. Lead ahead (target)",
             "value": "p032"
           },
           {
-            "label": "Lissajous 2:1:3",
+            "label": "33. Guard orbit (target)",
             "value": "p033"
           },
           {
-            "label": "Lissajous 3:4:5",
+            "label": "34. Binary dance (target)",
             "value": "p034"
           },
           {
-            "label": "Lissajous 1:1:2",
+            "label": "35. Moon orbit (target)",
             "value": "p035"
           },
           {
-            "label": "Lissajous 2:2:3",
+            "label": "36. Trojan orbit (target)",
             "value": "p036"
           },
           {
-            "label": "Lissajous 3:3:2",
+            "label": "37. Lagrange hover (target)",
             "value": "p037"
           },
           {
-            "label": "Lissajous 1:2:2",
+            "label": "38. Slingshot flyby",
             "value": "p038"
           },
           {
-            "label": "Lissajous 4:3:2",
+            "label": "39. Gravity assist arc",
             "value": "p039"
           },
           {
-            "label": "Lissajous 2:5:3",
+            "label": "40. Transfer orbit",
             "value": "p040"
           },
           {
-            "label": "Lissajous 3:1:4",
+            "label": "41. Falling spiral",
             "value": "p041"
           },
           {
-            "label": "Lissajous 5:4:3",
+            "label": "42. Climbing spiral",
             "value": "p042"
           },
           {
-            "label": "Lissajous 1:4:3",
+            "label": "43. Breathing orbit",
             "value": "p043"
           },
           {
-            "label": "Lissajous 2:3:1",
+            "label": "44. Figure-eight around two points",
             "value": "p044"
           },
           {
-            "label": "Lissajous 4:1:3",
+            "label": "45. Cloverleaf orbit",
             "value": "p045"
           },
           {
-            "label": "Lissajous 3:5:2",
+            "label": "46. Three-body weave",
             "value": "p046"
           },
           {
-            "label": "Lissajous 5:2:4",
+            "label": "47. Asteroid-belt weave",
             "value": "p047"
           },
           {
-            "label": "Lissajous 1:3:5",
+            "label": "48. Hyperbolic flyby",
             "value": "p048"
           },
           {
-            "label": "Torus knot 2:3",
+            "label": "49. Warp-in arrival",
             "value": "p049"
           },
           {
-            "label": "Torus knot 3:2",
+            "label": "50. Warp-out departure",
             "value": "p050"
           },
           {
-            "label": "Torus knot 2:5",
+            "label": "51. Loop",
             "value": "p051"
           },
           {
-            "label": "Torus knot 3:4",
+            "label": "52. Barrel roll",
             "value": "p052"
           },
           {
-            "label": "Torus knot 4:3",
+            "label": "53. Aileron roll",
             "value": "p053"
           },
           {
-            "label": "Torus knot 3:5",
+            "label": "54. Immelmann",
             "value": "p054"
           },
           {
-            "label": "Torus knot 5:2",
+            "label": "55. Split-S",
             "value": "p055"
           },
           {
-            "label": "Torus knot 5:3",
+            "label": "56. Hammerhead",
             "value": "p056"
           },
           {
-            "label": "Torus knot 2:7",
+            "label": "57. Cuban eight",
             "value": "p057"
           },
           {
-            "label": "Torus knot 4:5",
+            "label": "58. Half Cuban eight",
             "value": "p058"
           },
           {
-            "label": "Torus knot 3:7",
+            "label": "59. Chandelle",
             "value": "p059"
           },
           {
-            "label": "Torus knot 5:4",
+            "label": "60. Lazy eight",
             "value": "p060"
           },
           {
-            "label": "Rose curve, 2 petal pattern",
+            "label": "61. Wingover",
             "value": "p061"
           },
           {
-            "label": "Rose curve, 3 petal pattern",
+            "label": "62. Vertical climb",
             "value": "p062"
           },
           {
-            "label": "Rose curve, 4 petal pattern",
+            "label": "63. Dive and pull-out",
             "value": "p063"
           },
           {
-            "label": "Rose curve, 5 petal pattern",
+            "label": "64. Zoom climb",
             "value": "p064"
           },
           {
-            "label": "Rose curve, 6 petal pattern",
+            "label": "65. High yo-yo (target)",
             "value": "p065"
           },
           {
-            "label": "Rose curve, 7 petal pattern",
+            "label": "66. Low yo-yo (target)",
             "value": "p066"
           },
           {
-            "label": "Rose curve, 2.5 petal pattern",
+            "label": "67. Lag pursuit (target)",
             "value": "p067"
           },
           {
-            "label": "Rose curve, 3.5 petal pattern",
+            "label": "68. Pure pursuit (target)",
             "value": "p068"
           },
           {
-            "label": "Roller coaster corkscrew x3 (horizontal)",
+            "label": "69. Lead pursuit (target)",
             "value": "p069"
           },
           {
-            "label": "Roller coaster corkscrew x4 (vertical)",
+            "label": "70. Scissors (target)",
             "value": "p070"
           },
           {
-            "label": "Roller coaster corkscrew x5 (horizontal)",
+            "label": "71. Flat scissors (target)",
             "value": "p071"
           },
           {
-            "label": "Roller coaster corkscrew x6 (vertical)",
+            "label": "72. Rolling scissors (target)",
             "value": "p072"
           },
           {
-            "label": "Roller coaster corkscrew x8 (vertical)",
+            "label": "73. Defensive spiral",
             "value": "p073"
           },
           {
-            "label": "Roller coaster corkscrew x10 (vertical)",
+            "label": "74. Break turn",
             "value": "p074"
           },
           {
-            "label": "Roller coaster corkscrew x12 (vertical)",
+            "label": "75. Barrel roll attack (target)",
             "value": "p075"
           },
           {
-            "label": "Roller coaster corkscrew x16 (vertical)",
+            "label": "76. One-circle fight (target)",
             "value": "p076"
           },
           {
-            "label": "Roller coaster hills x2",
+            "label": "77. Two-circle fight (target)",
             "value": "p077"
           },
           {
-            "label": "Roller coaster hills x3",
+            "label": "78. Chase tail (target)",
             "value": "p078"
           },
           {
-            "label": "Roller coaster hills x4",
+            "label": "79. Evasive jink",
             "value": "p079"
           },
           {
-            "label": "Roller coaster hills x5",
+            "label": "80. S-turn weave",
             "value": "p080"
           },
           {
-            "label": "Roller coaster hills x6",
+            "label": "81. Reversal turn",
             "value": "p081"
           },
           {
-            "label": "Roller coaster hills x7",
+            "label": "82. Fighter sweep",
             "value": "p082"
           },
           {
-            "label": "Fly-by left to right",
+            "label": "83. Combat air patrol",
             "value": "p083"
           },
           {
-            "label": "Fly-by right to left",
+            "label": "84. Wing pass (target)",
             "value": "p084"
           },
           {
-            "label": "Diagonal dive fly-by",
+            "label": "85. Head-on pass (target)",
             "value": "p085"
           },
           {
-            "label": "Deep sweeping fly-by",
+            "label": "86. Hard bank reversal",
             "value": "p086"
           },
           {
-            "label": "Arching fly-by",
+            "label": "87. Strafing run",
             "value": "p087"
           },
           {
-            "label": "Approach from the distance",
+            "label": "88. Bombing run",
             "value": "p088"
           },
           {
-            "label": "Departure into the distance",
+            "label": "89. Carrier circle (target)",
             "value": "p089"
           },
           {
-            "label": "Big banking fly-by",
+            "label": "90. Touch-and-go",
             "value": "p090"
           },
           {
-            "label": "Curving return fly-by",
+            "label": "91. Victory roll pass",
             "value": "p091"
           },
           {
-            "label": "Sinking diagonal fly-by",
+            "label": "92. Slow-roll pass",
             "value": "p092"
           },
           {
-            "label": "Figure eight, flat",
+            "label": "93. Double-roll dash",
             "value": "p093"
           },
           {
-            "label": "Figure eight, tilted",
+            "label": "94. Corkscrew climb",
             "value": "p094"
           },
           {
-            "label": "Lemniscate loop, flat",
+            "label": "95. Corkscrew dive",
             "value": "p095"
           },
           {
-            "label": "Lemniscate loop, banked",
+            "label": "96. Loop-the-loop dash",
             "value": "p096"
           },
           {
-            "label": "Gentle hover drift",
+            "label": "97. Square loop",
             "value": "p097"
           },
           {
-            "label": "Patrol box (wide hover)",
+            "label": "98. Triangle loop",
             "value": "p098"
           },
           {
-            "label": "Slow figure hover",
+            "label": "99. Reverse Cuban eight",
             "value": "p099"
           },
           {
-            "label": "Lazy circle hover",
+            "label": "100. Vertical figure eight",
             "value": "p100"
+          },
+          {
+            "label": "101. Figure-8 track",
+            "value": "p101"
+          },
+          {
+            "label": "102. Big figure 8",
+            "value": "p102"
+          },
+          {
+            "label": "103. Small figure 8",
+            "value": "p103"
+          },
+          {
+            "label": "104. Tilted figure 8",
+            "value": "p104"
+          },
+          {
+            "label": "105. Oval speedway",
+            "value": "p105"
+          },
+          {
+            "label": "106. Short-track oval",
+            "value": "p106"
+          },
+          {
+            "label": "107. Superspeedway",
+            "value": "p107"
+          },
+          {
+            "label": "108. Banked oval",
+            "value": "p108"
+          },
+          {
+            "label": "109. Rounded rectangle circuit",
+            "value": "p109"
+          },
+          {
+            "label": "110. Road course",
+            "value": "p110"
+          },
+          {
+            "label": "111. Hairpin",
+            "value": "p111"
+          },
+          {
+            "label": "112. Chicane",
+            "value": "p112"
+          },
+          {
+            "label": "113. Slalom",
+            "value": "p113"
+          },
+          {
+            "label": "114. Wide slalom",
+            "value": "p114"
+          },
+          {
+            "label": "115. Drift circle",
+            "value": "p115"
+          },
+          {
+            "label": "116. Donuts",
+            "value": "p116"
+          },
+          {
+            "label": "117. Drift figure 8",
+            "value": "p117"
+          },
+          {
+            "label": "118. Parking-lot loop",
+            "value": "p118"
+          },
+          {
+            "label": "119. Racing line lap",
+            "value": "p119"
+          },
+          {
+            "label": "120. Pit stop lap",
+            "value": "p120"
+          },
+          {
+            "label": "121. Stunt jump",
+            "value": "p121"
+          },
+          {
+            "label": "122. Rally road",
+            "value": "p122"
+          },
+          {
+            "label": "123. Parade lap",
+            "value": "p123"
+          },
+          {
+            "label": "124. Drag strip run",
+            "value": "p124"
+          },
+          {
+            "label": "125. Drag strip, round trip",
+            "value": "p125"
+          },
+          {
+            "label": "126. Convoy (target)",
+            "value": "p126"
+          },
+          {
+            "label": "127. Overtake (target)",
+            "value": "p127"
+          },
+          {
+            "label": "128. Side-by-side race (target)",
+            "value": "p128"
+          },
+          {
+            "label": "129. Pack racing (target)",
+            "value": "p129"
+          },
+          {
+            "label": "130. Boat circle",
+            "value": "p130"
+          },
+          {
+            "label": "131. Boat figure 8",
+            "value": "p131"
+          },
+          {
+            "label": "132. Buoy oval",
+            "value": "p132"
+          },
+          {
+            "label": "133. Buoy slalom",
+            "value": "p133"
+          },
+          {
+            "label": "134. Harbor patrol",
+            "value": "p134"
+          },
+          {
+            "label": "135. Speedboat dash",
+            "value": "p135"
+          },
+          {
+            "label": "136. Wave rider",
+            "value": "p136"
+          },
+          {
+            "label": "137. Yacht tack",
+            "value": "p137"
+          },
+          {
+            "label": "138. Sailing triangle",
+            "value": "p138"
+          },
+          {
+            "label": "139. Ferry shuttle",
+            "value": "p139"
+          },
+          {
+            "label": "140. Cruise loop",
+            "value": "p140"
+          },
+          {
+            "label": "141. Tug circle (target)",
+            "value": "p141"
+          },
+          {
+            "label": "142. Sub search sweep",
+            "value": "p142"
+          },
+          {
+            "label": "143. Sub dive and rise",
+            "value": "p143"
+          },
+          {
+            "label": "144. Patrol boat sector search",
+            "value": "p144"
+          },
+          {
+            "label": "145. Convoy zigzag",
+            "value": "p145"
+          },
+          {
+            "label": "146. Dash left to right",
+            "value": "p146"
+          },
+          {
+            "label": "147. Dash right to left",
+            "value": "p147"
+          },
+          {
+            "label": "148. Dash top to bottom",
+            "value": "p148"
+          },
+          {
+            "label": "149. Dash bottom to top",
+            "value": "p149"
+          },
+          {
+            "label": "150. Dash diagonal down-right",
+            "value": "p150"
+          },
+          {
+            "label": "151. Dash diagonal up-right",
+            "value": "p151"
+          },
+          {
+            "label": "152. Dash diagonal down-left",
+            "value": "p152"
+          },
+          {
+            "label": "153. Dash diagonal up-left",
+            "value": "p153"
+          },
+          {
+            "label": "154. Dash toward camera",
+            "value": "p154"
+          },
+          {
+            "label": "155. Dash away from camera",
+            "value": "p155"
+          },
+          {
+            "label": "156. Slow cruise across",
+            "value": "p156"
+          },
+          {
+            "label": "157. Fast streak across",
+            "value": "p157"
+          },
+          {
+            "label": "158. Up-arch across",
+            "value": "p158"
+          },
+          {
+            "label": "159. Down-arch across",
+            "value": "p159"
+          },
+          {
+            "label": "160. S-curve across",
+            "value": "p160"
+          },
+          {
+            "label": "161. Wave across",
+            "value": "p161"
+          },
+          {
+            "label": "162. Close flyby",
+            "value": "p162"
+          },
+          {
+            "label": "163. Far flyby",
+            "value": "p163"
+          },
+          {
+            "label": "164. Flyby and return",
+            "value": "p164"
+          },
+          {
+            "label": "165. Flyby with U-turn",
+            "value": "p165"
+          },
+          {
+            "label": "166. Cross and loop",
+            "value": "p166"
+          },
+          {
+            "label": "167. Cross and roll",
+            "value": "p167"
+          },
+          {
+            "label": "168. Swoop dive",
+            "value": "p168"
+          },
+          {
+            "label": "169. Pop-up pass",
+            "value": "p169"
+          },
+          {
+            "label": "170. Skim",
+            "value": "p170"
+          },
+          {
+            "label": "171. X crossing",
+            "value": "p171"
+          },
+          {
+            "label": "172. Zigzag across",
+            "value": "p172"
+          },
+          {
+            "label": "173. Spiral approach",
+            "value": "p173"
+          },
+          {
+            "label": "174. Spiral away",
+            "value": "p174"
+          },
+          {
+            "label": "175. Pass target (target)",
+            "value": "p175"
+          },
+          {
+            "label": "176. Spin left",
+            "value": "p176"
+          },
+          {
+            "label": "177. Spin right",
+            "value": "p177"
+          },
+          {
+            "label": "178. Slow turntable",
+            "value": "p178"
+          },
+          {
+            "label": "179. Fast spin",
+            "value": "p179"
+          },
+          {
+            "label": "180. Tumble forward",
+            "value": "p180"
+          },
+          {
+            "label": "181. Tumble backward",
+            "value": "p181"
+          },
+          {
+            "label": "182. Roll left",
+            "value": "p182"
+          },
+          {
+            "label": "183. Roll right",
+            "value": "p183"
+          },
+          {
+            "label": "184. Diagonal spin",
+            "value": "p184"
+          },
+          {
+            "label": "185. Diagonal spin, opposite",
+            "value": "p185"
+          },
+          {
+            "label": "186. Steep diagonal spin",
+            "value": "p186"
+          },
+          {
+            "label": "187. Shallow diagonal spin",
+            "value": "p187"
+          },
+          {
+            "label": "188. Gyroscope",
+            "value": "p188"
+          },
+          {
+            "label": "189. Slow tumble",
+            "value": "p189"
+          },
+          {
+            "label": "190. Wobble spin",
+            "value": "p190"
+          },
+          {
+            "label": "191. Nose-up turntable",
+            "value": "p191"
+          },
+          {
+            "label": "192. Nose-down turntable",
+            "value": "p192"
+          },
+          {
+            "label": "193. Side-on turntable",
+            "value": "p193"
+          },
+          {
+            "label": "194. Rock side to side",
+            "value": "p194"
+          },
+          {
+            "label": "195. Nod",
+            "value": "p195"
+          },
+          {
+            "label": "196. Shake",
+            "value": "p196"
+          },
+          {
+            "label": "197. Figure-8 sway",
+            "value": "p197"
+          },
+          {
+            "label": "198. Hover bob",
+            "value": "p198"
+          },
+          {
+            "label": "199. Float and spin",
+            "value": "p199"
+          },
+          {
+            "label": "200. Orbiting spin",
+            "value": "p200"
+          },
+          {
+            "label": "201. Pendulum",
+            "value": "p201"
+          },
+          {
+            "label": "202. Showroom turn",
+            "value": "p202"
+          },
+          {
+            "label": "203. Half-turn flip",
+            "value": "p203"
+          },
+          {
+            "label": "204. Stop-and-go spin",
+            "value": "p204"
+          },
+          {
+            "label": "205. Accelerating spin",
+            "value": "p205"
+          },
+          {
+            "label": "206. Pulse spin",
+            "value": "p206"
+          },
+          {
+            "label": "207. Corkscrew in place",
+            "value": "p207"
+          },
+          {
+            "label": "208. Sweep",
+            "value": "p208"
+          },
+          {
+            "label": "209. Static hold",
+            "value": "p209"
+          },
+          {
+            "label": "210. Custom-axis spin",
+            "value": "p210"
+          },
+          {
+            "label": "211. ENGAGE: Tail chase (target)",
+            "value": "p211"
+          },
+          {
+            "label": "212. ENGAGE: Intercept (target)",
+            "value": "p212"
+          },
+          {
+            "label": "213. ENGAGE: Flank left (target)",
+            "value": "p213"
+          },
+          {
+            "label": "214. ENGAGE: Flank right (target)",
+            "value": "p214"
+          },
+          {
+            "label": "215. ENGAGE: Top cover (target)",
+            "value": "p215"
+          },
+          {
+            "label": "216. ENGAGE: Shadow, hold station (target)",
+            "value": "p216"
+          },
+          {
+            "label": "217. ENGAGE: Run and turn back (target)",
+            "value": "p217"
+          },
+          {
+            "label": "218. ENGAGE: Evasive jinks (target)",
+            "value": "p218"
+          },
+          {
+            "label": "219. ENGAGE: Spiral dive escape (target)",
+            "value": "p219"
+          },
+          {
+            "label": "220. ENGAGE: Hunter and prey, swap roles (target)",
+            "value": "p220"
+          },
+          {
+            "label": "221. ENGAGE: Head-on pass and re-engage (target)",
+            "value": "p221"
+          },
+          {
+            "label": "222. ENGAGE: Circling fight (target)",
+            "value": "p222"
+          },
+          {
+            "label": "223. ENGAGE: Attack run (target)",
+            "value": "p223"
+          },
+          {
+            "label": "224. ENGAGE: Wingman V formation (target)",
+            "value": "p224"
+          },
+          {
+            "label": "225. ENGAGE: Swarm (target)",
+            "value": "p225"
+          },
+          {
+            "label": "226. ENGAGE: Stalk (target)",
+            "value": "p226"
           }
         ]
       },
+      "model3_target": {
+        "order": 190,
+        "text": "MODEL 3: Path Target (orbit / escort / chase / ENGAGE paths use this)",
+        "type": "combo",
+        "value": "center",
+        "options": [
+          {
+            "label": "Galaxy center",
+            "value": "center"
+          },
+          {
+            "label": "Model 1",
+            "value": "m1"
+          },
+          {
+            "label": "Model 2",
+            "value": "m2"
+          },
+          {
+            "label": "Model 3",
+            "value": "m3"
+          }
+        ]
+      },
+      "model3_axis": {
+        "order": 191,
+        "text": "MODEL 3: Custom Spin Axis Direction (0-360, used by Custom-axis spin)",
+        "type": "slider",
+        "value": 0,
+        "min": 0,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_axistilt": {
+        "order": 192,
+        "text": "MODEL 3: Custom Spin Axis Tilt Toward Camera (-90 to 90)",
+        "type": "slider",
+        "value": 0,
+        "min": -90,
+        "max": 90,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_spinrate": {
+        "order": 193,
+        "text": "MODEL 3: Custom Spin Rate (degrees per second)",
+        "type": "slider",
+        "value": 45,
+        "min": -360,
+        "max": 360,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_aggr": {
+        "order": 194,
+        "text": "MODEL 3: ENGAGE Aggression / Turn Rate (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_topspeed": {
+        "order": 195,
+        "text": "MODEL 3: ENGAGE Top Speed (%)",
+        "type": "slider",
+        "value": 100,
+        "min": 20,
+        "max": 300,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_standoff": {
+        "order": 196,
+        "text": "MODEL 3: ENGAGE Standoff Distance",
+        "type": "slider",
+        "value": 25,
+        "min": 5,
+        "max": 120,
+        "fraction": false,
+        "editable": true
+      },
+      "model3_arena": {
+        "order": 197,
+        "text": "MODEL 3: ENGAGE Arena Size (keeps it on screen)",
+        "type": "slider",
+        "value": 90,
+        "min": 30,
+        "max": 400,
+        "fraction": false,
+        "editable": true
+      },
       "model3_speed": {
-        "order": 161,
+        "order": 198,
         "text": "MODEL 3: Flight Speed",
         "type": "slider",
         "value": 1.0,
@@ -2775,13 +4797,13 @@
         "precision": 2
       },
       "model3_reverse": {
-        "order": 162,
+        "order": 199,
         "text": "MODEL 3: Reverse Direction",
         "type": "bool",
         "value": false
       },
       "model3_phase": {
-        "order": 163,
+        "order": 200,
         "text": "MODEL 3: Start Position On Path (%)",
         "type": "slider",
         "value": 66,
@@ -2791,7 +4813,7 @@
         "editable": true
       },
       "model3_radius": {
-        "order": 164,
+        "order": 201,
         "text": "MODEL 3: Path Size",
         "type": "slider",
         "value": 55,
@@ -2801,7 +4823,7 @@
         "editable": true
       },
       "model3_stretchx": {
-        "order": 165,
+        "order": 202,
         "text": "MODEL 3: Path Stretch X (%)",
         "type": "slider",
         "value": 100,
@@ -2811,7 +4833,7 @@
         "editable": true
       },
       "model3_stretchy": {
-        "order": 166,
+        "order": 203,
         "text": "MODEL 3: Path Stretch Y (%)",
         "type": "slider",
         "value": 100,
@@ -2821,7 +4843,7 @@
         "editable": true
       },
       "model3_stretchz": {
-        "order": 167,
+        "order": 204,
         "text": "MODEL 3: Path Stretch Z (%)",
         "type": "slider",
         "value": 100,
@@ -2831,7 +4853,7 @@
         "editable": true
       },
       "model3_pathyaw": {
-        "order": 168,
+        "order": 205,
         "text": "MODEL 3: Rotate Whole Path: Yaw",
         "type": "slider",
         "value": 0,
@@ -2841,7 +4863,7 @@
         "editable": true
       },
       "model3_pathpitch": {
-        "order": 169,
+        "order": 206,
         "text": "MODEL 3: Rotate Whole Path: Pitch",
         "type": "slider",
         "value": 0,
@@ -2851,7 +4873,7 @@
         "editable": true
       },
       "model3_pathroll": {
-        "order": 170,
+        "order": 207,
         "text": "MODEL 3: Rotate Whole Path: Roll",
         "type": "slider",
         "value": 0,
@@ -2861,7 +4883,7 @@
         "editable": true
       },
       "model3_height": {
-        "order": 171,
+        "order": 208,
         "text": "MODEL 3: Height Offset",
         "type": "slider",
         "value": 0,
@@ -2871,37 +4893,40 @@
         "editable": true
       },
       "model3_x": {
-        "order": 172,
-        "text": "MODEL 3: Position X",
+        "order": 209,
+        "text": "MODEL 3: Position X (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -150,
-        "max": 150,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model3_y": {
-        "order": 173,
-        "text": "MODEL 3: Position Y",
+        "order": 210,
+        "text": "MODEL 3: Position Y (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -100,
-        "max": 100,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model3_z": {
-        "order": 174,
-        "text": "MODEL 3: Position Z (depth)",
+        "order": 211,
+        "text": "MODEL 3: Position Z (depth) (-1000 to 1000, steps of 5)",
         "type": "slider",
         "value": 0,
-        "min": -150,
-        "max": 150,
+        "min": -1000,
+        "max": 1000,
         "fraction": false,
-        "editable": true
+        "editable": true,
+        "step": 5
       },
       "model3_yaw": {
-        "order": 175,
+        "order": 212,
         "text": "MODEL 3: Fix Model Facing: Yaw",
         "type": "slider",
         "value": 0,
@@ -2911,7 +4936,7 @@
         "editable": true
       },
       "model3_pitch": {
-        "order": 176,
+        "order": 213,
         "text": "MODEL 3: Fix Model Facing: Pitch",
         "type": "slider",
         "value": 0,
@@ -2921,7 +4946,7 @@
         "editable": true
       },
       "model3_roll": {
-        "order": 177,
+        "order": 214,
         "text": "MODEL 3: Fix Model Facing: Roll",
         "type": "slider",
         "value": 0,
@@ -2931,7 +4956,7 @@
         "editable": true
       },
       "model3_bank": {
-        "order": 178,
+        "order": 215,
         "text": "MODEL 3: Banking Into Turns (%)",
         "type": "slider",
         "value": 60,
@@ -2941,7 +4966,7 @@
         "editable": true
       },
       "model3_autolevel": {
-        "order": 179,
+        "order": 216,
         "text": "MODEL 3: Auto-Level Horizon (%)",
         "type": "slider",
         "value": 60,
@@ -2951,7 +4976,7 @@
         "editable": true
       },
       "model3_smooth": {
-        "order": 180,
+        "order": 217,
         "text": "MODEL 3: Motion Smoothing (low = silkier)",
         "type": "slider",
         "value": 6,
@@ -2961,7 +4986,7 @@
         "editable": true
       },
       "model3_spin": {
-        "order": 181,
+        "order": 218,
         "text": "MODEL 3: Barrel-Roll Spin (degrees per second)",
         "type": "slider",
         "value": 0,
@@ -2971,7 +4996,7 @@
         "editable": true
       },
       "model3_bob": {
-        "order": 182,
+        "order": 219,
         "text": "MODEL 3: Gentle Bobbing",
         "type": "slider",
         "value": 0,
@@ -2982,7 +5007,7 @@
         "precision": 1
       },
       "bloom": {
-        "order": 183,
+        "order": 220,
         "text": "BLOOM: Strength (%)",
         "type": "slider",
         "value": 90,
@@ -2992,7 +5017,7 @@
         "editable": true
       },
       "bloomradius": {
-        "order": 184,
+        "order": 221,
         "text": "BLOOM: Radius (%)",
         "type": "slider",
         "value": 60,
@@ -3002,7 +5027,7 @@
         "editable": true
       },
       "bloomthreshold": {
-        "order": 185,
+        "order": 222,
         "text": "BLOOM: Threshold (%)",
         "type": "slider",
         "value": 70,
@@ -3012,7 +5037,7 @@
         "editable": true
       },
       "exposure": {
-        "order": 186,
+        "order": 223,
         "text": "POST: Exposure",
         "type": "slider",
         "value": 1.0,
@@ -3023,7 +5048,7 @@
         "precision": 2
       },
       "tonemap": {
-        "order": 187,
+        "order": 224,
         "text": "POST: Tone Mapping",
         "type": "combo",
         "value": "2",
@@ -3047,7 +5072,7 @@
         ]
       },
       "contrast": {
-        "order": 188,
+        "order": 225,
         "text": "POST: Contrast (%)",
         "type": "slider",
         "value": 100,
@@ -3057,7 +5082,7 @@
         "editable": true
       },
       "saturation": {
-        "order": 189,
+        "order": 226,
         "text": "POST: Saturation (%)",
         "type": "slider",
         "value": 100,
@@ -3067,7 +5092,7 @@
         "editable": true
       },
       "chroma": {
-        "order": 190,
+        "order": 227,
         "text": "POST: Chromatic Aberration (%)",
         "type": "slider",
         "value": 0,
@@ -3077,7 +5102,7 @@
         "editable": true
       },
       "lensdist": {
-        "order": 191,
+        "order": 228,
         "text": "POST: Barrel Lens Distortion",
         "type": "slider",
         "value": 0,
@@ -3087,7 +5112,7 @@
         "editable": true
       },
       "swirl": {
-        "order": 192,
+        "order": 229,
         "text": "POST: Swirl / Twist Distortion",
         "type": "slider",
         "value": 0,
@@ -3097,7 +5122,7 @@
         "editable": true
       },
       "swirlradius": {
-        "order": 193,
+        "order": 230,
         "text": "POST: Swirl Radius (%)",
         "type": "slider",
         "value": 50,
@@ -3107,7 +5132,7 @@
         "editable": true
       },
       "swirlspeed": {
-        "order": 194,
+        "order": 231,
         "text": "POST: Swirl Pulse Speed (0 = static)",
         "type": "slider",
         "value": 0,
@@ -3118,7 +5143,7 @@
         "precision": 2
       },
       "zoomblur": {
-        "order": 195,
+        "order": 232,
         "text": "POST: Warp Zoom Blur (%)",
         "type": "slider",
         "value": 0,
@@ -3128,7 +5153,7 @@
         "editable": true
       },
       "ripple": {
-        "order": 196,
+        "order": 233,
         "text": "POST: Heat Ripple (%)",
         "type": "slider",
         "value": 0,
@@ -3138,7 +5163,7 @@
         "editable": true
       },
       "ripplespeed": {
-        "order": 197,
+        "order": 234,
         "text": "POST: Ripple Speed",
         "type": "slider",
         "value": 1,
@@ -3149,7 +5174,7 @@
         "precision": 1
       },
       "pixelate": {
-        "order": 198,
+        "order": 235,
         "text": "POST: Pixelate (px, 1 = off)",
         "type": "slider",
         "value": 1,
@@ -3159,7 +5184,7 @@
         "editable": true
       },
       "scanlines": {
-        "order": 199,
+        "order": 236,
         "text": "POST: Scanlines (%)",
         "type": "slider",
         "value": 0,
@@ -3169,7 +5194,7 @@
         "editable": true
       },
       "grain": {
-        "order": 200,
+        "order": 237,
         "text": "POST: Film Grain (%)",
         "type": "slider",
         "value": 8,
@@ -3179,7 +5204,7 @@
         "editable": true
       },
       "vignette": {
-        "order": 201,
+        "order": 238,
         "text": "POST: Vignette (%)",
         "type": "slider",
         "value": 35,
@@ -3189,7 +5214,7 @@
         "editable": true
       },
       "vigradius": {
-        "order": 202,
+        "order": 239,
         "text": "POST: Vignette Radius (%)",
         "type": "slider",
         "value": 85,
@@ -3199,7 +5224,7 @@
         "editable": true
       },
       "renderscale": {
-        "order": 203,
+        "order": 240,
         "text": "PERF: Render Resolution (%)",
         "type": "slider",
         "value": 100,

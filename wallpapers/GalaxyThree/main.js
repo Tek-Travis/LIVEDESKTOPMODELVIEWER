@@ -1,7 +1,7 @@
 
-const SPEC=[["palette","o","andromeda",""],["usecustom","b",false,""],["c_core","c",[1.0,0.925,0.784],""],["c_bulge","c",[1.0,0.769,0.471],""],["c_armin","c",[0.667,0.745,1.0],""],["c_armout","c",[0.314,0.412,0.843],""],["c_hii","c",[1.0,0.51,0.667],""],["c_lane","c",[0.275,0.141,0.11],""],["c_haze","c",[0.471,0.549,0.902],""],["c_streak","c",[1.0,0.925,0.784],""],["c_lens","c",[1.0,0.925,0.784],""],["c_comp","c",[1.0,0.88,0.65],""],["c_bg","c",[0.008,0.012,0.031],""],["c_neb1","c",[1.0,0.51,0.667],""],["c_neb2","c",[0.471,0.549,0.902],""],["c_bgstar","c",[0.941,0.949,1.0],""],["c_starwarm","c",[1.0,0.82,0.6],""],["c_starcool","c",[0.7,0.8,1.0],""],["c_meteor","c",[0.941,0.949,1.0],""],["tintamount","s",8,""],["hueshift","s",0,""],["huecycle","s",0,""],["showgalaxy","b",true,""],["showsky","b",true,""],["roll","s",325,""],["tilt","s",77,""],["rolldrift","s",0,""],["tiltwobble","s",0,""],["tiltwobblespeed","s",0.2,""],["zoom","s",100,""],["fov","s",45,""],["offsetx","s",50,""],["offsety","s",50,""],["parallax","s",25,""],["galaxyopacity","s",100,""],["speed","s",0.12,""],["slowmo","s",5,""],["diffrot","s",0.35,""],["framedrag","s",30,""],["morphamount","s",25,""],["morphspeed","s",0.3,""],["diskwarp","s",20,""],["starcount","s",70000,"g"],["armcount","s",2,"g"],["armtwist","s",4.2,"g"],["armspread","s",50,"g"],["thickness","s",100,"g"],["bulgeamount","s",100,"g"],["bulgesize","s",100,"g"],["ringamount","s",60,"g"],["ringradius","s",52,"g"],["cloudamount","s",50,"g"],["laneamount","s",55,"g"],["diskbright","s",100,""],["bulgebright","s",100,""],["ringbright","s",100,""],["cloudbright","s",100,""],["lanedark","s",100,""],["starsize","s",100,""],["starsoft","s",100,""],["colorvar","s",50,""],["twinkle","s",35,""],["twinklespeed","s",1,""],["hazeamount","s",100,""],["hazeradius","s",100,""],["coreglow","s",120,""],["coresize","s",100,""],["corepulse","s",10,""],["streak","s",25,""],["streaklen","s",100,""],["streakangle","s",0,""],["lensring","s",0,""],["lensradius","s",100,""],["lensshadow","s",0,""],["companions","b",true,""],["compbright","s",100,""],["compsize","s",100,""],["bgstars","s",3000,"b"],["bgsize","s",50,""],["bgbright","s",100,""],["bgtwinkle","s",80,""],["bgtwinklespeed","s",1,""],["bgstatic","b",false,"b"],["bgcolorvar","s",50,""],["bgrotate","s",0,""],["bgnebula","s",35,""],["nebscale","s",100,""],["nebcontrast","s",50,""],["nebdrift","s",0,""],["distantgal","s",8,"b"],["distantsize","s",100,""],["shooting","b",true,""],["shootrate","s",1,""],["shootmax","s",3,""],["shootspeed","s",100,""],["shootlen","s",100,""],["shootthick","s",100,""],["shootbright","s",100,""],["shootangle","s",30,""],["shootspread","s",25,""],["ambient","s",35,""],["sunint","s",150,""],["c_sun","c",[1.0,0.95,0.85],""],["sunaz","s",40,""],["sunel","s",30,""],["corelight","s",150,""],["envint","s",60,""],["model1_model","o","builtin",""],["model1_scale","s",100,""],["model1_path","o","p001",""],["model1_speed","s",1.0,""],["model1_reverse","b",false,""],["model1_phase","s",0,""],["model1_radius","s",55,""],["model1_stretchx","s",100,""],["model1_stretchy","s",100,""],["model1_stretchz","s",100,""],["model1_pathyaw","s",0,""],["model1_pathpitch","s",0,""],["model1_pathroll","s",0,""],["model1_height","s",0,""],["model1_x","s",0,""],["model1_y","s",0,""],["model1_z","s",0,""],["model1_yaw","s",0,""],["model1_pitch","s",0,""],["model1_roll","s",0,""],["model1_bank","s",60,""],["model1_autolevel","s",60,""],["model1_smooth","s",6,""],["model1_spin","s",0,""],["model1_bob","s",0,""],["model2_model","o","none",""],["model2_scale","s",100,""],["model2_path","o","p050",""],["model2_speed","s",1.0,""],["model2_reverse","b",false,""],["model2_phase","s",33,""],["model2_radius","s",55,""],["model2_stretchx","s",100,""],["model2_stretchy","s",100,""],["model2_stretchz","s",100,""],["model2_pathyaw","s",0,""],["model2_pathpitch","s",0,""],["model2_pathroll","s",0,""],["model2_height","s",0,""],["model2_x","s",0,""],["model2_y","s",0,""],["model2_z","s",0,""],["model2_yaw","s",0,""],["model2_pitch","s",0,""],["model2_roll","s",0,""],["model2_bank","s",60,""],["model2_autolevel","s",60,""],["model2_smooth","s",6,""],["model2_spin","s",0,""],["model2_bob","s",0,""],["model3_model","o","none",""],["model3_scale","s",100,""],["model3_path","o","p080",""],["model3_speed","s",1.0,""],["model3_reverse","b",false,""],["model3_phase","s",66,""],["model3_radius","s",55,""],["model3_stretchx","s",100,""],["model3_stretchy","s",100,""],["model3_stretchz","s",100,""],["model3_pathyaw","s",0,""],["model3_pathpitch","s",0,""],["model3_pathroll","s",0,""],["model3_height","s",0,""],["model3_x","s",0,""],["model3_y","s",0,""],["model3_z","s",0,""],["model3_yaw","s",0,""],["model3_pitch","s",0,""],["model3_roll","s",0,""],["model3_bank","s",60,""],["model3_autolevel","s",60,""],["model3_smooth","s",6,""],["model3_spin","s",0,""],["model3_bob","s",0,""],["bloom","s",90,""],["bloomradius","s",60,""],["bloomthreshold","s",70,""],["exposure","s",1.0,""],["tonemap","o","2",""],["contrast","s",100,""],["saturation","s",100,""],["chroma","s",0,""],["lensdist","s",0,""],["swirl","s",0,""],["swirlradius","s",50,""],["swirlspeed","s",0,""],["zoomblur","s",0,""],["ripple","s",0,""],["ripplespeed","s",1,""],["pixelate","s",1,""],["scanlines","s",0,""],["grain","s",8,""],["vignette","s",35,""],["vigradius","s",85,""],["renderscale","s",100,"r"]];
+const SPEC=[["palette","o","andromeda",""],["usecustom","b",false,""],["c_core","c",[1.0,0.925,0.784],""],["c_bulge","c",[1.0,0.769,0.471],""],["c_armin","c",[0.667,0.745,1.0],""],["c_armout","c",[0.314,0.412,0.843],""],["c_hii","c",[1.0,0.51,0.667],""],["c_lane","c",[0.275,0.141,0.11],""],["c_haze","c",[0.471,0.549,0.902],""],["c_streak","c",[1.0,0.925,0.784],""],["c_lens","c",[1.0,0.925,0.784],""],["c_comp","c",[1.0,0.88,0.65],""],["c_bg","c",[0.008,0.012,0.031],""],["c_neb1","c",[1.0,0.51,0.667],""],["c_neb2","c",[0.471,0.549,0.902],""],["c_bgstar","c",[0.941,0.949,1.0],""],["c_starwarm","c",[1.0,0.82,0.6],""],["c_starcool","c",[0.7,0.8,1.0],""],["c_meteor","c",[0.941,0.949,1.0],""],["tintamount","s",8,""],["hueshift","s",0,""],["huecycle","s",0,""],["showgalaxy","b",true,""],["showsky","b",true,""],["roll","s",325,""],["tilt","s",77,""],["rolldrift","s",0,""],["tiltwobble","s",0,""],["tiltwobblespeed","s",0.2,""],["zoom","s",100,""],["fov","s",45,""],["offsetx","s",50,""],["offsety","s",50,""],["parallax","s",25,""],["galaxyopacity","s",100,""],["speed","s",0.12,""],["slowmo","s",5,""],["diffrot","s",0.35,""],["framedrag","s",30,""],["morphamount","s",25,""],["morphspeed","s",0.3,""],["diskwarp","s",20,""],["starcount","s",70000,"g"],["armcount","s",2,"g"],["armtwist","s",4.2,"g"],["armspread","s",50,"g"],["thickness","s",100,"g"],["bulgeamount","s",100,"g"],["bulgesize","s",100,"g"],["ringamount","s",60,"g"],["ringradius","s",52,"g"],["cloudamount","s",50,"g"],["laneamount","s",55,"g"],["diskbright","s",100,""],["bulgebright","s",100,""],["ringbright","s",100,""],["cloudbright","s",100,""],["lanedark","s",100,""],["starsize","s",100,""],["starsoft","s",100,""],["colorvar","s",50,""],["twinkle","s",35,""],["twinklespeed","s",1,""],["hazeamount","s",100,""],["hazeradius","s",100,""],["coreglow","s",120,""],["coresize","s",100,""],["corepulse","s",10,""],["streak","s",25,""],["streaklen","s",100,""],["streakangle","s",0,""],["lensring","s",0,""],["lensradius","s",100,""],["lensshadow","s",0,""],["companions","b",true,""],["compbright","s",100,""],["compsize","s",100,""],["bgstars","s",3000,"b"],["bgsize","s",50,""],["bgbright","s",100,""],["bgtwinkle","s",80,""],["bgtwinklespeed","s",1,""],["bgstatic","b",false,"b"],["bgcolorvar","s",50,""],["bgrotate","s",0,""],["bgnebula","s",35,""],["nebscale","s",100,""],["nebcontrast","s",50,""],["nebdrift","s",0,""],["distantgal","s",8,"b"],["distantsize","s",100,""],["shooting","b",true,""],["shootrate","s",1,""],["shootmax","s",3,""],["shootspeed","s",100,""],["shootlen","s",100,""],["shootthick","s",100,""],["shootbright","s",100,""],["shootangle","s",30,""],["shootspread","s",25,""],["ambient","s",35,""],["sunint","s",150,""],["c_sun","c",[1.0,0.95,0.85],""],["sunaz","s",40,""],["sunel","s",30,""],["corelight","s",150,""],["envint","s",60,""],["model1_model","o","builtin",""],["model1_scale","s",100,""],["model1_path","o","p001",""],["model1_target","o","center",""],["model1_axis","s",0,""],["model1_axistilt","s",0,""],["model1_spinrate","s",45,""],["model1_aggr","s",100,""],["model1_topspeed","s",100,""],["model1_standoff","s",25,""],["model1_arena","s",90,""],["model1_speed","s",1.0,""],["model1_reverse","b",false,""],["model1_phase","s",0,""],["model1_radius","s",55,""],["model1_stretchx","s",100,""],["model1_stretchy","s",100,""],["model1_stretchz","s",100,""],["model1_pathyaw","s",0,""],["model1_pathpitch","s",0,""],["model1_pathroll","s",0,""],["model1_height","s",0,""],["model1_x","s",0,""],["model1_y","s",0,""],["model1_z","s",0,""],["model1_yaw","s",0,""],["model1_pitch","s",0,""],["model1_roll","s",0,""],["model1_bank","s",60,""],["model1_autolevel","s",60,""],["model1_smooth","s",6,""],["model1_spin","s",0,""],["model1_bob","s",0,""],["model2_model","o","none",""],["model2_scale","s",100,""],["model2_path","o","p101",""],["model2_target","o","center",""],["model2_axis","s",0,""],["model2_axistilt","s",0,""],["model2_spinrate","s",45,""],["model2_aggr","s",100,""],["model2_topspeed","s",100,""],["model2_standoff","s",25,""],["model2_arena","s",90,""],["model2_speed","s",1.0,""],["model2_reverse","b",false,""],["model2_phase","s",33,""],["model2_radius","s",55,""],["model2_stretchx","s",100,""],["model2_stretchy","s",100,""],["model2_stretchz","s",100,""],["model2_pathyaw","s",0,""],["model2_pathpitch","s",0,""],["model2_pathroll","s",0,""],["model2_height","s",0,""],["model2_x","s",0,""],["model2_y","s",0,""],["model2_z","s",0,""],["model2_yaw","s",0,""],["model2_pitch","s",0,""],["model2_roll","s",0,""],["model2_bank","s",60,""],["model2_autolevel","s",60,""],["model2_smooth","s",6,""],["model2_spin","s",0,""],["model2_bob","s",0,""],["model3_model","o","none",""],["model3_scale","s",100,""],["model3_path","o","p156",""],["model3_target","o","center",""],["model3_axis","s",0,""],["model3_axistilt","s",0,""],["model3_spinrate","s",45,""],["model3_aggr","s",100,""],["model3_topspeed","s",100,""],["model3_standoff","s",25,""],["model3_arena","s",90,""],["model3_speed","s",1.0,""],["model3_reverse","b",false,""],["model3_phase","s",66,""],["model3_radius","s",55,""],["model3_stretchx","s",100,""],["model3_stretchy","s",100,""],["model3_stretchz","s",100,""],["model3_pathyaw","s",0,""],["model3_pathpitch","s",0,""],["model3_pathroll","s",0,""],["model3_height","s",0,""],["model3_x","s",0,""],["model3_y","s",0,""],["model3_z","s",0,""],["model3_yaw","s",0,""],["model3_pitch","s",0,""],["model3_roll","s",0,""],["model3_bank","s",60,""],["model3_autolevel","s",60,""],["model3_smooth","s",6,""],["model3_spin","s",0,""],["model3_bob","s",0,""],["cam_mode","o","off",""],["cam_target","o","m1",""],["cam_dist","s",100,""],["cam_height","s",100,""],["cam_smooth","s",50,""],["cam_look","s",30,""],["cam_bank","s",25,""],["cam_shake","s",0,""],["cam_zoomfx","s",0,""],["cam_auto","b",false,""],["pv_always","b",false,""],["pv_seconds","s",25,""],["pv_grid","b",false,""],["bloom","s",90,""],["bloomradius","s",60,""],["bloomthreshold","s",70,""],["exposure","s",1.0,""],["tonemap","o","2",""],["contrast","s",100,""],["saturation","s",100,""],["chroma","s",0,""],["lensdist","s",0,""],["swirl","s",0,""],["swirlradius","s",50,""],["swirlspeed","s",0,""],["zoomblur","s",0,""],["ripple","s",0,""],["ripplespeed","s",1,""],["pixelate","s",1,""],["scanlines","s",0,""],["grain","s",8,""],["vignette","s",35,""],["vigradius","s",85,""],["renderscale","s",100,"r"]];
 const PALS={"andromeda":{"c_core":[1.0,0.9255,0.7843],"c_bulge":[1.0,0.7686,0.4706],"c_armin":[0.6667,0.7451,1.0],"c_armout":[0.3137,0.4118,0.8431],"c_hii":[1.0,0.5098,0.6667],"c_lane":[0.2745,0.1412,0.1098],"c_haze":[0.4706,0.549,0.902],"c_bg":[0.0078,0.0118,0.0314],"c_bgstar":[0.9412,0.949,1.0],"c_streak":[1.0,0.9255,0.7843],"c_lens":[1.0,0.9255,0.7843],"c_neb1":[1.0,0.5098,0.6667],"c_neb2":[0.4706,0.549,0.902],"c_meteor":[0.9412,0.949,1.0],"c_comp":[1.0,0.7686,0.4706],"c_starwarm":[1.0,0.861,0.682],"c_starcool":[0.68,0.727,0.88]},"deepblue":{"c_core":[0.851,0.9216,1.0],"c_bulge":[0.549,0.7451,1.0],"c_armin":[0.149,0.451,1.0],"c_armout":[0.0196,0.102,0.651],"c_hii":[0.3922,0.1569,0.7843],"c_lane":[0.0196,0.0196,0.1569],"c_haze":[0.251,0.051,0.549],"c_bg":[0.0039,0.0078,0.0235],"c_bgstar":[0.902,0.9412,1.0],"c_streak":[0.851,0.9216,1.0],"c_lens":[0.851,0.9216,1.0],"c_neb1":[0.3922,0.1569,0.7843],"c_neb2":[0.251,0.051,0.549],"c_meteor":[0.902,0.9412,1.0],"c_comp":[0.549,0.7451,1.0],"c_starwarm":[0.729,0.847,1.0],"c_starcool":[0.369,0.551,0.88]},"violet":{"c_core":[1.0,0.902,1.0],"c_bulge":[1.0,0.6667,0.902],"c_armin":[0.7451,0.4314,1.0],"c_armout":[0.3529,0.1569,0.7843],"c_hii":[1.0,0.3529,0.7843],"c_lane":[0.1176,0.0196,0.1961],"c_haze":[0.6275,0.2353,0.8627],"c_bg":[0.0157,0.0039,0.0353],"c_bgstar":[0.9804,0.9216,1.0],"c_streak":[1.0,0.902,1.0],"c_lens":[1.0,0.902,1.0],"c_neb1":[1.0,0.3529,0.7843],"c_neb2":[0.6275,0.2353,0.8627],"c_meteor":[0.9804,0.9216,1.0],"c_comp":[1.0,0.6667,0.902],"c_starwarm":[1.0,0.8,0.941],"c_starcool":[0.727,0.539,0.88]},"crimson":{"c_core":[1.0,0.9412,0.8235],"c_bulge":[1.0,0.6275,0.3137],"c_armin":[1.0,0.4314,0.2745],"c_armout":[0.5882,0.1176,0.1569],"c_hii":[1.0,0.2745,0.4314],"c_lane":[0.1569,0.0314,0.0314],"c_haze":[0.7843,0.2353,0.1961],"c_bg":[0.0314,0.0078,0.0078],"c_bgstar":[1.0,0.9216,0.8824],"c_streak":[1.0,0.9412,0.8235],"c_lens":[1.0,0.9412,0.8235],"c_neb1":[1.0,0.2745,0.4314],"c_neb2":[0.7843,0.2353,0.1961],"c_meteor":[1.0,0.9216,0.8824],"c_comp":[1.0,0.6275,0.3137],"c_starwarm":[1.0,0.776,0.588],"c_starcool":[0.88,0.539,0.445]},"emerald":{"c_core":[0.902,1.0,0.9412],"c_bulge":[0.549,1.0,0.7451],"c_armin":[0.2353,0.8627,0.6275],"c_armout":[0.0392,0.4314,0.4314],"c_hii":[0.4706,1.0,0.4706],"c_lane":[0.0157,0.1176,0.098],"c_haze":[0.1176,0.6667,0.5882],"c_bg":[0.0039,0.0196,0.0196],"c_bgstar":[0.902,1.0,0.9804],"c_streak":[0.902,1.0,0.9412],"c_lens":[0.902,1.0,0.9412],"c_neb1":[0.4706,1.0,0.4706],"c_neb2":[0.1176,0.6667,0.5882],"c_meteor":[0.902,1.0,0.9804],"c_comp":[0.549,1.0,0.7451],"c_starwarm":[0.729,1.0,0.847],"c_starcool":[0.421,0.798,0.656]},"golden":{"c_core":[1.0,0.9608,0.8627],"c_bulge":[1.0,0.7843,0.3922],"c_armin":[1.0,0.8627,0.5882],"c_armout":[0.7843,0.4706,0.2353],"c_hii":[1.0,0.5882,0.3529],"c_lane":[0.2353,0.1176,0.0588],"c_haze":[0.8627,0.6275,0.3529],"c_bg":[0.0235,0.0118,0.0039],"c_bgstar":[1.0,0.9608,0.8824],"c_streak":[1.0,0.9608,0.8627],"c_lens":[1.0,0.9608,0.8627],"c_neb1":[1.0,0.5882,0.3529],"c_neb2":[0.8627,0.6275,0.3529],"c_meteor":[1.0,0.9608,0.8824],"c_comp":[1.0,0.7843,0.3922],"c_starwarm":[1.0,0.871,0.635],"c_starcool":[0.88,0.798,0.633]},"ice":{"c_core":[0.9216,0.9804,1.0],"c_bulge":[0.6667,0.8627,1.0],"c_armin":[0.4706,0.7843,1.0],"c_armout":[0.1569,0.3529,0.7843],"c_hii":[0.5882,1.0,1.0],"c_lane":[0.0196,0.0784,0.1569],"c_haze":[0.3529,0.6667,0.902],"c_bg":[0.0039,0.0118,0.0314],"c_bgstar":[0.9216,0.9725,1.0],"c_streak":[0.9216,0.9804,1.0],"c_lens":[0.9216,0.9804,1.0],"c_neb1":[0.5882,1.0,1.0],"c_neb2":[0.3529,0.6667,0.902],"c_meteor":[0.9216,0.9725,1.0],"c_comp":[0.6667,0.8627,1.0],"c_starwarm":[0.8,0.918,1.0],"c_starcool":[0.562,0.751,0.88]}};
-const PATHS=[{"id":"p001","name":"Circular orbit, 0\u00b0 inclination","type":"orbit","p":{"inc":0.0,"e":0,"node":0,"w":0,"sm":1}},{"id":"p002","name":"Circular orbit, 15\u00b0 inclination","type":"orbit","p":{"inc":0.2617993877991494,"e":0,"node":0,"w":0,"sm":1}},{"id":"p003","name":"Circular orbit, 30\u00b0 inclination","type":"orbit","p":{"inc":0.5235987755982988,"e":0,"node":0,"w":0,"sm":1}},{"id":"p004","name":"Circular orbit, 45\u00b0 inclination","type":"orbit","p":{"inc":0.7853981633974483,"e":0,"node":0,"w":0,"sm":1}},{"id":"p005","name":"Circular orbit, 60\u00b0 inclination","type":"orbit","p":{"inc":1.0471975511965976,"e":0,"node":0,"w":0,"sm":1}},{"id":"p006","name":"Circular orbit, 75\u00b0 inclination","type":"orbit","p":{"inc":1.3089969389957472,"e":0,"node":0,"w":0,"sm":1}},{"id":"p007","name":"Circular orbit, 90\u00b0 inclination","type":"orbit","p":{"inc":1.5707963267948966,"e":0,"node":0,"w":0,"sm":1}},{"id":"p008","name":"Circular orbit, 105\u00b0 inclination","type":"orbit","p":{"inc":1.8325957145940461,"e":0,"node":0,"w":0,"sm":1}},{"id":"p009","name":"Circular orbit, 120\u00b0 inclination","type":"orbit","p":{"inc":2.0943951023931953,"e":0,"node":0,"w":0,"sm":1}},{"id":"p010","name":"Circular orbit, 135\u00b0 inclination","type":"orbit","p":{"inc":2.356194490192345,"e":0,"node":0,"w":0,"sm":1}},{"id":"p011","name":"Circular orbit, 150\u00b0 inclination","type":"orbit","p":{"inc":2.6179938779914944,"e":0,"node":0,"w":0,"sm":1}},{"id":"p012","name":"Circular orbit, 165\u00b0 inclination","type":"orbit","p":{"inc":2.8797932657906435,"e":0,"node":0,"w":0,"sm":1}},{"id":"p013","name":"Comet orbit e=0.3, 20\u00b0 tilt","type":"orbit","p":{"inc":0.3490658503988659,"e":0.3,"node":0.0,"w":0.17453292519943295,"sm":1}},{"id":"p014","name":"Comet orbit e=0.3, 55\u00b0 tilt","type":"orbit","p":{"inc":0.9599310885968813,"e":0.3,"node":1.2217304763960306,"w":0.4799655442984406,"sm":1}},{"id":"p015","name":"Comet orbit e=0.3, 100\u00b0 tilt","type":"orbit","p":{"inc":1.7453292519943295,"e":0.3,"node":2.443460952792061,"w":0.8726646259971648,"sm":1}},{"id":"p016","name":"Comet orbit e=0.3, 150\u00b0 tilt","type":"orbit","p":{"inc":2.6179938779914944,"e":0.3,"node":3.6651914291880923,"w":1.3089969389957472,"sm":1}},{"id":"p017","name":"Comet orbit e=0.5, 20\u00b0 tilt","type":"orbit","p":{"inc":0.3490658503988659,"e":0.5,"node":0.0,"w":0.17453292519943295,"sm":1}},{"id":"p018","name":"Comet orbit e=0.5, 55\u00b0 tilt","type":"orbit","p":{"inc":0.9599310885968813,"e":0.5,"node":1.2217304763960306,"w":0.4799655442984406,"sm":1}},{"id":"p019","name":"Comet orbit e=0.5, 100\u00b0 tilt","type":"orbit","p":{"inc":1.7453292519943295,"e":0.5,"node":2.443460952792061,"w":0.8726646259971648,"sm":1}},{"id":"p020","name":"Comet orbit e=0.5, 150\u00b0 tilt","type":"orbit","p":{"inc":2.6179938779914944,"e":0.5,"node":3.6651914291880923,"w":1.3089969389957472,"sm":1}},{"id":"p021","name":"Comet orbit e=0.7, 20\u00b0 tilt","type":"orbit","p":{"inc":0.3490658503988659,"e":0.7,"node":0.0,"w":0.17453292519943295,"sm":1}},{"id":"p022","name":"Comet orbit e=0.7, 55\u00b0 tilt","type":"orbit","p":{"inc":0.9599310885968813,"e":0.7,"node":1.2217304763960306,"w":0.4799655442984406,"sm":1}},{"id":"p023","name":"Comet orbit e=0.7, 100\u00b0 tilt","type":"orbit","p":{"inc":1.7453292519943295,"e":0.7,"node":2.443460952792061,"w":0.8726646259971648,"sm":1}},{"id":"p024","name":"Comet orbit e=0.7, 150\u00b0 tilt","type":"orbit","p":{"inc":2.6179938779914944,"e":0.7,"node":3.6651914291880923,"w":1.3089969389957472,"sm":1}},{"id":"p025","name":"Comet orbit e=0.85, 20\u00b0 tilt","type":"orbit","p":{"inc":0.3490658503988659,"e":0.85,"node":0.0,"w":0.17453292519943295,"sm":1}},{"id":"p026","name":"Comet orbit e=0.85, 55\u00b0 tilt","type":"orbit","p":{"inc":0.9599310885968813,"e":0.85,"node":1.2217304763960306,"w":0.4799655442984406,"sm":1}},{"id":"p027","name":"Comet orbit e=0.85, 100\u00b0 tilt","type":"orbit","p":{"inc":1.7453292519943295,"e":0.85,"node":2.443460952792061,"w":0.8726646259971648,"sm":1}},{"id":"p028","name":"Comet orbit e=0.85, 150\u00b0 tilt","type":"orbit","p":{"inc":2.6179938779914944,"e":0.85,"node":3.6651914291880923,"w":1.3089969389957472,"sm":1}},{"id":"p029","name":"Lissajous 1:2:3","type":"liss","p":{"ax":1,"ay":0.35,"az":0.9,"fx":1,"fy":2,"fz":3,"px":0.0,"py":1.1,"pz":0.6,"sm":0.7}},{"id":"p030","name":"Lissajous 2:3:4","type":"liss","p":{"ax":1,"ay":0.4833333333333333,"az":0.9,"fx":2,"fy":3,"fz":4,"px":0.0,"py":1.47,"pz":1.13,"sm":0.7}},{"id":"p031","name":"Lissajous 3:2:1","type":"liss","p":{"ax":1,"ay":0.6166666666666667,"az":0.9,"fx":3,"fy":2,"fz":1,"px":0.0,"py":1.84,"pz":1.66,"sm":0.7}},{"id":"p032","name":"Lissajous 1:3:2","type":"liss","p":{"ax":1,"ay":0.75,"az":0.9,"fx":1,"fy":3,"fz":2,"px":0.0,"py":2.21,"pz":2.19,"sm":0.7}},{"id":"p033","name":"Lissajous 2:1:3","type":"liss","p":{"ax":1,"ay":0.35,"az":0.9,"fx":2,"fy":1,"fz":3,"px":0.0,"py":2.58,"pz":2.72,"sm":0.7}},{"id":"p034","name":"Lissajous 3:4:5","type":"liss","p":{"ax":1,"ay":0.4833333333333333,"az":0.9,"fx":3,"fy":4,"fz":5,"px":0.0,"py":2.95,"pz":3.25,"sm":0.7}},{"id":"p035","name":"Lissajous 1:1:2","type":"liss","p":{"ax":1,"ay":0.6166666666666667,"az":0.9,"fx":1,"fy":1,"fz":2,"px":0.0,"py":3.32,"pz":3.78,"sm":0.7}},{"id":"p036","name":"Lissajous 2:2:3","type":"liss","p":{"ax":1,"ay":0.75,"az":0.9,"fx":2,"fy":2,"fz":3,"px":0.0,"py":3.69,"pz":4.31,"sm":0.7}},{"id":"p037","name":"Lissajous 3:3:2","type":"liss","p":{"ax":1,"ay":0.35,"az":0.9,"fx":3,"fy":3,"fz":2,"px":0.0,"py":4.06,"pz":4.84,"sm":0.7}},{"id":"p038","name":"Lissajous 1:2:2","type":"liss","p":{"ax":1,"ay":0.4833333333333333,"az":0.9,"fx":1,"fy":2,"fz":2,"px":0.0,"py":4.43,"pz":5.37,"sm":0.7}},{"id":"p039","name":"Lissajous 4:3:2","type":"liss","p":{"ax":1,"ay":0.6166666666666667,"az":0.9,"fx":4,"fy":3,"fz":2,"px":0.0,"py":4.8,"pz":5.9,"sm":0.7}},{"id":"p040","name":"Lissajous 2:5:3","type":"liss","p":{"ax":1,"ay":0.75,"az":0.9,"fx":2,"fy":5,"fz":3,"px":0.0,"py":5.17,"pz":0.147,"sm":0.7}},{"id":"p041","name":"Lissajous 3:1:4","type":"liss","p":{"ax":1,"ay":0.35,"az":0.9,"fx":3,"fy":1,"fz":4,"px":0.0,"py":5.54,"pz":0.677,"sm":0.7}},{"id":"p042","name":"Lissajous 5:4:3","type":"liss","p":{"ax":1,"ay":0.4833333333333333,"az":0.9,"fx":5,"fy":4,"fz":3,"px":0.0,"py":5.91,"pz":1.207,"sm":0.7}},{"id":"p043","name":"Lissajous 1:4:3","type":"liss","p":{"ax":1,"ay":0.6166666666666667,"az":0.9,"fx":1,"fy":4,"fz":3,"px":0.0,"py":6.28,"pz":1.737,"sm":0.7}},{"id":"p044","name":"Lissajous 2:3:1","type":"liss","p":{"ax":1,"ay":0.75,"az":0.9,"fx":2,"fy":3,"fz":1,"px":0.0,"py":0.367,"pz":2.267,"sm":0.7}},{"id":"p045","name":"Lissajous 4:1:3","type":"liss","p":{"ax":1,"ay":0.35,"az":0.9,"fx":4,"fy":1,"fz":3,"px":0.0,"py":0.737,"pz":2.797,"sm":0.7}},{"id":"p046","name":"Lissajous 3:5:2","type":"liss","p":{"ax":1,"ay":0.4833333333333333,"az":0.9,"fx":3,"fy":5,"fz":2,"px":0.0,"py":1.107,"pz":3.327,"sm":0.7}},{"id":"p047","name":"Lissajous 5:2:4","type":"liss","p":{"ax":1,"ay":0.6166666666666667,"az":0.9,"fx":5,"fy":2,"fz":4,"px":0.0,"py":1.477,"pz":3.857,"sm":0.7}},{"id":"p048","name":"Lissajous 1:3:5","type":"liss","p":{"ax":1,"ay":0.75,"az":0.9,"fx":1,"fy":3,"fz":5,"px":0.0,"py":1.847,"pz":4.387,"sm":0.7}},{"id":"p049","name":"Torus knot 2:3","type":"knot","p":{"pp":2,"qq":3,"sm":0.6}},{"id":"p050","name":"Torus knot 3:2","type":"knot","p":{"pp":3,"qq":2,"sm":0.6}},{"id":"p051","name":"Torus knot 2:5","type":"knot","p":{"pp":2,"qq":5,"sm":0.6}},{"id":"p052","name":"Torus knot 3:4","type":"knot","p":{"pp":3,"qq":4,"sm":0.6}},{"id":"p053","name":"Torus knot 4:3","type":"knot","p":{"pp":4,"qq":3,"sm":0.6}},{"id":"p054","name":"Torus knot 3:5","type":"knot","p":{"pp":3,"qq":5,"sm":0.6}},{"id":"p055","name":"Torus knot 5:2","type":"knot","p":{"pp":5,"qq":2,"sm":0.6}},{"id":"p056","name":"Torus knot 5:3","type":"knot","p":{"pp":5,"qq":3,"sm":0.6}},{"id":"p057","name":"Torus knot 2:7","type":"knot","p":{"pp":2,"qq":7,"sm":0.6}},{"id":"p058","name":"Torus knot 4:5","type":"knot","p":{"pp":4,"qq":5,"sm":0.6}},{"id":"p059","name":"Torus knot 3:7","type":"knot","p":{"pp":3,"qq":7,"sm":0.6}},{"id":"p060","name":"Torus knot 5:4","type":"knot","p":{"pp":5,"qq":4,"sm":0.6}},{"id":"p061","name":"Rose curve, 2 petal pattern","type":"rose","p":{"k":2,"sm":0.8}},{"id":"p062","name":"Rose curve, 3 petal pattern","type":"rose","p":{"k":3,"sm":0.8}},{"id":"p063","name":"Rose curve, 4 petal pattern","type":"rose","p":{"k":4,"sm":0.8}},{"id":"p064","name":"Rose curve, 5 petal pattern","type":"rose","p":{"k":5,"sm":0.8}},{"id":"p065","name":"Rose curve, 6 petal pattern","type":"rose","p":{"k":6,"sm":0.8}},{"id":"p066","name":"Rose curve, 7 petal pattern","type":"rose","p":{"k":7,"sm":0.8}},{"id":"p067","name":"Rose curve, 2.5 petal pattern","type":"rose","p":{"k":2.5,"sm":0.8}},{"id":"p068","name":"Rose curve, 3.5 petal pattern","type":"rose","p":{"k":3.5,"sm":0.8}},{"id":"p069","name":"Roller coaster corkscrew x3 (horizontal)","type":"coil","p":{"k":3,"c":0.28,"vert":false,"sm":0.5}},{"id":"p070","name":"Roller coaster corkscrew x4 (vertical)","type":"coil","p":{"k":4,"c":0.28,"vert":true,"sm":0.5}},{"id":"p071","name":"Roller coaster corkscrew x5 (horizontal)","type":"coil","p":{"k":5,"c":0.28,"vert":false,"sm":0.5}},{"id":"p072","name":"Roller coaster corkscrew x6 (vertical)","type":"coil","p":{"k":6,"c":0.28,"vert":true,"sm":0.5}},{"id":"p073","name":"Roller coaster corkscrew x8 (vertical)","type":"coil","p":{"k":8,"c":0.28,"vert":true,"sm":0.5}},{"id":"p074","name":"Roller coaster corkscrew x10 (vertical)","type":"coil","p":{"k":10,"c":0.18,"vert":true,"sm":0.5}},{"id":"p075","name":"Roller coaster corkscrew x12 (vertical)","type":"coil","p":{"k":12,"c":0.18,"vert":true,"sm":0.5}},{"id":"p076","name":"Roller coaster corkscrew x16 (vertical)","type":"coil","p":{"k":16,"c":0.18,"vert":true,"sm":0.5}},{"id":"p077","name":"Roller coaster hills x2","type":"hills","p":{"k":2,"A":0.3,"sm":0.7}},{"id":"p078","name":"Roller coaster hills x3","type":"hills","p":{"k":3,"A":0.27,"sm":0.7}},{"id":"p079","name":"Roller coaster hills x4","type":"hills","p":{"k":4,"A":0.24,"sm":0.7}},{"id":"p080","name":"Roller coaster hills x5","type":"hills","p":{"k":5,"A":0.21,"sm":0.7}},{"id":"p081","name":"Roller coaster hills x6","type":"hills","p":{"k":6,"A":0.18,"sm":0.7}},{"id":"p082","name":"Roller coaster hills x7","type":"hills","p":{"k":7,"A":0.15,"sm":0.7}},{"id":"p083","name":"Fly-by left to right","type":"fly","p":{"a":[-1.9,0.3,0.2],"b":[1.9,-0.3,0.2],"bulge":0.0,"sm":3,"wiggle":0}},{"id":"p084","name":"Fly-by right to left","type":"fly","p":{"a":[1.9,0.4,-0.3],"b":[-1.9,0.0,0.3],"bulge":0.0,"sm":3,"wiggle":0}},{"id":"p085","name":"Diagonal dive fly-by","type":"fly","p":{"a":[-1.9,-0.6,0.6],"b":[1.9,0.6,-0.6],"bulge":0.0,"sm":3,"wiggle":0.15}},{"id":"p086","name":"Deep sweeping fly-by","type":"fly","p":{"a":[-1.8,0.1,0.9],"b":[1.8,0.1,-0.9],"bulge":0.5,"sm":3,"wiggle":0}},{"id":"p087","name":"Arching fly-by","type":"fly","p":{"a":[-1.9,0.5,0.0],"b":[1.9,0.5,0.0],"bulge":-0.6,"sm":3,"wiggle":0}},{"id":"p088","name":"Approach from the distance","type":"fly","p":{"a":[0.0,0.9,-1.9],"b":[0.0,-0.2,1.9],"bulge":0.0,"sm":3,"wiggle":0.15}},{"id":"p089","name":"Departure into the distance","type":"fly","p":{"a":[0.5,-0.8,1.9],"b":[-0.5,0.6,-1.9],"bulge":0.4,"sm":3,"wiggle":0}},{"id":"p090","name":"Big banking fly-by","type":"fly","p":{"a":[-1.9,0.0,0.0],"b":[1.9,0.0,0.0],"bulge":0.9,"sm":3,"wiggle":0}},{"id":"p091","name":"Curving return fly-by","type":"fly","p":{"a":[1.9,-0.4,0.8],"b":[-1.9,0.4,-0.8],"bulge":-0.8,"sm":3,"wiggle":0.15}},{"id":"p092","name":"Sinking diagonal fly-by","type":"fly","p":{"a":[-1.7,0.8,-0.5],"b":[1.7,-0.8,0.5],"bulge":0.3,"sm":3,"wiggle":0}},{"id":"p093","name":"Figure eight, flat","type":"fig8","p":{"var":0,"tilt":0,"sm":1}},{"id":"p094","name":"Figure eight, tilted","type":"fig8","p":{"var":0,"tilt":0.6,"sm":1}},{"id":"p095","name":"Lemniscate loop, flat","type":"fig8","p":{"var":1,"tilt":0,"sm":1}},{"id":"p096","name":"Lemniscate loop, banked","type":"fig8","p":{"var":1,"tilt":0.5,"sm":1}},{"id":"p097","name":"Gentle hover drift","type":"hover","p":{"a":0.08,"fx":1,"fy":1.3,"fz":0.7,"sm":0.6}},{"id":"p098","name":"Patrol box (wide hover)","type":"hover","p":{"a":0.2,"fx":1,"fy":2,"fz":1,"sm":0.6}},{"id":"p099","name":"Slow figure hover","type":"hover","p":{"a":0.12,"fx":2,"fy":3,"fz":1,"sm":0.6}},{"id":"p100","name":"Lazy circle hover","type":"hover","p":{"a":0.15,"fx":1,"fy":1,"fz":0.0,"sm":0.6}}];
+const PATHS=[{"name":"Flat circular orbit","k":"plane","p":{},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p001"},{"name":"Orbit tilted 15\u00b0","k":"plane","p":{"inc":0.2617993877991494},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p002"},{"name":"Orbit tilted 30\u00b0","k":"plane","p":{"inc":0.5235987755982988},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p003"},{"name":"Orbit tilted 45\u00b0","k":"plane","p":{"inc":0.7853981633974483},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p004"},{"name":"Orbit tilted 60\u00b0","k":"plane","p":{"inc":1.0471975511965976},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p005"},{"name":"Polar orbit","k":"plane","p":{"inc":1.5707963267948966},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p006"},{"name":"Reverse orbit","k":"plane","p":{"inc":0.3490658503988659,"dir":-1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p007"},{"name":"Sun-sync style orbit","k":"plane","p":{"inc":1.710422666954443},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p008"},{"name":"Geostationary hover","k":"hover","p":{"A":0.01,"off":[1.0,0.12,0]},"m":[],"sm":0.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p009"},{"name":"Low fast orbit","k":"plane","p":{"rx":0.45,"rz":0.45},"m":[],"sm":2.2,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p010"},{"name":"High slow orbit","k":"plane","p":{"rx":1.5,"rz":1.5},"m":[],"sm":0.4,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p011"},{"name":"Station-keeping drift","k":"hover","p":{"A":0.05,"off":[0.9,0,0.2]},"m":[],"sm":0.6,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p012"},{"name":"Comet orbit","k":"plane","p":{"e":0.7,"inc":0.4363323129985824},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"kepler","id":"p013"},{"name":"Molniya-style orbit","k":"plane","p":{"e":0.8,"inc":1.106538745764405},"m":[],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"kepler","id":"p014"},{"name":"Halo orbit","k":"plane","p":{"rx":0.25,"rz":0.5,"inc":1.5707963267948966,"c":[1.1,0,0]},"m":[],"sm":0.7,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p015"},{"name":"Lissajous orbit","k":"liss","p":{"ax":0.9,"ay":0.45,"az":0.7,"fx":1,"fy":1,"fz":2,"px":0,"py":1.3,"pz":0.4},"m":[],"sm":0.7,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p016"},{"name":"Precessing orbit","k":"plane","p":{"inc":0.6981317007977318,"prec":0.25},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p017"},{"name":"Walking orbit","k":"plane","p":{"inc":1.2217304763960306,"prec":0.12},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p018"},{"name":"Orbit station, close (target)","k":"plane","p":{"rx":0.45,"rz":0.45},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p019"},{"name":"Orbit station, wide (target)","k":"plane","p":{"rx":1.1,"rz":1.1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p020"},{"name":"Orbit station, tilted (target)","k":"plane","p":{"rx":0.8,"rz":0.8,"inc":0.5235987755982988},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p021"},{"name":"Orbit station, polar (target)","k":"plane","p":{"rx":0.8,"rz":0.8,"inc":1.5707963267948966},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p022"},{"name":"Orbit station, reverse (target)","k":"plane","p":{"rx":0.8,"rz":0.8,"dir":-1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p023"},{"name":"Orbit station, oval (target)","k":"plane","p":{"rx":1.2,"rz":0.6,"inc":0.17453292519943295},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p024"},{"name":"Docking approach (target)","k":"plane","p":{"r0":0.25,"r1":1.2,"rf":0.15,"ph":0},"m":[],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"spiral","id":"p025"},{"name":"Departure spiral (target)","k":"plane","p":{"r0":0.25,"r1":1.2,"rf":0.15,"ph":3.141592653589793},"m":[],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"spiral","id":"p026"},{"name":"Inspection loop (target)","k":"plane","p":{"rx":0.45,"rz":0.45},"m":[{"t":"bump","A":0.25,"k":3}],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p027"},{"name":"Escort (target)","k":"follow","p":{"o":[0.9,0.1,-0.2],"so":[0.03,0.05,0.05],"sf":[0.5,0.7,0.6],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p028"},{"name":"Left wing formation (target)","k":"follow","p":{"o":[-0.8,0,-0.15],"so":[0.02,0.03,0.03],"sf":[0.5,0.7,0.6],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p029"},{"name":"Right wing formation (target)","k":"follow","p":{"o":[0.8,0,-0.15],"so":[0.02,0.03,0.03],"sf":[0.6,0.5,0.7],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p030"},{"name":"Trail behind (target)","k":"follow","p":{"o":[0,0,-1.2],"so":[0.02,0.03,0.05],"sf":[0.5,0.7,0.6],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p031"},{"name":"Lead ahead (target)","k":"follow","p":{"o":[0,0,1.2],"so":[0.02,0.03,0.05],"sf":[0.6,0.5,0.7],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p032"},{"name":"Guard orbit (target)","k":"plane","p":{"rx":0.35,"rz":0.35},"m":[],"sm":2.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p033"},{"name":"Binary dance (target)","k":"plane","p":{"mid":1,"rx":0.6,"rz":0.6},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p034"},{"name":"Moon orbit (target)","k":"plane","p":{"rx":0.3,"rz":0.3,"inc":0.6981317007977318},"m":[{"t":"bump","A":0.05,"k":2}],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p035"},{"name":"Trojan orbit (target)","k":"trojan","p":{},"m":[],"sm":0.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p036"},{"name":"Lagrange hover (target)","k":"plane","p":{"mid":1,"rx":0.02,"rz":0.02},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p037"},{"name":"Slingshot flyby","k":"plane","p":{"e":0.9,"inc":0.3490658503988659},"m":[],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"kepler","id":"p038"},{"name":"Gravity assist arc","k":"line","p":{"segs":[[[-1.9,0.4,-1],[1.9,0.4,1]]],"bulge":[0,0,1.4]},"m":[],"sm":2.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p039"},{"name":"Transfer orbit","k":"plane","p":{"e":0.45,"inc":0.17453292519943295},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"kepler","id":"p040"},{"name":"Falling spiral","k":"plane","p":{"r0":0.3,"r1":1.2,"rf":0.1,"ph":0},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"spiral","id":"p041"},{"name":"Climbing spiral","k":"plane","p":{"r0":0.3,"r1":1.2,"rf":0.1,"ph":3.141592653589793},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"spiral","id":"p042"},{"name":"Breathing orbit","k":"plane","p":{"r0":0.7,"r1":1.3,"rf":1,"ph":0},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"spiral","id":"p043"},{"name":"Figure-eight around two points","k":"plane","p":{"mid":1,"rx":1,"rz":1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p044"},{"name":"Cloverleaf orbit","k":"plane","p":{"k":2},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"rose","id":"p045"},{"name":"Three-body weave","k":"liss","p":{"ax":1,"ay":0.12,"az":0.9,"fx":3,"fy":2,"fz":1,"px":0,"py":1.1,"pz":0.6},"m":[],"sm":0.7,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p046"},{"name":"Asteroid-belt weave","k":"plane","p":{},"m":[{"t":"bump","A":0.12,"k":9},{"t":"weave","A":0.08,"k":13}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p047"},{"name":"Hyperbolic flyby","k":"line","p":{"segs":[[[-2.2,0.2,-1.2],[2.2,0.2,1.2]]],"bulge":[0,0.3,-1.6]},"m":[],"sm":2.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p048"},{"name":"Warp-in arrival","k":"warp","p":{"A":[0,0.3,-3],"H":[0.5,0.1,0],"B":[2.6,0.4,0.5],"a":0.25,"h":0.5},"m":[],"sm":0.6,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p049"},{"name":"Warp-out departure","k":"warp","p":{"A":[-2.6,0.3,0.5],"H":[-0.5,0.1,0],"B":[0,0.3,-3],"a":0.1,"h":0.6},"m":[],"sm":0.6,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p050"},{"name":"Loop","k":"plane","p":{"L":0.001,"r":1,"inc":1.5707963267948966,"rx":0.7,"rz":0.7},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"stad","id":"p051"},{"name":"Barrel roll","k":"plane","p":{"sq":4,"rx":1.3,"rz":0.5},"m":[{"t":"screw","A":0.15,"k":6}],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p052"},{"name":"Aileron roll","k":"plane","p":{"sq":4,"rx":1.3,"rz":0.5},"m":[],"sm":0.8,"tf":false,"face":"fwd","roll":4,"bm":1,"shape":"ellipse","id":"p053"},{"name":"Immelmann","k":"plane","p":{"L":0.8,"r":0.35,"inc":1.5707963267948966},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"stad","id":"p054"},{"name":"Split-S","k":"plane","p":{"L":0.8,"r":0.35,"inc":1.5707963267948966,"dir":-1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"stad","id":"p055"},{"name":"Hammerhead","k":"plane","p":{"L":0.8,"r":0.1,"inc":1.5707963267948966,"w":1.5707963267948966},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"stad","id":"p056"},{"name":"Cuban eight","k":"plane","p":{"inc":1.5707963267948966,"rx":1,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p057"},{"name":"Half Cuban eight","k":"plane","p":{"L":0.5,"r":0.3,"inc":1.5707963267948966,"w":0.3490658503988659},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"stad","id":"p058"},{"name":"Chandelle","k":"plane","p":{"rx":1,"rz":0.5},"m":[{"t":"bump","A":0.4,"k":1}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p059"},{"name":"Lazy eight","k":"plane","p":{"inc":1.5707963267948966,"rx":1.1,"rz":0.45},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p060"},{"name":"Wingover","k":"plane","p":{"rx":1,"rz":0.5,"inc":1.2217304763960306},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p061"},{"name":"Vertical climb","k":"plane","p":{"L":1.1,"r":0.3,"inc":1.5707963267948966,"w":1.5707963267948966},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"stad","id":"p062"},{"name":"Dive and pull-out","k":"plane","p":{"rx":1.3,"rz":0.55,"inc":1.5707963267948966,"w":0.5235987755982988},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p063"},{"name":"Zoom climb","k":"plane","p":{"rx":0.8,"rz":1,"inc":1.3089969389957472,"w":-0.3490658503988659},"m":[{"t":"bump","A":0.15,"k":2}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p064"},{"name":"High yo-yo (target)","k":"plane","p":{"rx":0.6,"rz":0.45,"inc":1.5707963267948966,"w":1.5707963267948966,"c":[0,0.2,-0.9]},"m":[],"sm":1,"tf":true,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p065"},{"name":"Low yo-yo (target)","k":"plane","p":{"rx":0.6,"rz":0.45,"inc":1.5707963267948966,"w":1.5707963267948966,"dir":-1,"c":[0,-0.2,-0.9]},"m":[],"sm":1,"tf":true,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p066"},{"name":"Lag pursuit (target)","k":"plane","p":{"rx":1.2,"rz":1.2,"c":[0,0,-0.4]},"m":[],"sm":1,"tf":true,"face":"lag","roll":0,"bm":1,"shape":"ellipse","id":"p067"},{"name":"Pure pursuit (target)","k":"plane","p":{"rx":0.9,"rz":0.9},"m":[],"sm":1,"tf":true,"face":"pure","roll":0,"bm":1,"shape":"ellipse","id":"p068"},{"name":"Lead pursuit (target)","k":"plane","p":{"rx":0.7,"rz":0.7},"m":[],"sm":1,"tf":true,"face":"lead","roll":0,"bm":1,"shape":"ellipse","id":"p069"},{"name":"Scissors (target)","k":"liss","p":{"ax":0.8,"ay":0,"az":0.25,"fx":1,"fy":1,"fz":2,"px":0,"py":0,"pz":1.57,"c":[0,0,-0.8]},"m":[],"sm":1,"tf":true,"face":"pure","roll":0,"bm":1,"id":"p070"},{"name":"Flat scissors (target)","k":"liss","p":{"ax":0.8,"ay":0,"az":0.25,"fx":1,"fy":1,"fz":2,"px":0,"py":0,"pz":0,"c":[0,0,-0.8]},"m":[],"sm":1,"tf":true,"face":"pure","roll":0,"bm":1,"id":"p071"},{"name":"Rolling scissors (target)","k":"liss","p":{"ax":0.7,"ay":0.5,"az":0.25,"fx":1,"fy":1,"fz":2,"px":0,"py":1.57,"pz":1.57,"c":[0,0,-0.8]},"m":[],"sm":1,"tf":true,"face":"pure","roll":2,"bm":1,"id":"p072"},{"name":"Defensive spiral","k":"plane","p":{"r0":0.2,"r1":1,"rf":0.12,"ph":0},"m":[{"t":"bump","A":0.5,"k":0.12}],"sm":1.2,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"spiral","id":"p073"},{"name":"Break turn","k":"plane","p":{"e":0.6,"inc":0.17453292519943295},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"kepler","id":"p074"},{"name":"Barrel roll attack (target)","k":"plane","p":{"rx":0.8,"rz":0.8,"c":[0,0,-0.2]},"m":[{"t":"screw","A":0.15,"k":5}],"sm":1,"tf":true,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p075"},{"name":"One-circle fight (target)","k":"plane","p":{"mid":1,"rx":0.7,"rz":0.7},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p076"},{"name":"Two-circle fight (target)","k":"plane","p":{"mid":1,"rx":1,"rz":1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p077"},{"name":"Chase tail (target)","k":"follow","p":{"o":[0,0,-1.0],"so":[0.08,0.04,0],"sf":[3,2,1],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p078"},{"name":"Evasive jink","k":"liss","p":{"ax":0.5,"ay":0.2,"az":0.4,"fx":3,"fy":5,"fz":2,"px":0,"py":0.7,"pz":1.3},"m":[],"sm":1.4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p079"},{"name":"S-turn weave","k":"plane","p":{"sq":4,"rx":1.4,"rz":0.5},"m":[{"t":"weave","A":0.25,"k":4}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p080"},{"name":"Reversal turn","k":"plane","p":{"sq":2.2,"rx":1.2,"rz":0.3},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p081"},{"name":"Fighter sweep","k":"plane","p":{"sq":2.6,"rx":1.4,"rz":0.6},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1.5,"shape":"ellipse","id":"p082"},{"name":"Combat air patrol","k":"plane","p":{"sq":4,"rx":1.3,"rz":0.45},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p083"},{"name":"Wing pass (target)","k":"line","p":{"segs":[[[-0.3,0,-2],[-0.3,0,2]]]},"m":[],"sm":2.5,"tf":true,"face":"fwd","roll":0,"bm":1,"id":"p084"},{"name":"Head-on pass (target)","k":"line","p":{"segs":[[[0,0,2.2],[0.15,0.1,-2.2]]]},"m":[],"sm":2.5,"tf":true,"face":"fwd","roll":0,"bm":1,"id":"p085"},{"name":"Hard bank reversal","k":"plane","p":{"rx":1.2,"rz":0.6},"m":[{"t":"weave","A":0.2,"k":2}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":2,"shape":"ellipse","id":"p086"},{"name":"Strafing run","k":"line","p":{"segs":[[[-2.2,0.9,0],[2.2,-0.3,0]]],"bulge":[0,-0.5,0]},"m":[],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p087"},{"name":"Bombing run","k":"line","p":{"segs":[[[-2.2,-0.2,0],[2.2,0.9,0]]],"bulge":[0,0.5,0]},"m":[],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p088"},{"name":"Carrier circle (target)","k":"plane","p":{"sq":6,"rx":1.0,"rz":0.6},"m":[],"sm":1,"tf":true,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p089"},{"name":"Touch-and-go","k":"plane","p":{"sq":4,"rx":1.3,"rz":0.5},"m":[{"t":"bump","A":0.25,"k":2}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p090"},{"name":"Victory roll pass","k":"line","p":{"segs":[[[-2.2,0.2,0],[2.2,0.2,0]]]},"m":[],"sm":3,"tf":false,"face":"fwd","roll":1,"bm":1,"id":"p091"},{"name":"Slow-roll pass","k":"line","p":{"segs":[[[-2.2,0.2,0],[2.2,0.2,0]]]},"m":[],"sm":1.5,"tf":false,"face":"fwd","roll":1,"bm":1,"id":"p092"},{"name":"Double-roll dash","k":"line","p":{"segs":[[[-2.2,0.2,0],[2.2,0.2,0]]]},"m":[],"sm":3,"tf":false,"face":"fwd","roll":2,"bm":1,"id":"p093"},{"name":"Corkscrew climb","k":"plane","p":{"rx":0.5,"rz":0.5},"m":[{"t":"bump","A":0.6,"k":0.5}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p094"},{"name":"Corkscrew dive","k":"plane","p":{"rx":0.5,"rz":0.5},"m":[{"t":"bump","A":-0.6,"k":0.5}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p095"},{"name":"Loop-the-loop dash","k":"line","p":{"segs":[[[-2.2,0,0],[2.2,0,0]]],"loop":0.35},"m":[],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p096"},{"name":"Square loop","k":"plane","p":{"sq":8,"inc":1.5707963267948966,"rx":0.7,"rz":0.7},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p097"},{"name":"Triangle loop","k":"plane","p":{"n":3,"inc":1.5707963267948966,"rx":0.8,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"poly","id":"p098"},{"name":"Reverse Cuban eight","k":"plane","p":{"inc":1.5707963267948966,"rx":1,"rz":0.8,"dir":-1},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p099"},{"name":"Vertical figure eight","k":"plane","p":{"v":1,"inc":1.5707963267948966,"rx":1.1,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p100"},{"name":"Figure-8 track","k":"plane","p":{"rx":1.1,"rz":0.9},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p101"},{"name":"Big figure 8","k":"plane","p":{"rx":1.6,"rz":1.2},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p102"},{"name":"Small figure 8","k":"plane","p":{"rx":0.6,"rz":0.5},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p103"},{"name":"Tilted figure 8","k":"plane","p":{"rx":1.1,"rz":0.9,"inc":0.4363323129985824},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p104"},{"name":"Oval speedway","k":"plane","p":{"sq":2.6,"rx":1.5,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p105"},{"name":"Short-track oval","k":"plane","p":{"sq":3,"rx":1.2,"rz":0.9},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p106"},{"name":"Superspeedway","k":"plane","p":{"sq":3.2,"rx":1.8,"rz":0.9},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p107"},{"name":"Banked oval","k":"plane","p":{"sq":2.6,"rx":1.5,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":2,"shape":"ellipse","id":"p108"},{"name":"Rounded rectangle circuit","k":"plane","p":{"sq":6,"rx":1.3,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p109"},{"name":"Road course","k":"plane","p":{"rx":1.4,"rz":0.7},"m":[{"t":"weave","A":0.25,"k":3}],"sm":0.9,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p110"},{"name":"Hairpin","k":"plane","p":{"rx":1.4,"rz":0.18},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p111"},{"name":"Chicane","k":"plane","p":{"sq":4,"rx":1.4,"rz":0.6},"m":[{"t":"weave","A":0.12,"k":8}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p112"},{"name":"Slalom","k":"plane","p":{"sq":4,"rx":1.4,"rz":0.6},"m":[{"t":"weave","A":0.15,"k":6}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p113"},{"name":"Wide slalom","k":"plane","p":{"sq":4,"rx":1.4,"rz":0.6},"m":[{"t":"weave","A":0.3,"k":4}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p114"},{"name":"Drift circle","k":"plane","p":{"rx":0.7,"rz":0.7,"yo":0.7853981633974483},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p115"},{"name":"Donuts","k":"plane","p":{"rx":0.3,"rz":0.3},"m":[],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p116"},{"name":"Drift figure 8","k":"plane","p":{"rx":1.1,"rz":0.9,"yo":0.6108652381980153},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p117"},{"name":"Parking-lot loop","k":"plane","p":{"sq":8,"rx":0.8,"rz":0.5},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p118"},{"name":"Racing line lap","k":"plane","p":{"sq":3.5,"rx":1.5,"rz":0.6},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1.5,"shape":"ellipse","id":"p119"},{"name":"Pit stop lap","k":"plane","p":{"sq":3,"rx":1.4,"rz":0.6,"sw":0.9},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p120"},{"name":"Stunt jump","k":"line","p":{"segs":[[[-2.2,-0.3,0],[2.2,-0.3,0]]],"bulge":[0,1.1,0]},"m":[],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p121"},{"name":"Rally road","k":"line","p":{"segs":[[[-2.2,-0.4,0],[2.2,-0.4,0]]]},"m":[{"t":"bump","A":0.12,"k":5},{"t":"weave","A":0.08,"k":3}],"sm":3,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p122"},{"name":"Parade lap","k":"plane","p":{"sq":2.4,"rx":1.5,"rz":0.8},"m":[],"sm":0.35,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p123"},{"name":"Drag strip run","k":"line","p":{"segs":[[[-2.3,-0.3,0],[2.3,-0.3,0]]]},"m":[],"sm":6,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p124"},{"name":"Drag strip, round trip","k":"plane","p":{"W":2.2,"H":0,"N":1,"sw":0.5},"m":[],"sm":1.5,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"lane","id":"p125"},{"name":"Convoy (target)","k":"follow","p":{"o":[0,0,-0.8],"so":[0.08,0,0],"sf":[3,0,0],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p126"},{"name":"Overtake (target)","k":"follow","p":{"o":[0.45,0,0],"so":[0.3,0.03,1.2],"sf":[1,1,0.7],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p127"},{"name":"Side-by-side race (target)","k":"follow","p":{"o":[0.8,0,0],"so":[0.03,0,0.05],"sf":[1,1,0.7],"sp":[0,0,0]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p128"},{"name":"Pack racing (target)","k":"follow","p":{"o":[0,0,0],"so":[0.5,0,0.5],"sf":[1,1,1],"sp":[0,0,1.5708]},"m":[],"sm":1,"tf":true,"face":"tgt","roll":0,"bm":1,"id":"p129"},{"name":"Boat circle","k":"plane","p":{"rx":0.9,"rz":0.9},"m":[],"sm":0.6,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p130"},{"name":"Boat figure 8","k":"plane","p":{},"m":[{"t":"bump","A":0.04,"k":4}],"sm":0.7,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"eight","id":"p131"},{"name":"Buoy oval","k":"plane","p":{"sq":3,"rx":1.3,"rz":0.5},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p132"},{"name":"Buoy slalom","k":"plane","p":{"sq":4,"rx":1.3,"rz":0.5},"m":[{"t":"weave","A":0.2,"k":5}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p133"},{"name":"Harbor patrol","k":"plane","p":{"sq":8,"rx":1.1,"rz":0.7},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p134"},{"name":"Speedboat dash","k":"line","p":{"segs":[[[-2.2,-0.2,0],[2.2,-0.2,0]]]},"m":[{"t":"bump","A":0.04,"k":14}],"sm":5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p135"},{"name":"Wave rider","k":"line","p":{"segs":[[[-2.2,0,0],[2.2,0,0]]]},"m":[{"t":"bump","A":0.25,"k":2}],"sm":2.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p136"},{"name":"Yacht tack","k":"line","p":{"segs":[[[-2.2,0,0.6],[2.2,0,-0.6]]]},"m":[{"t":"weave","A":0.35,"k":3}],"sm":2.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p137"},{"name":"Sailing triangle","k":"plane","p":{"n":3,"rx":0.9,"rz":0.9},"m":[],"sm":0.7,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"poly","id":"p138"},{"name":"Ferry shuttle","k":"plane","p":{"W":2.0,"H":0,"N":1},"m":[],"sm":0.8,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"lane","id":"p139"},{"name":"Cruise loop","k":"plane","p":{"rx":1.7,"rz":0.9},"m":[],"sm":0.3,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p140"},{"name":"Tug circle (target)","k":"plane","p":{"rx":0.6,"rz":0.6},"m":[],"sm":0.4,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p141"},{"name":"Sub search sweep","k":"plane","p":{"W":1.6,"H":0.4,"N":6},"m":[],"sm":0.5,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"lane","id":"p142"},{"name":"Sub dive and rise","k":"line","p":{"segs":[[[-2.2,0,0],[2.2,0,0]]]},"m":[{"t":"bump","A":0.45,"k":1.5}],"sm":1.5,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p143"},{"name":"Patrol boat sector search","k":"plane","p":{"k":1.5,"rx":0.8,"rz":0.8},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"rose","id":"p144"},{"name":"Convoy zigzag","k":"plane","p":{"sq":4,"rx":1.4,"rz":0.6},"m":[{"t":"weave","A":0.3,"k":2}],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p145"},{"name":"Dash left to right","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p146"},{"name":"Dash right to left","k":"line","p":{"segs":[[[2.4,0,0],[-2.4,0,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p147"},{"name":"Dash top to bottom","k":"line","p":{"segs":[[[0,1.6,0],[0,-1.6,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p148"},{"name":"Dash bottom to top","k":"line","p":{"segs":[[[0,-1.6,0],[0,1.6,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p149"},{"name":"Dash diagonal down-right","k":"line","p":{"segs":[[[-2.4,1.4,0],[2.4,-1.4,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p150"},{"name":"Dash diagonal up-right","k":"line","p":{"segs":[[[-2.4,-1.4,0],[2.4,1.4,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p151"},{"name":"Dash diagonal down-left","k":"line","p":{"segs":[[[2.4,1.4,0],[-2.4,-1.4,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p152"},{"name":"Dash diagonal up-left","k":"line","p":{"segs":[[[2.4,-1.4,0],[-2.4,1.4,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p153"},{"name":"Dash toward camera","k":"line","p":{"segs":[[[0.2,0.1,-3],[0.2,0.1,2.4]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p154"},{"name":"Dash away from camera","k":"line","p":{"segs":[[[0.2,0.1,2.4],[0.2,0.1,-3]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p155"},{"name":"Slow cruise across","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[],"sm":2,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p156"},{"name":"Fast streak across","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[],"sm":12,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p157"},{"name":"Up-arch across","k":"line","p":{"segs":[[[-2.4,-0.3,0],[2.4,-0.3,0]]],"bulge":[0,0.8,0]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p158"},{"name":"Down-arch across","k":"line","p":{"segs":[[[-2.4,0.3,0],[2.4,0.3,0]]],"bulge":[0,-0.8,0]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p159"},{"name":"S-curve across","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[{"t":"bump","A":0.5,"k":1}],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p160"},{"name":"Wave across","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[{"t":"bump","A":0.2,"k":3}],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p161"},{"name":"Close flyby","k":"line","p":{"segs":[[[-2.4,0.1,1.3],[2.4,0.1,1.3]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p162"},{"name":"Far flyby","k":"line","p":{"segs":[[[-2.4,0.1,-2],[2.4,0.1,-2]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p163"},{"name":"Flyby and return","k":"plane","p":{"W":2.4,"H":0,"N":1},"m":[],"sm":2.5,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"lane","id":"p164"},{"name":"Flyby with U-turn","k":"plane","p":{"sq":4,"rx":2.4,"rz":0.4},"m":[],"sm":2.2,"tf":false,"face":"fwd","roll":0,"bm":1,"shape":"ellipse","id":"p165"},{"name":"Cross and loop","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]],"loop":0.35},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p166"},{"name":"Cross and roll","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":1,"bm":1,"id":"p167"},{"name":"Swoop dive","k":"line","p":{"segs":[[[-2.2,1.3,0.5],[2.2,-1.2,-0.4]]],"bulge":[0,-0.4,0]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p168"},{"name":"Pop-up pass","k":"line","p":{"segs":[[[-2.4,-1.3,0],[2.4,-1.3,0]]],"bulge":[0,2.2,0]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p169"},{"name":"Skim","k":"line","p":{"segs":[[[-2.4,-0.9,0.3],[2.4,-0.9,0.3]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p170"},{"name":"X crossing","k":"line","p":{"segs":[[[-2.4,1.4,0],[2.4,-1.4,0]],[[-2.4,-1.4,0],[2.4,1.4,0]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p171"},{"name":"Zigzag across","k":"line","p":{"segs":[[[-2.4,0,0],[2.4,0,0]]]},"m":[{"t":"bump","A":0.5,"k":4}],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p172"},{"name":"Spiral approach","k":"line","p":{"segs":[[[0,0,-3],[0,0,2]]]},"m":[{"t":"screw","A":0.4,"k":5}],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p173"},{"name":"Spiral away","k":"line","p":{"segs":[[[0,0,2],[0,0,-3]]]},"m":[{"t":"screw","A":0.4,"k":5}],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p174"},{"name":"Pass target (target)","k":"line","p":{"segs":[[[-2.2,0,0.3],[2.2,0,0.3]]]},"m":[],"sm":4,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p175"},{"name":"Spin left","k":"spin","p":{"axis":[0,1,0],"w":0.6,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p176"},{"name":"Spin right","k":"spin","p":{"axis":[0,1,0],"w":-0.6,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p177"},{"name":"Slow turntable","k":"spin","p":{"axis":[0,1,0],"w":0.25,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p178"},{"name":"Fast spin","k":"spin","p":{"axis":[0,1,0],"w":1.8,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p179"},{"name":"Tumble forward","k":"spin","p":{"axis":[0,0,1],"w":-0.9,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p180"},{"name":"Tumble backward","k":"spin","p":{"axis":[0,0,1],"w":0.9,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p181"},{"name":"Roll left","k":"spin","p":{"axis":[1,0,0],"w":0.9,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p182"},{"name":"Roll right","k":"spin","p":{"axis":[1,0,0],"w":-0.9,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p183"},{"name":"Diagonal spin","k":"spin","p":{"axis":[0.7071,0.7071,0],"w":0.7,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p184"},{"name":"Diagonal spin, opposite","k":"spin","p":{"axis":[0.7071,0.7071,0],"w":-0.7,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p185"},{"name":"Steep diagonal spin","k":"spin","p":{"axis":[0.5,0.866,0],"w":0.7,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p186"},{"name":"Shallow diagonal spin","k":"spin","p":{"axis":[0.866,0.5,0],"w":0.7,"base":"x","mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p187"},{"name":"Gyroscope","k":"spin","p":{"mode":"gyro","axis":[0,1,0],"w":0.5,"axis2":[1,0,0],"r2":2.6,"base":"x","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p188"},{"name":"Slow tumble","k":"spin","p":{"mode":"tumble","w":1,"base":"x","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p189"},{"name":"Wobble spin","k":"spin","p":{"mode":"wobble","tilt":0.35,"w":0.7,"base":"x","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p190"},{"name":"Nose-up turntable","k":"spin","p":{"base":"up","axis":[0,1,0],"w":0.5,"mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p191"},{"name":"Nose-down turntable","k":"spin","p":{"base":"down","axis":[0,1,0],"w":0.5,"mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p192"},{"name":"Side-on turntable","k":"spin","p":{"base":"side","axis":[0,1,0],"w":0.5,"mode":"axis","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p193"},{"name":"Rock side to side","k":"spin","p":{"mode":"osc","axis":[1,0,0],"amp":0.45,"f":0.9,"base":"x","w":0.6,"am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p194"},{"name":"Nod","k":"spin","p":{"mode":"osc","axis":[0,0,1],"amp":0.35,"f":0.9,"base":"x","w":0.6,"am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p195"},{"name":"Shake","k":"spin","p":{"mode":"osc","axis":[0,1,0],"amp":0.6,"f":0.8,"base":"x","w":0.6,"am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p196"},{"name":"Figure-8 sway","k":"spin","p":{"mode":"osc","axis":[1,0,0],"amp":0.2,"f":0.9,"pos":"eight","base":"x","w":0.6,"am":"const"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p197"},{"name":"Hover bob","k":"spin","p":{"mode":"none","pos":"bob","base":"x","w":0.6,"am":"const"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p198"},{"name":"Float and spin","k":"spin","p":{"axis":[0,1,0],"w":0.3,"pos":"bob","base":"x","mode":"axis","am":"const"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p199"},{"name":"Orbiting spin","k":"spin","p":{"axis":[0,1,0],"w":0.8,"pos":"orbit","base":"x","mode":"axis","am":"const"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p200"},{"name":"Pendulum","k":"spin","p":{"mode":"osc","axis":[1,0,0],"amp":0.5,"f":0.8,"pos":"pend","base":"x","w":0.6,"am":"const"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p201"},{"name":"Showroom turn","k":"spin","p":{"axis":[0,1,0],"w":0.8,"am":"showroom","base":"x","mode":"axis","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p202"},{"name":"Half-turn flip","k":"spin","p":{"axis":[0,1,0],"w":0.8,"am":"half","base":"x","mode":"axis","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p203"},{"name":"Stop-and-go spin","k":"spin","p":{"axis":[0,1,0],"w":0.9,"am":"stopgo","base":"x","mode":"axis","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p204"},{"name":"Accelerating spin","k":"spin","p":{"axis":[0,1,0],"w":0.6,"am":"accel","base":"x","mode":"axis","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p205"},{"name":"Pulse spin","k":"spin","p":{"axis":[0,1,0],"w":0.6,"am":"pulse","base":"x","mode":"axis","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p206"},{"name":"Corkscrew in place","k":"spin","p":{"mode":"gyro","axis":[0,1,0],"w":0.6,"axis2":[1,0,0],"r2":1.8,"base":"x","am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p207"},{"name":"Sweep","k":"spin","p":{"mode":"osc","axis":[0,1,0],"amp":1.2,"f":0.5,"base":"x","w":0.6,"am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p208"},{"name":"Static hold","k":"spin","p":{"mode":"none","base":"x","w":0.6,"am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p209"},{"name":"Custom-axis spin","k":"spin","p":{"mode":"custom","base":"x","w":0.6,"am":"const","pos":"still"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":1,"id":"p210"},{"name":"ENGAGE: Tail chase (target)","k":"eng","p":{"style":"tail"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p211"},{"name":"ENGAGE: Intercept (target)","k":"eng","p":{"style":"intercept"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p212"},{"name":"ENGAGE: Flank left (target)","k":"eng","p":{"style":"flankL"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p213"},{"name":"ENGAGE: Flank right (target)","k":"eng","p":{"style":"flankR"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p214"},{"name":"ENGAGE: Top cover (target)","k":"eng","p":{"style":"top"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p215"},{"name":"ENGAGE: Shadow, hold station (target)","k":"eng","p":{"style":"shadow"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p216"},{"name":"ENGAGE: Run and turn back (target)","k":"eng","p":{"style":"flee"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p217"},{"name":"ENGAGE: Evasive jinks (target)","k":"eng","p":{"style":"jink"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p218"},{"name":"ENGAGE: Spiral dive escape (target)","k":"eng","p":{"style":"spiral"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p219"},{"name":"ENGAGE: Hunter and prey, swap roles (target)","k":"eng","p":{"style":"swap"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p220"},{"name":"ENGAGE: Head-on pass and re-engage (target)","k":"eng","p":{"style":"headon"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p221"},{"name":"ENGAGE: Circling fight (target)","k":"eng","p":{"style":"circle"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p222"},{"name":"ENGAGE: Attack run (target)","k":"eng","p":{"style":"attack"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p223"},{"name":"ENGAGE: Wingman V formation (target)","k":"eng","p":{"style":"wing"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p224"},{"name":"ENGAGE: Swarm (target)","k":"eng","p":{"style":"swarm"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p225"},{"name":"ENGAGE: Stalk (target)","k":"eng","p":{"style":"stalk"},"m":[],"sm":1,"tf":false,"face":"fwd","roll":0,"bm":0.3,"id":"p226"}];
 const errEl=document.getElementById('err');
 function fail(m){errEl.style.display='block';errEl.textContent=String(m);}
 window.addEventListener('error',e=>fail('Script error: '+e.message));
@@ -414,59 +414,119 @@ function normalize(obj){
   return wrap;
 }
 
-/* ---------- 100 smooth flight paths ---------- */
+/* ---------- 226 flight paths ---------- */
 const PATH_BY_ID={};for(const p of PATHS)PATH_BY_ID[p.id]=p;
 const TAU=Math.PI*2;
 const fract=x=>x-Math.floor(x);
-function evalPath(def,s,out){
-  const p=def.p;
-  switch(def.type){
-    case 'orbit':{
-      const e=p.e;let E=s;
-      if(e>0){const M=((s%TAU)+TAU)%TAU;E=M;for(let i=0;i<7;i++)E=E-(E-e*Math.sin(E)-M)/(1-e*Math.cos(E));}
-      const a=Math.cos(E)-e,b=Math.sqrt(1-e*e)*Math.sin(E);
-      const cw=Math.cos(p.w),sw=Math.sin(p.w);
-      const x=a*cw-b*sw,z=a*sw+b*cw;
-      const ci=Math.cos(p.inc),si=Math.sin(p.inc);
-      const y2=-z*si,z2=z*ci;
-      const cn=Math.cos(p.node),sn=Math.sin(p.node);
-      out.set(x*cn+z2*sn,y2,-x*sn+z2*cn).multiplyScalar(1/(1+e));
+const sstep=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);};
+const stri=s=>Math.asin(0.92*Math.sin(s))/Math.asin(0.92);
+const o2=[0,0],MID=new V3();
+function shape2(d,s){
+  const p=d.p;let x=0,z=0;
+  switch(d.shape){
+    case 'kepler':{const e=p.e;const M=((s%TAU)+TAU)%TAU;let E=M;for(let i=0;i<7;i++)E=E-(E-e*Math.sin(E)-M)/(1-e*Math.cos(E));x=(Math.cos(E)-e)/(1+e);z=Math.sqrt(1-e*e)*Math.sin(E)/(1+e);break;}
+    case 'stad':{const L=p.L,r=p.r,tot=4*L+TAU*r;let dd=fract(s/TAU)*tot;
+      if(dd<2*L){x=-L+dd;z=-r;}
+      else if((dd-=2*L)<Math.PI*r){const a=-Math.PI/2+dd/r;x=L+r*Math.cos(a);z=r*Math.sin(a);}
+      else if((dd-=Math.PI*r)<2*L){x=L-dd;z=r;}
+      else{dd-=2*L;const a=Math.PI/2+dd/r;x=-L+r*Math.cos(a);z=r*Math.sin(a);}
+      const sc=1/(L+r);x*=sc;z*=sc;break;}
+    case 'eight':{
+      if(p.v===1){x=Math.sin(s);z=Math.sin(s)*Math.cos(s);}
+      else{const dn=1+Math.sin(s)*Math.sin(s);x=1.2*Math.cos(s)/dn;z=1.2*Math.sin(s)*Math.cos(s)/dn;}
+      break;}
+    case 'poly':{const n=p.n,seg=TAU/n;const a=((s+seg/2)%seg+seg)%seg-seg/2;const r=Math.cos(Math.PI/n)/Math.cos(a);const rr=0.7*r+0.3;x=rr*Math.cos(s);z=rr*Math.sin(s);break;}
+    case 'rose':{const r=Math.cos(p.k*s);x=r*Math.cos(s);z=r*Math.sin(s);break;}
+    case 'spiral':{const rr=p.r0+(p.r1-p.r0)*(0.5+0.5*Math.cos(p.rf*s+p.ph));x=rr*Math.cos(s);z=rr*Math.sin(s);break;}
+    case 'lane':{x=p.W*stri(s);z=p.H*stri(s/(p.N||1));break;}
+    default:{const n=p.sq||2,c=Math.cos(s),sn=Math.sin(s);const r=n===2?1:Math.pow(Math.pow(Math.abs(c),n)+Math.pow(Math.abs(sn),n),-1/n);x=r*c;z=r*sn;}
+  }
+  o2[0]=x;o2[1]=z;
+}
+function planeRot(out,p,s){
+  let x=out.x,y=out.y,z=out.z;
+  if(p.w){const c=Math.cos(p.w),sn=Math.sin(p.w);const nx=x*c-z*sn,nz=x*sn+z*c;x=nx;z=nz;}
+  if(p.inc){const c=Math.cos(p.inc),sn=Math.sin(p.inc);const ny=y*c-z*sn,nz=y*sn+z*c;y=ny;z=nz;}
+  const nd=(p.node||0)+(p.prec||0)*s;
+  if(nd){const c=Math.cos(nd),sn=Math.sin(nd);const nx=x*c+z*sn,nz=-x*sn+z*c;x=nx;z=nz;}
+  out.set(x,y,z);
+}
+function localBase(d,s,out){
+  const p=d.p;
+  switch(d.k){
+    case 'plane':{
+      let ss=s*(p.dir||1);if(p.sw)ss+=p.sw*Math.sin(ss);
+      shape2(d,ss);
+      out.set(o2[0]*(p.rx||1),0,o2[1]*(p.rz||1));
+      planeRot(out,p,s);
+      if(p.c){out.x+=p.c[0];out.y+=p.c[1];out.z+=p.c[2];}
+      if(p.mid)out.add(MID);
       return out;}
     case 'liss':
-      return out.set(p.ax*Math.sin(p.fx*s+p.px),p.ay*Math.sin(p.fy*s+p.py),p.az*Math.sin(p.fz*s+p.pz));
-    case 'knot':{
-      const r=Math.cos(p.qq*s)+2;
-      return out.set(r*Math.cos(p.pp*s),-Math.sin(p.qq*s),r*Math.sin(p.pp*s)).multiplyScalar(1/3.1);}
-    case 'rose':{
-      const r=Math.cos(p.k*s);
-      return out.set(r*Math.cos(s),0.28*Math.sin(2*p.k*s),r*Math.sin(s));}
-    case 'coil':{
-      const c=p.c,k=p.k,ct=Math.cos(s),st=Math.sin(s),cc=Math.cos(k*s),sc=Math.sin(k*s);
-      if(p.vert)out.set(ct*(1+c*cc),st*(1+c*cc),c*sc);
-      else out.set(ct*(1+c*cc),c*sc,st*(1+c*cc));
-      return out.multiplyScalar(1/(1+c));}
-    case 'hills':{
-      const ct=Math.cos(s),st=Math.sin(s),h=p.A*Math.sin(p.k*s);
-      return out.set(ct*(1+0.08*Math.sin(p.k*s*2)),h,st*(1+0.08*Math.sin(p.k*s*2))).multiplyScalar(0.9);}
-    case 'fly':{
-      const u=fract(s/TAU),a=p.a,b=p.b;
-      const bu=4*u*(1-u),w=p.wiggle*Math.sin(u*TAU*3);
-      return out.set(a[0]+(b[0]-a[0])*u+p.bulge*bu*0.0,a[1]+(b[1]-a[1])*u+p.bulge*bu*0.5+w,a[2]+(b[2]-a[2])*u+p.bulge*bu*0.8);}
-    case 'fig8':{
-      let x,z;
-      if(p.var===0){x=Math.sin(s);z=Math.sin(s)*Math.cos(s);}
-      else{const d=1+Math.sin(s)*Math.sin(s);x=1.2*Math.cos(s)/d;z=1.2*Math.sin(s)*Math.cos(s)/d;}
-      return out.set(x,p.tilt*z,z*(1-0.3*p.tilt));}
-    case 'hover':
-      return out.set(p.a*Math.sin(p.fx*s),p.a*0.7*Math.sin(p.fy*s+1.0),p.a*Math.sin(p.fz*s+2.0));
+      out.set(p.ax*Math.sin(p.fx*s+p.px),p.ay*Math.sin(p.fy*s+p.py),p.az*Math.sin(p.fz*s+p.pz));
+      if(p.c){out.x+=p.c[0];out.y+=p.c[1];out.z+=p.c[2];}
+      return out;
+    case 'hover':{
+      const A=p.A||0.05;
+      let x=A*Math.sin((p.fx||1)*s),y=A*0.7*Math.sin((p.fy||1.3)*s+1),z=A*Math.sin((p.fz||0.7)*s+2);
+      if(p.off){x+=p.off[0];y+=p.off[1];z+=p.off[2];}
+      return out.set(x,y,z);}
+    case 'warp':{
+      const u=fract(s/TAU),a=p.a,h=p.h,A=p.A,H=p.H,Bp=p.B;let x,y,z;
+      if(u<a){const e=1-Math.pow(1-u/a,3);x=A[0]+(H[0]-A[0])*e;y=A[1]+(H[1]-A[1])*e;z=A[2]+(H[2]-A[2])*e;}
+      else if(u<a+h){const w=(u-a)/h;x=H[0]+0.05*Math.sin(w*TAU);y=H[1]+0.03*Math.sin(w*TAU*1.3);z=H[2];}
+      else{const v=(u-a-h)/(1-a-h),e=v*v*v;x=H[0]+(Bp[0]-H[0])*e;y=H[1]+(Bp[1]-H[1])*e;z=H[2]+(Bp[2]-H[2])*e;}
+      return out.set(x,y,z);}
+    case 'line':{
+      const n=p.segs.length;const uu=fract(s/(TAU*n))*n;const i=Math.min(n-1,Math.floor(uu));const u=uu-i;
+      const A=p.segs[i][0],Bp=p.segs[i][1];
+      let x=A[0]+(Bp[0]-A[0])*u,y=A[1]+(Bp[1]-A[1])*u,z=A[2]+(Bp[2]-A[2])*u;
+      if(p.bulge){const bu=4*u*(1-u);x+=p.bulge[0]*bu;y+=p.bulge[1]*bu;z+=p.bulge[2]*bu;}
+      if(p.loop){const w=0.30,u0=0.5-w/2;
+        if(u>u0&&u<u0+w){const phi=TAU*sstep((u-u0)/w);
+          let tx=Bp[0]-A[0],ty=Bp[1]-A[1],tz=Bp[2]-A[2];const tl=Math.hypot(tx,ty,tz)||1;tx/=tl;ty/=tl;tz/=tl;
+          let ux=0,uy=1,uz=0;if(Math.abs(ty)>0.9){ux=0;uy=0;uz=1;}
+          const d1=ux*tx+uy*ty+uz*tz;ux-=d1*tx;uy-=d1*ty;uz-=d1*tz;const ul=Math.hypot(ux,uy,uz)||1;ux/=ul;uy/=ul;uz/=ul;
+          const sn=p.loop*Math.sin(phi),cc=p.loop*(1-Math.cos(phi));
+          x+=sn*tx+cc*ux;y+=sn*ty+cc*uy;z+=sn*tz+cc*uz;}}
+      return out.set(x,y,z);}
+    case 'follow':{
+      const o=p.o;let x=o[0],y=o[1],z=o[2];
+      if(p.so){x+=p.so[0]*Math.sin(p.sf[0]*s+p.sp[0]);y+=p.so[1]*Math.sin(p.sf[1]*s+p.sp[1]);z+=p.so[2]*Math.sin(p.sf[2]*s+p.sp[2]);}
+      return out.set(x,y,z);}
+    case 'spin':{
+      const m=p.pos||'still';let x=0,y=0,z=0;
+      if(m==='bob'){y=0.06*Math.sin(s*1.1);}
+      else if(m==='eight'){const dn=1+Math.sin(s)*Math.sin(s);x=0.14*Math.cos(s)/dn;z=0.14*Math.sin(s)*Math.cos(s)/dn;}
+      else if(m==='orbit'){x=0.12*Math.cos(s);z=0.12*Math.sin(s);}
+      else if(m==='pend'){x=0.3*Math.sin(s);y=-0.15*(1-Math.cos(s));}
+      return out.set(x,y,z);}
   }
   return out.set(0,0,0);
+}
+const mT=new V3(),mU=new V3(),mN=new V3(),mA=new V3(),mB=new V3();
+function planeNormal(d,out){out.set(0,1,0);if(d.k==='plane'){const p=d.p;planeRot(out,{inc:p.inc||0,node:p.node||0,prec:0,w:0},0);}return out;}
+function localPos(d,s,out){
+  localBase(d,s,out);
+  if(!d.m||!d.m.length)return out;
+  const e=0.01;localBase(d,s+e,mA);localBase(d,s-e,mB);
+  mT.copy(mA).sub(mB);if(mT.lengthSq()<1e-12)mT.set(1,0,0);mT.normalize();
+  planeNormal(d,mU);
+  mN.crossVectors(mU,mT);if(mN.lengthSq()<0.04){mU.set(0,0,1);mN.crossVectors(mU,mT);}
+  if(mN.lengthSq()<1e-9)mN.set(0,0,1);
+  mN.normalize();
+  for(const m of d.m){
+    if(m.t==='weave')out.addScaledVector(mN,m.A*Math.sin(m.k*s));
+    else if(m.t==='bump')out.addScaledVector(mU,m.A*Math.sin(m.k*s));
+    else if(m.t==='screw'){out.addScaledVector(mN,m.A*Math.cos(m.k*s));out.addScaledVector(mU,m.A*Math.sin(m.k*s));}
+  }
+  return out;
 }
 
 /* ---------- model slots ---------- */
 window.__slotsDebug=1;
 const slots=[1,2,3].map(n=>({n,root:new THREE.Group(),spin:new THREE.Group(),pivot:new THREE.Group(),model:null,loaded:'',loading:false,
-  q:new THREE.Quaternion(),qT:new THREE.Quaternion(),up:new V3(0,1,0),last:new V3(),started:false}));
+  q:new THREE.Quaternion(),qT:new THREE.Quaternion(),up:new V3(0,1,0),last:new V3(),started:false,world:new V3(),vel:new V3(),pw:new V3(),lastF:new V3(1,0,0),previewUntil:0,sim:null,simKey:null}));
 window.__slots=slots;
 for(const s of slots){s.root.add(s.spin);s.spin.add(s.pivot);modelsG.add(s.root);s.root.visible=false;}
 async function loadSlot(s){
@@ -482,14 +542,328 @@ async function loadSlot(s){
   }catch(e){fail('Could not load model "'+want+'":\n'+(e&&e.message||e));s.root.visible=false;}
   s.loaded=want;s.loading=false;
 }
-const sunDir=new V3(),tA=new V3(),tB=new V3(),tC=new V3(),pP=new V3(),pM=new V3(),P0=new V3(),Tt=new V3(),Acc=new V3(),right=new V3(),upT=new V3(),upW=new V3(0,1,0),wu=new V3(),upB=new V3(),bx=new V3(),by=new V3(),mat4=new THREE.Matrix4(),eul=new THREE.Euler(),pathQ=new THREE.Quaternion();
+const basePos=new V3(),tgtQ=new THREE.Quaternion(),idQ=new THREE.Quaternion(),aimV=new V3(),Fv=new V3(),Tn=new V3(),rT=new V3(),wpos=new V3(),tvel=new V3();
+const sunDir=new V3(),pP=new V3(),pM=new V3(),P0=new V3(),Tt=new V3(),Acc=new V3(),right=new V3(),upT=new V3(),upW=new V3(0,1,0),wu=new V3(),upB=new V3(),bx=new V3(),by=new V3(),mat4=new THREE.Matrix4(),eul=new THREE.Euler(),pathQ=new THREE.Quaternion(),qRoll=new THREE.Quaternion(),qB=new THREE.Quaternion(),qX=new THREE.Quaternion(),axV=new V3();
+let useTQ=false,PATH_TF=false,camActive=false;
 function posAt(def,s,k,out){
-  evalPath(def,s,out);
+  localPos(def,s,out);
   out.x*=cfg[k+'stretchx']/100;out.y*=cfg[k+'stretchy']/100;out.z*=cfg[k+'stretchz']/100;
   out.applyQuaternion(pathQ).multiplyScalar(cfg[k+'radius']);
+  if(useTQ&&PATH_TF)out.applyQuaternion(tgtQ);
   return out;
 }
+function axisQ(q,x,y,z,a){axV.set(x,y,z);if(axV.lengthSq()<1e-12)axV.set(0,1,0);axV.normalize();return q.setFromAxisAngle(axV,a);}
+function spinAng(p,t){
+  const w=p.w||0;
+  switch(p.am){
+    case 'stopgo':return w*(t-0.5*Math.sin(2*t));
+    case 'accel':return w*(t+4.5-4.5*Math.cos(0.2*t));
+    case 'pulse':return w*(t+(0.8/1.5)*(1-Math.cos(1.5*t)));
+    case 'showroom':{const x=t*Math.abs(w)/TAU*0.6,n=Math.floor(x),f=x-n;return (w<0?-1:1)*TAU*(n+sstep(Math.min(1,f/0.6)));}
+    case 'half':{const x=t*Math.abs(w)/TAU*0.6,n=Math.floor(x),f=x-n;return (w<0?-1:1)*Math.PI*(n+sstep(Math.min(1,f/0.5)));}
+  }
+  return w*t;
+}
+function computeSpin(d,t,k,out){
+  const p=d.p;
+  switch(p.base){
+    case 'up':axisQ(qB,1,0,0,-Math.PI/2);break;
+    case 'down':axisQ(qB,1,0,0,Math.PI/2);break;
+    case 'side':axisQ(qB,0,1,0,Math.PI/2);axisQ(qX,0,0,1,Math.PI/2);qB.multiply(qX);break;
+    default:axisQ(qB,0,1,0,Math.PI/2);
+  }
+  const a=spinAng(p,t);
+  switch(p.mode){
+    case 'axis':axisQ(out,p.axis[0],p.axis[1],p.axis[2],a);break;
+    case 'gyro':axisQ(out,p.axis[0],p.axis[1],p.axis[2],a);axisQ(qX,p.axis2[0],p.axis2[1],p.axis2[2],a*p.r2);out.multiply(qX);break;
+    case 'tumble':axisQ(out,1,0,0,0.31*p.w*t);axisQ(qX,0,1,0,0.23*p.w*t);out.multiply(qX);axisQ(qX,0,0,1,0.17*p.w*t);out.multiply(qX);break;
+    case 'wobble':{const th=p.tilt,ph=0.4*t;axisQ(out,Math.sin(th)*Math.cos(ph),Math.cos(th),Math.sin(th)*Math.sin(ph),a);break;}
+    case 'osc':axisQ(out,p.axis[0],p.axis[1],p.axis[2],p.amp*Math.sin(p.f*t));break;
+    case 'custom':{const h=cfg[k+'axis']*Math.PI/180,tl=cfg[k+'axistilt']*Math.PI/180;axisQ(out,Math.cos(h)*Math.cos(tl),Math.sin(h)*Math.cos(tl),Math.sin(tl),cfg[k+'spinrate']*Math.PI/180*t);break;}
+    default:out.set(0,0,0,1);
+  }
+  out.multiply(qB);
+  return out;
+}
+function targetOf(s){
+  const tn=String(cfg['model'+s.n+'_target']||'center');
+  if(tn.charAt(0)!=='m')return null;
+  const j=parseInt(tn.substring(1),10)-1;
+  if(!(j>=0&&j<3))return null;
+  const o=slots[j];
+  if(o===s||!o.model||!o.root.visible)return null;
+  return o;
+}
+function isCyclic(s){let c=s;for(let i=0;i<4;i++){c=targetOf(c);if(!c)return false;if(c===s)return true;}return false;}
+
+/* ---------- live engagement: chase / dogfight steering ---------- */
+const SIM_TOP=12;
+const sA=new V3(),sB=new V3(),sD=new V3(),sS=new V3(),sAim=new V3(),sTo=new V3(),sOld=new V3(),sT=new V3();
+function mkSim(){return{p:new V3(),h:new V3(0,0,1),spd:8,mode:0,timer:0,vel:new V3(),acc:new V3()};}
+function copySim(a,b){a.p.copy(b.p);a.h.copy(b.h);a.spd=b.spd;a.mode=b.mode;a.timer=b.timer;a.vel.copy(b.vel);a.acc.copy(b.acc);return a;}
+function turnToward(h,D,maxA){
+  const d=Math.max(-1,Math.min(1,h.dot(D))),ang=Math.acos(d);
+  if(ang<=maxA||ang<1e-6){h.copy(D);return;}
+  sT.copy(D).addScaledVector(h,-d);
+  if(sT.lengthSq()<1e-8){sT.set(-h.z,0,h.x);if(sT.lengthSq()<1e-8)sT.set(1,0,0);}
+  sT.normalize();
+  h.multiplyScalar(Math.cos(maxA)).addScaledVector(sT,Math.sin(maxA)).normalize();
+}
+function tInfoFrom(tgt,o){
+  if(tgt){o.p.copy(tgt.world);o.v.copy(tgt.vel);o.f.set(0,0,1).applyQuaternion(tgt.q);}
+  else{o.p.set(0,0,0);o.v.set(0,0,0);o.f.set(1,0,0);}
+  o.spd=o.v.length();return o;
+}
+const tiReal={p:new V3(),v:new V3(),f:new V3(),spd:0};
+function simStep(st,style,n,k,T,others,dt,tG){
+  const stand=Math.max(2,cfg[k+'standoff']),top=SIM_TOP*cfg[k+'topspeed']/100,om=cfg[k+'aggr']/100,A=Math.max(20,cfg[k+'arena']);
+  sTo.copy(T.p).sub(st.p);let dist=sTo.length();if(dist<1e-4){sTo.set(0,0,1);dist=1e-4;}
+  sA.copy(sTo).multiplyScalar(1/dist);
+  const Tf=T.f;sB.set(Tf.z,0,-Tf.x);if(sB.lengthSq()<1e-6)sB.set(1,0,0);sB.normalize();
+  let sty=style;
+  if(sty==='swap')sty=((Math.floor(tG/24)+n)&1)===0?'intercept':'jink';
+  let want=top,useAim=true;
+  const aim=sAim;
+  switch(sty){
+    case 'tail':case 'stalk':{const s2=sty==='stalk'?stand*(1.3+0.8*Math.sin(tG*0.25)):stand;aim.copy(T.p).addScaledVector(Tf,-s2);aim.y+=s2*0.15;want=T.spd+aim.distanceTo(st.p)*0.7;break;}
+    case 'intercept':{const tau=Math.min(dist/Math.max(top,1),6);aim.copy(T.p).addScaledVector(T.v,tau);want=top*1.15;break;}
+    case 'flankL':aim.copy(T.p).addScaledVector(sB,-stand).addScaledVector(Tf,-stand*0.3);want=T.spd+aim.distanceTo(st.p)*0.7;break;
+    case 'flankR':aim.copy(T.p).addScaledVector(sB,stand).addScaledVector(Tf,-stand*0.3);want=T.spd+aim.distanceTo(st.p)*0.7;break;
+    case 'top':aim.copy(T.p).addScaledVector(Tf,-stand*0.5);aim.y+=stand*0.9;want=T.spd+aim.distanceTo(st.p)*0.7;break;
+    case 'shadow':aim.copy(T.p).addScaledVector(sB,stand*0.5).addScaledVector(Tf,-stand*0.1);want=T.spd+aim.distanceTo(st.p)*1.5;break;
+    case 'wing':{const sg=(n&1)?-1:1;aim.copy(T.p).addScaledVector(Tf,-stand*0.9).addScaledVector(sB,sg*stand*0.8);want=T.spd+aim.distanceTo(st.p)*1.2;break;}
+    case 'flee':sD.copy(sA).multiplyScalar(-1);useAim=false;want=top*1.15;break;
+    case 'jink':sD.copy(sA).multiplyScalar(-1).addScaledVector(sB,Math.sin(tG*1.7)*0.9);sD.y+=Math.sin(tG*1.1)*0.5;useAim=false;want=top*1.2;break;
+    case 'spiral':sD.copy(sA).multiplyScalar(-1).addScaledVector(sB,Math.sin(tG*1.2)*0.8);sD.y+=Math.cos(tG*1.2)*0.8;useAim=false;want=top*1.15;break;
+    case 'headon':{
+      if(st.mode===0){aim.copy(T.p).addScaledVector(sB,stand*0.4);if(dist<stand*0.8||(st.h.dot(sA)<0&&dist<stand*3)){st.mode=1;st.timer=3.5;}want=top;}
+      else{sD.copy(st.h);sD.y+=0.12;useAim=false;st.timer-=dt;if(st.timer<=0)st.mode=0;want=top*1.1;}
+      break;}
+    case 'circle':{
+      sS.set(-sA.z,0,sA.x);sS.normalize();
+      sD.copy(sS).addScaledVector(sA,Math.max(-1,Math.min(1,(dist-stand)/stand)));sD.y+=Math.sin(tG*0.3)*0.2;
+      useAim=false;want=Math.max(T.spd,top*0.9);break;}
+    case 'attack':{
+      if(st.mode===0){aim.copy(T.p);aim.y+=stand*0.9;if(dist<stand*1.1)st.mode=1;want=top;}
+      else if(st.mode===1){aim.copy(T.p);want=top*1.2;if(dist<stand*0.35||st.h.dot(sA)<0){st.mode=2;st.timer=3;}}
+      else{sD.copy(st.h);sD.y+=0.7;useAim=false;st.timer-=dt;want=top*1.1;if(st.timer<=0)st.mode=0;}
+      break;}
+    case 'swarm':{
+      aim.copy(T.p);aim.x+=Math.sin(tG*0.4+n*2)*stand;aim.y+=Math.sin(tG*0.31+n)*stand*0.4;aim.z+=Math.cos(tG*0.37+n*1.3)*stand;
+      want=T.spd+aim.distanceTo(st.p)*0.6;break;}
+    default:aim.copy(T.p);
+  }
+  if(useAim){sD.copy(aim).sub(st.p);}
+  if(sD.lengthSq()<1e-8)sD.copy(st.h);
+  sD.normalize();
+  if((sty==='shadow'||sty==='wing')&&aim.distanceTo(st.p)<stand*0.4)sD.lerp(Tf,0.7).normalize();
+  sS.set(st.p.x,st.p.y*1.6,st.p.z);const dc=sS.length();
+  if(dc>A*0.8){const w=Math.min(1,(dc-A*0.8)/(A*0.25));sS.multiplyScalar(-1/dc);sD.multiplyScalar(1-w).addScaledVector(sS,w*1.2);if(sD.lengthSq()<1e-8)sD.copy(sS);sD.normalize();}
+  const gap=Math.max(5,stand*0.26);
+  for(const op of others){sS.copy(st.p).sub(op);const dd=sS.length();if(dd<gap*2.5&&dd>1e-4)sD.addScaledVector(sS,(1-dd/(gap*2.5))*3/dd);}
+  if(sD.lengthSq()<1e-8)sD.copy(st.h);
+  sD.normalize();
+  sOld.copy(st.vel);
+  turnToward(st.h,sD,om*dt);
+  want=Math.max(top*0.25,Math.min(top*1.5,want));
+  const ac=top*0.8*dt;st.spd+=Math.max(-ac,Math.min(ac,want-st.spd));
+  st.p.addScaledVector(st.h,st.spd*dt);
+  st.vel.copy(st.h).multiplyScalar(st.spd);
+  st.acc.copy(st.vel).sub(sOld).multiplyScalar(dt>0?1/dt:0);
+}
+function initSim(s,k,keep){
+  const st=s.sim||(s.sim=mkSim());const top=SIM_TOP*cfg[k+'topspeed']/100;
+  if(keep&&s.started){st.p.copy(s.pw);st.h.set(0,0,1).applyQuaternion(s.q).normalize();}
+  else{const ang=cfg[k+'phase']/100*TAU+(s.n-1)*2.1,r=Math.min(cfg[k+'arena'],60)*0.6;st.p.set(Math.cos(ang)*r,(s.n-2)*4,Math.sin(ang)*r);st.h.set(-Math.sin(ang),0,Math.cos(ang));}
+  st.spd=top*0.7;st.mode=0;st.timer=0;st.vel.copy(st.h).multiplyScalar(st.spd);st.acc.set(0,0,0);
+}
+const simOthers=[];
+
+/* ---------- predicted track (ghost run) for engagement paths ---------- */
+const GH={pos:[null,null,null],n:0,last:-1e9};
+const ghTi={p:new V3(),v:new V3(),f:new V3(),spd:0},gx=new V3(),gy=new V3(),gz=new V3(),gOld=new V3(),gOth=[];
+function qFromF(f,q){
+  const z=gz.copy(f);if(z.lengthSq()<1e-8)z.set(1,0,0);z.normalize();
+  const x=gx.set(z.z,0,-z.x);if(x.lengthSq()<1e-6)x.set(1,0,0);x.normalize();
+  const y=gy.crossVectors(z,x);mat4.makeBasis(x,y,z);return q.setFromRotationMatrix(mat4);
+}
+function pathWorldAt(def,k,tF,gt,out){
+  const dir=cfg[k+'reverse']?-1:1,radius=cfg[k+'radius'];
+  eul.set(cfg[k+'pathpitch']*Math.PI/180,cfg[k+'pathyaw']*Math.PI/180,cfg[k+'pathroll']*Math.PI/180);pathQ.setFromEuler(eul);
+  if(gt)qFromF(gt.f,tgtQ);else tgtQ.identity();
+  useTQ=!!gt;PATH_TF=!!def.tf;
+  MID.set(0,0,0);if(def.p.mid&&gt)MID.copy(gt.p).multiplyScalar(-0.5/Math.max(1,radius));
+  const sF=tF*cfg[k+'speed']*0.1*(def.sm||1)*dir+cfg[k+'phase']/100*TAU;
+  posAt(def,sF,k,out);
+  if(gt)out.add(gt.p);
+  out.x+=cfg[k+'x'];out.y+=cfg[k+'y']+cfg[k+'height'];out.z+=cfg[k+'z'];
+  return out;
+}
+function ghostRun(t,nowMs){
+  let need=false;
+  for(const s of slots){if(s.model&&s.root.visible&&s.sim){const d=PATH_BY_ID[cfg['model'+s.n+'_path']];if(d&&d.k==='eng'&&(cfg.pv_always||nowMs<s.previewUntil))need=true;}}
+  if(!need)return;
+  if(nowMs-GH.last<120)return;GH.last=nowMs;
+  const hz=12,steps=Math.max(10,Math.min(720,Math.round(cfg.pv_seconds*hz))),dtG=1/hz;
+  const g=slots.map(s=>{
+    const k='model'+s.n+'_',def=PATH_BY_ID[cfg[k+'path']]||PATHS[0];
+    const o={on:!!(s.model&&s.root.visible),def,k,s,p:s.world.clone(),v:s.vel.clone(),f:new V3(0,0,1).applyQuaternion(s.q),sim:null,ti:-1};
+    const tg=targetOf(s);if(tg)o.ti=tg.n-1;
+    if(o.on&&def.k==='eng'&&s.sim){o.sim=copySim(mkSim(),s.sim);o.p.copy(o.sim.p);}
+    return o;});
+  const out=g.map(o=>o.on?new Float32Array((steps+1)*3):null);
+  g.forEach((o,i)=>{if(o.on){out[i][0]=o.p.x;out[i][1]=o.p.y;out[i][2]=o.p.z;}});
+  for(let st=1;st<=steps;st++){
+    const tF=t+st*dtG;
+    for(let i=0;i<3;i++){
+      const o=g[i];if(!o.on)continue;
+      const gt=(o.ti>=0&&g[o.ti].on)?g[o.ti]:null;
+      if(o.sim){
+        const T=ghTi;if(gt){T.p.copy(gt.p);T.v.copy(gt.v);T.f.copy(gt.f);}else{T.p.set(0,0,0);T.v.set(0,0,0);T.f.set(1,0,0);}T.spd=T.v.length();
+        gOth.length=0;for(let j=0;j<3;j++)if(j!==i&&g[j].on)gOth.push(g[j].p);
+        const spd=cfg[o.k+'speed'],dtS=dtG*spd,ns=Math.min(12,Math.max(1,Math.ceil(dtS/0.04)));
+        for(let q=0;q<ns;q++)simStep(o.sim,o.def.p.style,o.s.n,o.k,T,gOth,dtS/ns,tF*spd);
+        o.p.copy(o.sim.p);o.v.copy(o.sim.vel);o.f.copy(o.sim.h);
+      }else if(o.def.k!=='spin'&&o.def.k!=='trojan'){
+        gOld.copy(o.p);pathWorldAt(o.def,o.k,tF,gt,o.p);
+        o.v.copy(o.p).sub(gOld).multiplyScalar(1/dtG);if(o.v.lengthSq()>1e-4)o.f.copy(o.v).normalize();
+      }
+      const a=out[i];a[st*3]=o.p.x;a[st*3+1]=o.p.y;a[st*3+2]=o.p.z;
+    }
+  }
+  GH.pos=out;GH.n=steps+1;
+}
+
+/* ---------- dotted path lines, position dot, alignment grid ---------- */
+const PV_N=420,pvLines=[null,null,null],pvMarks=[null,null,null],pvV=new V3(),T_BOOT=performance.now();
+const PV_COL=[0x7fd4ff,0xffb060,0x8cff9a];
+let pvGrid=null;
+function updatePreview(s,def,k,nowMs){
+  const idx=s.n-1;let L=pvLines[idx];const kd=def.k;
+  const want=cfg.pv_always||nowMs<s.previewUntil;
+  const on=want&&(kd==='plane'||kd==='liss'||kd==='line'||kd==='warp'||kd==='eng');
+  if(!on){if(L)L.visible=false;if(pvMarks[idx])pvMarks[idx].visible=false;return;}
+  if(!L){
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.BufferAttribute(new Float32Array(PV_N*3),3));
+    L=new THREE.Line(g,new THREE.LineDashedMaterial({color:PV_COL[idx],dashSize:1.6,gapSize:1.2,transparent:true,opacity:0.9,depthTest:false,depthWrite:false}));
+    L.frustumCulled=false;L.renderOrder=40;scene.add(L);pvLines[idx]=L;
+    const m=new THREE.Mesh(new THREE.SphereGeometry(0.9,12,8),new THREE.MeshBasicMaterial({color:PV_COL[idx],depthTest:false,transparent:true,opacity:0.95}));
+    m.renderOrder=41;m.frustumCulled=false;scene.add(m);pvMarks[idx]=m;
+  }
+  const arr=L.geometry.attributes.position.array,ox=cfg[k+'x'],oy=cfg[k+'y']+cfg[k+'height'],oz=cfg[k+'z'];
+  if(kd==='eng'){
+    const gp=GH.pos[idx];
+    if(!gp){L.visible=false;pvMarks[idx].visible=false;return;}
+    const n=GH.n;
+    for(let i=0;i<PV_N;i++){const f=Math.round(i*(n-1)/(PV_N-1));arr[i*3]=gp[f*3]+ox;arr[i*3+1]=gp[f*3+1]+oy;arr[i*3+2]=gp[f*3+2]+oz;}
+  }else{
+    let span=TAU;
+    if(kd==='line')span=TAU*def.p.segs.length;
+    else if(kd==='plane'){
+      if(def.shape==='rose')span=TAU*2;
+      else if(def.shape==='spiral')span=TAU*Math.min(4,Math.max(1,Math.round(1/Math.max(0.05,def.p.rf))));
+      else if(def.shape==='lane')span=TAU*(def.p.N||1);
+    }
+    let mult=1;for(const m of (def.m||[])){const fr=m.k-Math.floor(m.k);if(fr>1e-6)mult=Math.max(mult,Math.min(4,Math.round(1/fr)));}
+    span*=mult;
+    const edge=(kd==='line'||kd==='warp')?0.9999:1;
+    for(let i=0;i<PV_N;i++){
+      posAt(def,span*i/(PV_N-1)*edge,k,pvV);
+      arr[i*3]=basePos.x+pvV.x+ox;arr[i*3+1]=basePos.y+pvV.y+oy;arr[i*3+2]=basePos.z+pvV.z+oz;
+    }
+  }
+  L.geometry.attributes.position.needsUpdate=true;L.computeLineDistances();L.visible=true;
+  L.material.opacity=cfg.pv_always?0.9:Math.max(0.05,Math.min(0.9,(s.previewUntil-nowMs)/600));
+  pvMarks[idx].position.copy(s.world);pvMarks[idx].visible=true;
+}
+
+/* ---------- chase cameras ---------- */
+const CAM_AUTO=['c01','c07','c11','c09','c16','c12','c18','c03'];
+const cam={pos:new V3(),look:new V3(),up:new V3(0,1,0),fov:45,init:false,mode:'',fix:new V3(),fixOk:false};
+const cP=new V3(),cF=new V3(),cUm=new V3(),cUc=new V3(),cS=new V3(),cDp=new V3(),cDl=new V3(),cDu=new V3(),cV=new V3(),cW=new V3();
+function newFly(s,u,hh){
+  cV.copy(s.vel);if(cV.length()<0.5)cV.copy(cF);cV.normalize();
+  cam.fix.copy(cP).addScaledVector(cV,110*u).addScaledVector(cS,28*u);cam.fix.y+=8*hh;cam.fixOk=true;
+}
+function updateCamera(t,dt){
+  let mode=String(cfg.cam_mode||'off');
+  if(cfg.cam_auto)mode=CAM_AUTO[Math.floor(t/14)%CAM_AUTO.length];
+  const j=parseInt(String(cfg.cam_target||'m1').substring(1),10)-1;const s=slots[j];
+  if(mode==='off'||!s||!s.model||!s.root.visible){cam.init=false;cam.mode='';cam.fixOk=false;bgG.position.set(0,0,0);return false;}
+  const u=cfg.cam_dist/100,hh=cfg.cam_height/100,bank=cfg.cam_bank/100;
+  cP.copy(s.world);cF.set(0,0,1).applyQuaternion(s.q);cUm.set(0,1,0).applyQuaternion(s.q);
+  cUc.set(0,1,0).lerp(cUm,bank);if(cUc.lengthSq()<1e-6)cUc.set(0,1,0);cUc.normalize();
+  cS.set(cF.z,0,-cF.x);if(cS.lengthSq()<1e-6)cS.set(1,0,0);cS.normalize();
+  const spd=s.vel.length();
+  cDu.copy(cUc);cDl.copy(cP);
+  let fov=cfg.fov,kp=1,kl=1.4,noLook=false;
+  switch(mode){
+    case 'c01':cDp.copy(cP).addScaledVector(cF,-24*u);cDp.y+=8*hh;break;
+    case 'c02':cDp.copy(cP).addScaledVector(cF,-13*u);cDp.y+=4*hh;kp=2.2;break;
+    case 'c03':cDp.copy(cP).addScaledVector(cF,-20*u);cDp.y+=20*hh;break;
+    case 'c04':cDp.copy(cP).addScaledVector(cF,-18*u);cDp.y+=1.5*hh;cDl.addScaledVector(cF,8);break;
+    case 'c05':cDp.copy(cP).addScaledVector(cF,-(14+spd*1.4)*u);cDp.y+=6*hh;kp=0.8;break;
+    case 'c06':cDp.copy(cP).addScaledVector(cF,-9*u).addScaledVector(cUm,2.2*hh);cDl.addScaledVector(cF,14);kp=3;cDu.copy(cUm);break;
+    case 'c07':cDp.copy(cP).addScaledVector(cS,26*u);cDp.y+=3*hh;kp=1.2;break;
+    case 'c08':cDp.copy(cP).addScaledVector(cS,9*u).addScaledVector(cF,-10*u);cDp.y+=4*hh;cDl.addScaledVector(cF,14);break;
+    case 'c09':cDp.copy(cP).addScaledVector(cF,26*u);cDp.y+=5*hh;break;
+    case 'c10':cDp.copy(cP).addScaledVector(cF,14*u).addScaledVector(cS,16*u);cDp.y+=(6+4*Math.sin(t*0.15))*hh;break;
+    case 'c11':cDp.set(0,28*hh,130*u);fov=Math.min(100,cfg.fov*1.55);kp=100;break;
+    case 'c12':cDp.set(-160*u,40*hh,220*u);fov=Math.max(8,cfg.fov*0.4);kp=100;break;
+    case 'c13':cDp.set(110*u,45*hh,110*u);fov=Math.min(100,cfg.fov*1.1);kp=100;break;
+    case 'c14':cDp.set(0,-30*hh,70*u);fov=Math.min(100,cfg.fov*1.25);kp=100;break;
+    case 'c15':{
+      if(cam.mode!==mode||!cam.fixOk)newFly(s,u,hh);
+      cW.copy(cP).sub(cam.fix);
+      if(cW.dot(s.vel)>0&&cW.length()>70*u&&spd>0.5)newFly(s,u,hh);
+      cDp.copy(cam.fix);kp=100;break;}
+    case 'c16':cDp.copy(cP).addScaledVector(cF,-10*u);cDp.y+=55*hh;cDu.set(cF.x,0,cF.z);if(cDu.lengthSq()<1e-4)cDu.set(0,0,-1);cDu.normalize();break;
+    case 'c17':cDp.copy(cP).addScaledVector(cF,-24*u);cDp.y+=(6+30*(0.5-0.5*Math.cos(t*0.12)))*hh;break;
+    case 'c18':{const dd=(10+70*(0.5-0.5*Math.cos(t*0.08)))*u;cDp.copy(cP).addScaledVector(cF,-dd);cDp.y+=(5+dd*0.25)*hh;break;}
+    case 'c19':{const dd=(20+30*(0.5-0.5*Math.cos(t*0.15)))*u;cDp.copy(cP).addScaledVector(cF,-dd);cDp.y+=7*hh;fov=Math.min(110,Math.max(10,2*Math.atan(Math.tan(cfg.fov*Math.PI/360)*35/Math.max(5,dd))*180/Math.PI));break;}
+    case 'c20':cDp.copy(cP).addScaledVector(cF,4.4).addScaledVector(cUm,0.8);cDl.copy(cP).addScaledVector(cF,60);cDu.copy(cUm);kp=100;kl=100;noLook=true;break;
+    case 'c21':{
+      let o=targetOf(s);if(!o){for(const q of slots){if(q!==s&&q.model&&q.root.visible){o=q;break;}}}
+      if(o){
+        cW.copy(o.world);const sep=cP.distanceTo(cW);cDl.copy(cP).add(cW).multiplyScalar(0.5);
+        cV.copy(cW).sub(cP);cS.set(-cV.z,0,cV.x);if(cS.lengthSq()<1e-6)cS.set(0,0,1);cS.normalize();
+        cDp.copy(cDl).addScaledVector(cS,(sep*0.9+35)*u);cDp.y+=(sep*0.25+8)*hh;
+        fov=Math.min(95,cfg.fov*(1+Math.min(0.8,sep/200)));
+      }else{cDp.copy(cP).addScaledVector(cF,-24*u);cDp.y+=8*hh;}
+      break;}
+    case 'c22':{
+      const prey=targetOf(s);
+      cDp.copy(cP).addScaledVector(cF,4.4).addScaledVector(cUm,0.8);
+      if(prey)cDl.copy(prey.world);else cDl.copy(cP).addScaledVector(cF,60);
+      cDu.copy(cUm);kp=100;kl=12;noLook=true;break;}
+    case 'c23':{
+      let ch=null;for(const q of slots){if(q!==s&&q.model&&q.root.visible&&targetOf(q)===s){ch=q;break;}}
+      cDp.copy(cP).addScaledVector(cF,-4.4).addScaledVector(cUm,0.8);
+      if(ch)cDl.copy(ch.world);else cDl.copy(cP).addScaledVector(cF,-60);
+      cDu.copy(cUm);kp=100;kl=12;noLook=true;break;}
+    default:cDp.copy(cP).addScaledVector(cF,-24*u);cDp.y+=8*hh;
+  }
+  if(!noLook&&cfg.cam_look>0)cDl.addScaledVector(s.vel,cfg.cam_look/100*0.8);
+  const sh=cfg.cam_shake/100;
+  if(sh>0){
+    cDp.x+=sh*0.4*(Math.sin(t*7.1)+Math.sin(t*13.3+1.3));cDp.y+=sh*0.4*(Math.sin(t*8.7+2)+Math.sin(t*11.9));cDp.z+=sh*0.4*(Math.sin(t*9.3+0.5)+Math.sin(t*14.1));
+    cDl.x+=sh*0.25*Math.sin(t*10.7);cDl.y+=sh*0.25*Math.sin(t*9.1+1);
+  }
+  fov+=Math.min(1,spd/20)*18*cfg.cam_zoomfx/100;
+  const kb=14*(1-0.0085*cfg.cam_smooth);
+  const aP=kp>=60?1:1-Math.exp(-dt*kb*kp),aL=kl>=40?1:1-Math.exp(-dt*kb*kl);
+  if(!cam.init){cam.pos.copy(cDp);cam.look.copy(cDl);cam.up.copy(cDu);cam.fov=fov;cam.init=true;}
+  else{cam.pos.lerp(cDp,aP);cam.look.lerp(cDl,aL);cam.up.lerp(cDu,1-Math.exp(-dt*6));if(cam.up.lengthSq()<1e-6)cam.up.set(0,1,0);cam.up.normalize();cam.fov+=(fov-cam.fov)*(1-Math.exp(-dt*4));}
+  cam.mode=mode;
+  cW.copy(cam.look).sub(cam.pos);if(cW.length()<0.5)cam.look.copy(cam.pos).add(cF);
+  camera.position.copy(cam.pos);camera.up.copy(cam.up);camera.lookAt(cam.look);
+  camera.fov=Math.max(8,Math.min(120,cam.fov));camera.updateProjectionMatrix();
+  bgG.position.copy(camera.position);
+  return true;
+}
+
 function updateModels(t,dt){
+  const nowMs=performance.now();
   sunL.color.copy(eff.c_sun);sunL.intensity=cfg.sunint/100*3;
   const az=cfg.sunaz*Math.PI/180,el=cfg.sunel*Math.PI/180;
   sunDir.set(Math.cos(el)*Math.sin(az),Math.sin(el),Math.cos(el)*Math.cos(az)).multiplyScalar(200);
@@ -497,57 +871,103 @@ function updateModels(t,dt){
   ambientL.intensity=cfg.ambient/100*1.2;
   coreL.color.copy(eff.c_core);coreL.intensity=cfg.corelight/100*4000*(cfg.showgalaxy?1:0.3);
   scene.environmentIntensity=cfg.envint/100;
+  if(!pvGrid){pvGrid=new THREE.GridHelper(600,60,0x4a6a8a,0x2a3a50);pvGrid.material.transparent=true;pvGrid.material.opacity=0.35;pvGrid.material.depthWrite=false;scene.add(pvGrid);}
+  pvGrid.visible=!!cfg.pv_grid;
   for(const s of slots){
     const k='model'+s.n+'_';
     if(!s.loading&&cfg[k+'model']!==s.loaded)loadSlot(s);
-    if(!s.model)continue;
+    if(!s.model){if(pvLines[s.n-1]){pvLines[s.n-1].visible=false;pvMarks[s.n-1].visible=false;}continue;}
     const def=PATH_BY_ID[cfg[k+'path']]||PATHS[0];
-    const dir=cfg[k+'reverse']?-1:1;
-    const sp=cfg[k+'speed']*0.1*(def.p.sm||1);
-    const sNow=t*sp*dir+cfg[k+'phase']/100*TAU;
+    const p=def.p,dir=cfg[k+'reverse']?-1:1,radius=cfg[k+'radius'];
+    let tgt=targetOf(s);if(tgt&&def.k!=='eng'&&isCyclic(s))tgt=null;
+    if(tgt&&def.k!=='eng'){basePos.copy(tgt.world);tgtQ.copy(tgt.q);}else{basePos.set(0,0,0);tgtQ.identity();}
+    useTQ=!!tgt&&def.k!=='eng';PATH_TF=!!def.tf;
+    MID.set(0,0,0);if(p.mid&&useTQ)MID.copy(basePos).multiplyScalar(-0.5/Math.max(1,radius));
     eul.set(cfg[k+'pathpitch']*Math.PI/180,cfg[k+'pathyaw']*Math.PI/180,cfg[k+'pathroll']*Math.PI/180);pathQ.setFromEuler(eul);
-    const ep=0.015;
-    let sPp=sNow+ep,sMm=sNow-ep;
-    if(def.type==='fly'){const c0=Math.floor(sNow/TAU)*TAU;sPp=Math.min(sPp,c0+TAU-1e-6);sMm=Math.max(sMm,c0);}
-    posAt(def,sNow,k,P0);
-    posAt(def,sPp,k,pP);posAt(def,sMm,k,pM);
-    const dsp=Math.max(1e-6,sPp-sMm);
-    Tt.copy(pP).sub(pM).multiplyScalar(dir);
-    let speedLen=Tt.length()/dsp;
-    Acc.copy(pP).add(pM).addScaledVector(P0,-2).multiplyScalar(1/(ep*ep));
-    if(def.type==='fly')Acc.set(0,0,0);
-    if(def.type==='hover'){Tt.set(0,0,1);Acc.set(0,0,0);speedLen=1;}
-    P0.y+=cfg[k+'height'];
-    const hasDir=Tt.lengthSq()>1e-10;
-    if(hasDir){
-      Tt.normalize();
-      // parallel-transport the up vector, gently leveling toward the horizon
-      upT.copy(s.up).addScaledVector(Tt,-s.up.dot(Tt));
-      if(upT.lengthSq()<1e-6)upT.copy(upW).addScaledVector(Tt,-upW.dot(Tt));
-      if(upT.lengthSq()<1e-6)upT.set(0,0,1).addScaledVector(Tt,-Tt.z);
+    const sNow=t*cfg[k+'speed']*0.1*(def.sm||1)*dir+cfg[k+'phase']/100*TAU;
+    if(def.k==='spin'){
+      const ts=t*cfg[k+'speed']*dir+cfg[k+'phase']/100*TAU;
+      computeSpin(def,ts,k,s.q);
+      localBase(def,ts*0.8,P0);P0.multiplyScalar(radius);
+      s.started=true;s.lastF.set(1,0,0);
+    }else{
+      const ep=0.015;let speedLen=1,slow=false;
+      if(def.k==='eng'){
+        const key=def.id+'|'+(tgt?tgt.n:0)+'|'+cfg[k+'phase'];
+        if(!s.sim||s.simKey!==key){const keep=!!s.simKey&&s.simKey.split('|')[2]===String(cfg[k+'phase']);initSim(s,k,keep);s.simKey=key;}
+        tInfoFrom(tgt,tiReal);
+        simOthers.length=0;for(const q of slots)if(q!==s&&q.model&&q.root.visible)simOthers.push(q.world);
+        const spd=cfg[k+'speed'],dtS=Math.min(dt,0.1)*spd,ns=Math.min(12,Math.max(1,Math.ceil(dtS/0.04)));
+        for(let i=0;i<ns;i++)simStep(s.sim,p.style,s.n,k,tiReal,simOthers,dtS/ns,t*spd);
+        P0.copy(s.sim.p);Tn.copy(s.sim.h);speedLen=Math.max(1e-3,s.sim.spd);Acc.copy(s.sim.acc);
+      }else{
+        let sPp=sNow+ep,sMm=sNow-ep;
+        if(def.k==='line'||def.k==='warp'){const c0=Math.floor(sNow/TAU)*TAU;sPp=Math.min(sPp,c0+TAU-1e-6);sMm=Math.max(sMm,c0);}
+        posAt(def,sNow,k,P0);posAt(def,sPp,k,pP);posAt(def,sMm,k,pM);
+        const dsp=Math.max(1e-6,sPp-sMm);
+        Tt.copy(pP).sub(pM).multiplyScalar(dir);
+        speedLen=Tt.length()/dsp;
+        Acc.copy(pP).add(pM).addScaledVector(P0,-2).multiplyScalar(1/(ep*ep));
+        if(def.k==='line'||def.k==='warp'||def.k==='follow')Acc.set(0,0,0);
+        slow=speedLen<radius*0.03;
+        if(def.k==='hover'){const a=(p.yaw||0)*sNow;Tn.set(Math.cos(a),0,-Math.sin(a));speedLen=1;slow=false;Acc.set(0,0,0);}
+        else if(def.k==='trojan'){
+          const r=tgt?Math.max(1,Math.hypot(basePos.x,basePos.z)):radius*0.8;
+          const a=(tgt?Math.atan2(basePos.z,basePos.x):sNow)+Math.PI/3;
+          P0.set(Math.cos(a)*r-basePos.x,0,Math.sin(a)*r-basePos.z);
+          Tn.set(-Math.sin(a),0,Math.cos(a));speedLen=1;slow=false;Acc.set(0,0,0);}
+        else if(!slow){Tn.copy(Tt).normalize();}
+        else{Tn.copy(s.lastF);}
+      }
+      P0.y+=cfg[k+'height'];
+      wpos.copy(basePos).add(P0);
+      const face=def.face||'fwd';
+      if(face==='tgt'&&tgt)Fv.set(0,0,1).applyQuaternion(tgtQ);
+      else if(face==='tgt')Fv.set(1,0,0);
+      else if(face==='fwd')Fv.copy(Tn);
+      else{
+        aimV.copy(basePos);
+        if(tgt&&face==='lead')aimV.addScaledVector(tgt.vel,1.5);
+        if(tgt&&face==='lag')aimV.addScaledVector(tgt.vel,-0.8);
+        Fv.copy(aimV).sub(wpos);
+        if(Fv.lengthSq()<(radius*0.05)*(radius*0.05))Fv.copy(Tn);else Fv.normalize();
+      }
+      if(p.yo){const c=Math.cos(p.yo),sn=Math.sin(p.yo),x=Fv.x,z=Fv.z;Fv.x=x*c+z*sn;Fv.z=-x*sn+z*c;}
+      upT.copy(s.up).addScaledVector(Fv,-s.up.dot(Fv));
+      if(upT.lengthSq()<1e-6)upT.copy(upW).addScaledVector(Fv,-upW.dot(Fv));
+      if(upT.lengthSq()<1e-6)upT.set(0,0,1).addScaledVector(Fv,-Fv.z);
       upT.normalize();
-      wu.copy(upW).addScaledVector(Tt,-upW.dot(Tt));
+      wu.copy(upW).addScaledVector(Fv,-upW.dot(Fv));
       const lvl=cfg[k+'autolevel']/100;
       if(wu.lengthSq()>0.01&&lvl>0){wu.normalize();if(upT.dot(wu)>-0.85){upT.lerp(wu,1-Math.exp(-dt*lvl*2.5));upT.normalize();}}
       s.up.copy(upT);
-      right.crossVectors(Tt,upT).normalize();
-      const kappa=speedLen>1e-6?Acc.dot(right)*dir*dir*cfg[k+'radius']/(speedLen*speedLen):0;
-      let phi=Math.atan(kappa*cfg[k+'bank']/100*1.0);
+      rT.crossVectors(Tn,upT);
+      let kappa=0;
+      if(rT.lengthSq()>1e-6&&speedLen>1e-6){rT.normalize();kappa=Acc.dot(rT)*dir*dir*radius/(speedLen*speedLen);}
+      let phi=Math.atan(kappa*cfg[k+'bank']/100*(def.bm||1));
       phi=Math.max(-1.3,Math.min(1.3,phi));
+      right.crossVectors(Fv,upT).normalize();
       upB.copy(upT).multiplyScalar(Math.cos(phi)).addScaledVector(right,Math.sin(phi)).normalize();
-      bx.crossVectors(upB,Tt).normalize();by.crossVectors(Tt,bx);
-      mat4.makeBasis(bx,by,Tt);s.qT.setFromRotationMatrix(mat4);
-      if(!s.started||P0.distanceTo(s.last)>cfg[k+'radius']*0.6){s.q.copy(s.qT);s.started=true;}
+      bx.crossVectors(upB,Fv).normalize();by.crossVectors(Fv,bx);
+      mat4.makeBasis(bx,by,Fv);s.qT.setFromRotationMatrix(mat4);
+      if(def.roll){qRoll.setFromAxisAngle(Fv,def.roll*sNow*dir);s.qT.premultiply(qRoll);}
+      s.lastF.copy(Fv);
+      if(!s.started||P0.distanceTo(s.last)>radius*0.6){s.q.copy(s.qT);s.started=true;}
       else s.q.slerp(s.qT,1-Math.exp(-dt*cfg[k+'smooth']));
     }
+    if(def.k==='spin')P0.y+=cfg[k+'height'];
     s.last.copy(P0);
-    s.root.position.copy(P0);
+    s.root.position.copy(basePos).add(P0);
     s.root.position.x+=cfg[k+'x'];s.root.position.y+=cfg[k+'y']+Math.sin(t*1.3+s.n)*cfg[k+'bob'];s.root.position.z+=cfg[k+'z'];
+    if(dt>0){tvel.copy(s.root.position).sub(s.pw).multiplyScalar(1/dt);if(tvel.length()>radius*3)tvel.set(0,0,0);s.vel.lerp(tvel,Math.min(1,dt*4));}
+    s.pw.copy(s.root.position);s.world.copy(s.root.position);
     s.root.quaternion.copy(s.q);
     s.spin.rotation.z=cfg[k+'spin']*Math.PI/180*t;
     s.pivot.rotation.set(cfg[k+'pitch']*Math.PI/180,cfg[k+'yaw']*Math.PI/180,cfg[k+'roll']*Math.PI/180);
     s.root.scale.setScalar(8*cfg[k+'scale']/100);
+    updatePreview(s,def,k,nowMs);
   }
+  ghostRun(t,nowMs);
 }
 
 /* ---------- post ---------- */
@@ -611,11 +1031,14 @@ function applyUser(pr){
   for(const k in pr){
     if(k==='schemecolor'){scheme=pcol(pr[k].value,scheme);needColors=true;continue;}
     if(!(k in KIND))continue;
-    const v=pr[k].value,t=KIND[k];
+    const v=pr[k].value,t=KIND[k],oldV=cfg[k];
     if(t==='c'){cfg[k]=pcol(v,cfg[k]);needColors=true;}
     else if(t==='b')cfg[k]=!!v;
     else if(t==='o'){cfg[k]=String(v);if(k==='palette')needColors=true;}
     else cfg[k]=Number(v);
+    if(/^model[123]_(x|y|z)$/.test(k))cfg[k]=Math.round(cfg[k]/5)*5;
+    {const mm=/^model([123])_(path|target|reverse|phase|radius|stretchx|stretchy|stretchz|pathyaw|pathpitch|pathroll|height|x|y|z|aggr|topspeed|standoff|arena)$/.exec(k);if(mm&&cfg[k]!==oldV&&performance.now()-T_BOOT>3000)slots[+mm[1]-1].previewUntil=performance.now()+4000;}
+    {if(/^cam_(mode|target|dist|height|smooth|look|bank)$/.test(k)&&cfg[k]!==oldV&&performance.now()-T_BOOT>3000){const jj=parseInt(String(cfg.cam_target).substring(1),10)-1;if(slots[jj])slots[jj].previewUntil=performance.now()+4000;}}
     if(k==='usecustom'||k==='tintamount')needColors=true;
     const f=FLAG[k];if(f==='g')needGalaxy=true;else if(f==='b')needBg=true;else if(f==='r')needResize=true;
   }
@@ -641,7 +1064,7 @@ function update(dt,t){
   const zoom=cfg.zoom/100,dist=D0/zoom;
   camera.fov=cfg.fov;camera.updateProjectionMatrix();
   const par=cfg.parallax/100;
-  camera.position.set(smx*par*14,-smy*par*10,dist);camera.lookAt(0,0,0);
+  camera.up.set(0,1,0);camera.position.set(smx*par*14,-smy*par*10,dist);camera.lookAt(0,0,0);
   const halfH=Math.tan(cfg.fov*Math.PI/360)*dist,halfW=halfH*camera.aspect;
   rig.position.set((cfg.offsetx-50)/50*halfW,-(cfg.offsety-50)/50*halfH,0);
   const rollE=cfg.roll+cfg.rolldrift/60*t,tiltE=cfg.tilt+cfg.tiltwobble*Math.sin(t*cfg.tiltwobblespeed*6.2832);
@@ -680,6 +1103,7 @@ function update(dt,t){
   updateMeteors(dt,mw,mh,zp);
   for(const m of meteors){m.mesh.position.x+=camera.position.x;m.mesh.position.y+=camera.position.y;}
   updateModels(t,dt);
+  camActive=updateCamera(t,dt);for(const m of meteors)m.mesh.visible=!camActive;
   renderer.toneMapping=TONEMAPS[Math.max(0,Math.min(3,parseInt(cfg.tonemap,10)||0))];renderer.toneMappingExposure=cfg.exposure;
   bloomPass.strength=cfg.bloom/100;bloomPass.radius=cfg.bloomradius/100;bloomPass.threshold=cfg.bloomthreshold/100;bloomPass.enabled=cfg.bloom>0.5;
   const u=fxMat.uniforms;u.uTime.value=t;u.uAsp.value=camera.aspect;u.uChroma.value=cfg.chroma/100;u.uLens.value=cfg.lensdist/100;u.uSwirl.value=cfg.swirl/100;u.uSwirlR.value=cfg.swirlradius/100*0.6;u.uSwirlSpd.value=cfg.swirlspeed;
